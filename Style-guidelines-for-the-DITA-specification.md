@@ -17,11 +17,9 @@ Revision values are controlled with a subject scheme map. For 1.3, the values in
 
 ###RFC normative terminology
 
-When using key words such as "MUST" or "SHOULD" in a normative context, write them in upper case, and mark them up as in the following: 
+When using key words such as "MUST" or "SHOULD" in a normative context, write them in upper case, and mark them up as in the following: "The primary language of the map <term outputclass="RFC-2119 rev="terminology">SHOULD</term> ..."
 
- >"The primary language of the map <term outputclass="RFC-2119 rev="terminology">SHOULD</term> ..."
-
-        Normative language is not needed when explaining the syntax of an attribute or element, or when describing how an element is used. Example, do not use "An image element MUST specify an href attribute, a keyref attribute, or both." Instead, use "An image element specifies an <xmlatt>href</xmlatt> attribute, a <xmlatt>keyref</xmlatt> attribute, or both." 
+Normative language is not needed when explaining the syntax of an attribute or element, or when describing how an element is used. Example, do not use "An image element MUST specify an href attribute, a keyref attribute, or both." Instead, use "An image element specifies an <xmlatt>href</xmlatt> attribute, a <xmlatt>keyref</xmlatt> attribute, or both." 
 
     XML markup
 
