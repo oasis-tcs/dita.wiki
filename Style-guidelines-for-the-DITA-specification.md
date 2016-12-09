@@ -37,3 +37,16 @@ Sample inline markup, including attribute samples, should use `<codeph>`. Exampl
 
 File names should be marked up with `<filepath>`. Example: `"In this sample, <filepath>bats.ditamap</filepath> demonstrates..."` 
 
+##Code samples
+
+Inline, partial code samples must be marked up with `<codeph>`. These do not need to be complete; for example, a `<codeph>` element may contain a sample start tag, with no end tag.
+
+Complete code samples must be marked up with `<codeblock>`. They must show a useful instance of the markup in question. Markup in the code block must be valid DITA XML; an author must be able to paste it into a DITA editor. This means that elements which start must also end, and required attributes / sub-elements must be present. Use two characters for each level of indentation.
+
+Some samples start or end with "..." characters to indicate that the sample appears inside other markup. This is acceptable, though generally unnecessary. If "..." is used in the middle of a sample, either it must be used in a context where text is valid, or it must be placed inside comment tags: `<!-- ... -->`
+
+If the example uses a large amount of required markup in order to highlight a single element, the `<b>` element may be used to highlight that element's start and end tag.
+
+##Draft comments
+
+Authors or editors inserting `<draft-comment>` elements must use the @author and @time attributes. Draft comments will be deleted when they are resolved or no longer germane.
