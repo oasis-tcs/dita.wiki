@@ -33,7 +33,7 @@ Both elements and attributes should be marked anywhere they appear, apart from c
 
 Sample inline markup, including attribute samples, should use `<codeph>`. Example: "Topics referenced with the attribute `<codeph>toc="no"</codeph>..."` 
 
-##General phrase level markup
+###General phrase level markup
 
-File names should be marked up with '<filepath>. Example: "In this sample, <filepath>bats.ditamap</filepath> demonstrates..."` 
+File names should be marked up with '<filepath>`. Example: `"In this sample, <filepath>bats.ditamap</filepath> demonstrates..."` 
 
