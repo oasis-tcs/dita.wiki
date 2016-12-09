@@ -57,14 +57,16 @@ Complex examples belong in the *Architectural Specification*. The *Language Refe
 
 Examples should be contained within `<example>` elements. If an entire topic is used for an example, the `<title>` should use the following format: `"Example: X".`
 
-Example paragraphs within the Architectural Specification should 1) Begin with the phrase "For example," and 2) be marked with outputclass="example".
+Example paragraphs within the *Architectural Specification* should:
+ 1. Begin with the phrase "For example," 
+ 2. Be marked with `outputclass="example"`.
 
-Every <example> should set the ID attribute. In the language specification, for consistency, the first or only <example> always uses id="example". Additional examples in a language specification topic may use any valid ID.
+Every `<example>` should set the ID attribute. In the language specification, for consistency, the first or only `<example>` always uses `id="example"`. Additional examples in a language specification topic may use any valid ID.
 
-Indexing
+##Indexing
 
 Index term entries must only be in the prolog. Kris and Robert are planning to meet about developing a long-term plan for indexing; other TC members are welcome to participate.
 
-Submaps
+##Submaps
 
-Submaps must have <title> elements. If the <map> element has a @navtitle attribute, remove it. 
+Submaps must have `<title>` elements. If the `<map>` element has a @navtitle attribute, remove it. 
