@@ -50,3 +50,21 @@ If the example uses a large amount of required markup in order to highlight a si
 ##Draft comments
 
 Authors or editors inserting `<draft-comment>` elements must use the @author and @time attributes. Draft comments will be deleted when they are resolved or no longer germane.
+
+##Examples
+
+Complex examples belong in the *Architectural Specification*. The *Language Reference* topics should include a short example that illustrates the usage of the element. If the element has processing implications, the example should elucidate them.
+
+Examples should be contained within `<example>` elements. If an entire topic is used for an example, the `<title>` should use the following format: `"Example: X".`
+
+Example paragraphs within the Architectural Specification should 1) Begin with the phrase "For example," and 2) be marked with outputclass="example".
+
+Every <example> should set the ID attribute. In the language specification, for consistency, the first or only <example> always uses id="example". Additional examples in a language specification topic may use any valid ID.
+
+Indexing
+
+Index term entries must only be in the prolog. Kris and Robert are planning to meet about developing a long-term plan for indexing; other TC members are welcome to participate.
+
+Submaps
+
+Submaps must have <title> elements. If the <map> element has a @navtitle attribute, remove it. 
