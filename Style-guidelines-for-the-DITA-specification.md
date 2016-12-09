@@ -35,5 +35,5 @@ Sample inline markup, including attribute samples, should use `<codeph>`. Exampl
 
 ###General phrase level markup
 
-File names should be marked up with '<filepath>`. Example: `"In this sample, <filepath>bats.ditamap</filepath> demonstrates..."` 
+File names should be marked up with `<filepath>`. Example: `"In this sample, <filepath>bats.ditamap</filepath> demonstrates..."` 
 
