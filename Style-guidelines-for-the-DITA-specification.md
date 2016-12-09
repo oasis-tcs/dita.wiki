@@ -19,21 +19,21 @@ Revision values are controlled with a subject scheme map. For 1.3, the values in
 
 When using key words such as "MUST" or "SHOULD" in a normative context, write them in upper case, and mark them up as in the following: `"The primary language of the map <term outputclass="RFC-2119 rev="terminology">SHOULD</term> ..."`
 
-Normative language is not needed when explaining the syntax of an attribute or element, or when describing how an element is used. Example, do not use "An image element MUST specify an href attribute, a keyref attribute, or both." Instead, use "An image element specifies an <xmlatt>href</xmlatt> attribute, a <xmlatt>keyref</xmlatt> attribute, or both." 
+Normative language is not needed when explaining the syntax of an attribute or element, or when describing how an element is used. Example, do not use `"An image element MUST specify an href attribute, a keyref attribute, or both."` Instead, use `"An image element specifies an <xmlatt>href</xmlatt> attribute, a <xmlatt>keyref</xmlatt> attribute, or both."` 
 
-    XML markup
+###XML markup
 
-        XML elements should be marked up with <xmlelement>. Do not add extra brackets (this is done during publishing). Example: "Use the <xmlelement>shortdesc</xmlelement> to ..."
+XML elements should be marked up with `<xmlelement>`. Do not add extra brackets (this is done during publishing). Example: `"Use the <xmlelement>shortdesc</xmlelement> to ..."`
 
-        If an element name is used in the normal English context, it should not be marked up. Example - only mark the first instance of "topic" here: "The element type <xmlelement>topic</xmlelement> is the base topic type from which all other topic types are specialized."
+If an element name is used in the normal English context, it should not be marked up. Example - only mark the first instance of "topic" here: '"The element type <xmlelement>topic</xmlelement> is the base topic type from which all other topic types are specialized."'
 
-        XML attributes should be marked up with <xmlatt>. Do not add the @ symbol. Example: "The <xmlatt>href</xmlatt> attribute references ..."
+XML attributes should be marked up with `<xmlatt>`. Do not add the @ symbol. Example: `"The <xmlatt>href</xmlatt>` attribute references ..."
 
-        Both elements and attributes should be marked anywhere they appear, apart from code samples (including titles, <dt>, and in normal text).
+Both elements and attributes should be marked anywhere they appear, apart from code samples (including titles, `<dt>`, and in normal text).
 
-        Sample inline markup, including attribute samples, should use <codeph>. Example: "Topics referenced with the attribute <codeph>toc="no"</codeph>..." 
+Sample inline markup, including attribute samples, should use `<codeph>`. Example: "Topics referenced with the attribute `<codeph>toc="no"</codeph>..."` 
 
-    General phrase level markup
+##General phrase level markup
 
-        File names should be marked up with <filepath>. Example: "In this sample, <filepath>bats.ditamap</filepath> demonstrates..." 
- * "targeted-review" is used to mark changes made in response to a targeted review. 
+File names should be marked up with '<filepath>. Example: "In this sample, <filepath>bats.ditamap</filepath> demonstrates..."` 
+
