@@ -13,15 +13,15 @@ Revision values are controlled with a subject scheme map. For 1.3, the values in
  * "proposal-x" (where "x" is the proposal number) is used to mark up changes made in response to a specific proposal.
  * "review-2" is used to mark significant changes made in response to review #2.
 
-##Phrase level markup
+## Phrase level markup
 
-###RFC normative terminology
+### RFC normative terminology
 
 When using key words such as "MUST" or "SHOULD" in a normative context, write them in upper case, and mark them up as in the following: `"The primary language of the map <term outputclass="RFC-2119 rev="terminology">SHOULD</term> ..."`
 
 Normative language is not needed when explaining the syntax of an attribute or element, or when describing how an element is used. Example, do not use `"An image element MUST specify an href attribute, a keyref attribute, or both."` Instead, use `"An image element specifies an <xmlatt>href</xmlatt> attribute, a <xmlatt>keyref</xmlatt> attribute, or both."` 
 
-###XML markup
+### XML markup
 
 XML elements should be marked up with `<xmlelement>`. Do not add extra brackets (this is done during publishing). Example: `"Use the <xmlelement>shortdesc</xmlelement> to ..."`
 
@@ -33,7 +33,7 @@ Both elements and attributes should be marked anywhere they appear, apart from c
 
 Sample inline markup, including attribute samples, should use `<codeph>`. Example: "Topics referenced with the attribute `<codeph>toc="no"</codeph>..."` 
 
-###General phrase level markup
+### General phrase-level markup
 
 File names should be marked up with `<filepath>`. Example: `"In this sample, <filepath>bats.ditamap</filepath> demonstrates..."` 
 
@@ -51,7 +51,7 @@ If the example uses a large amount of required markup in order to highlight a si
 
 Authors or editors inserting `<draft-comment>` elements must use the @author and @time attributes. Draft comments will be deleted when they are resolved or no longer germane.
 
-##Examples
+## Examples
 
 Complex examples belong in the *Architectural Specification*. The *Language Reference* topics should include a short example that illustrates the usage of the element. If the element has processing implications, the example should elucidate them.
 
@@ -63,10 +63,10 @@ Example paragraphs within the *Architectural Specification* should:
 
 Every `<example>` should set the ID attribute. In the language specification, for consistency, the first or only `<example>` always uses `id="example"`. Additional examples in a language specification topic may use any valid ID.
 
-##Indexing
+## Indexing
 
 Index term entries must only be in the prolog. Kris and Robert are planning to meet about developing a long-term plan for indexing; other TC members are welcome to participate.
 
-##Submaps
+## Submaps
 
 Submaps must have `<title>` elements. If the `<map>` element has a @navtitle attribute, remove it. 
