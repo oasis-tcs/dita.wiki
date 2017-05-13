@@ -37,7 +37,7 @@ Sample inline markup, including attribute samples, should use `<codeph>`. Exampl
 
 File names should be marked up with `<filepath>`. Example: `"In this sample, <filepath>bats.ditamap</filepath> demonstrates..."` 
 
-##Code samples
+## Code samples
 
 Inline, partial code samples must be marked up with `<codeph>`. These do not need to be complete; for example, a `<codeph>` element may contain a sample start tag, with no end tag.
 
@@ -47,7 +47,7 @@ Some samples start or end with "..." characters to indicate that the sample appe
 
 If the example uses a large amount of required markup in order to highlight a single element, the `<b>` element may be used to highlight that element's start and end tag.
 
-##Draft comments
+## Draft comments
 
 Authors or editors inserting `<draft-comment>` elements must use the @author and @time attributes. Draft comments will be deleted when they are resolved or no longer germane.
 
