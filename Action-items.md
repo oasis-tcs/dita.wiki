@@ -24,7 +24,9 @@
    * Kris and Robert: Hold a spec editors' call
  * **31 October 2023**
    * X
-* # Archived action items
+# Archived action items
+
+These action items are listed in new to old order.
  * **24 January 2023**
    * Robert: Work on mentions of error conditions in body text; aggregated error conditions in appendix
      * Moved to backlog on 31 Oct 2023
