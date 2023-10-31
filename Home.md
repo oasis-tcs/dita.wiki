@@ -1,3 +1,5 @@
+# DITA Technical Committee meeting
+The DITA Technical Committee (TC) meets every Tuesday at 11 AM - noon ET. Meetings are open to members and observers of the DITA TC
 # Agenda, 07 November 2023
 Dial-in info: https://zoom.us/j/99350384016 
 
