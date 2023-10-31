@@ -1,14 +1,18 @@
 # DITA Technical Committee meetings
 The DITA Technical Committee (TC) meets every Tuesday at 11 AM - noon ET. Meetings are open to members and observers of the DITA TC. The DITA TC meets on a [Zoom call](https://zoom.us/j/99350384016), and password for the Zoom meeting is stored in an [OASIS action item](https://www.oasis-open.org/apps/org/workgroup/dita/members/action_item.php?action_item_id=3938)
-# Agenda, 07 November 2023
+# Agenda, 07 November 2023 (in progress)
 **Regrets:**
 1. **Approve minutes from previous business meeting**
+
 1. **Announcements**
    * The **Boston DITA users' group** is scheduled for 08 November 2023. Zoe Lawson will speak on AAA.
    * **DITA Europe** is scheduled for February 2023. The call for speakers is closed, and you can view the agenda.
    * **[Adobe DITA world](https://2024-adobe-dita-world.meetus.adobeevents.com/)** is scheduled for May 2023. If you are interested in speaking, send an e-mail to techcomm@adobe.com.
+
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
+
+1. **DITA 2.0 spec assignments**
   
 
 
