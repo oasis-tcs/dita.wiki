@@ -1,6 +1,6 @@
 # Agenda, 31 October 2023
 
-Regrets: Scott Hudson, Eliot Kimber
+Regrets: Scott Hudson, Eliot Kimber, Christina Rothwell
 
 **1. Approve minutes from 10 October 2023**
 * https://lists.oasis-open.org/archives/dita/202310/msg00015.html (Eberlein, 17 October)
