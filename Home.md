@@ -31,7 +31,9 @@ Regrets: Scott Hudson, Eliot Kimber
    * Kris: Schedule call with Christina and Frank to consider structure of new wiki associated with TC [GitHub](https://wiki.oasis-open.org/dita/GitHub) repo
   * Kris: Send e-mail about close of the bookmap review
   * Kris and Robert: Hold a spec editors' call
+
 **3. Announcements**
+
 **4. Volunteer spec assignments**
 
 
