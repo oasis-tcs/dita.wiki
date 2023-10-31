@@ -6,7 +6,7 @@ The DITA Technical Committee (TC) meets every Tuesday at 11 AM - noon ET. Meetin
 1. **Announcements**
    * The **Boston DITA users' group** is scheduled for 08 November 2023. Zoe Lawson will speak on AAA.
    * **DITA Europe** is scheduled for February 2023. The call for speakers is closed, and you can view the agenda.
-   * **Adobe DITAworld** is scheduled for June 2023. The call for speakers is open until Y.
+   * **[Adobe DITA world](https://2024-adobe-dita-world.meetus.adobeevents.com/)** is scheduled for May 2023. If you are interested in speaking, send an e-mail to techcomm@adobe.com.
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
   
