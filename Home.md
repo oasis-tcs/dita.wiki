@@ -35,6 +35,7 @@ Regrets: Scott Hudson, Eliot Kimber
 **3. Announcements**
 
 **4. Volunteer spec assignments**
+ [Assignments](https://wiki.oasis-open.org/dita/DITA-2.0-Backlog)
 
 
  
