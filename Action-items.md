@@ -16,7 +16,7 @@
  * **03 October 2023**
    * Eliot: Identify titles for examples around cascading that we identified based on discussion of Denis Troaca's e-mail
    * Kris and Robert: Consider revisions and restructuring of spec content, based on cascading discussion
-   * Kris: Schedule call with Dawn Stevens to work on glossary element-reference topics **Completed**
+   * Kris: Schedule call with Dawn Stevens to work on glossary element-reference topics **Completed on 31 Oct 2023**
  * **10 October 2023**
    * Kris: Schedule call with Christina and Frank to consider structure of new wiki associated with TC [GitHub](https://wiki.oasis-open.org/dita/GitHub) repo
    * Kris: Send e-mail about close of the bookmap review
