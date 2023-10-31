@@ -5,7 +5,7 @@ The DITA Technical Committee (TC) meets every Tuesday at 11 AM - noon ET. Meetin
 1. **Approve minutes from previous business meeting**
 1. **Announcements**
 1. **Action items**
-  * See X
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
   
 
 
