@@ -30,8 +30,8 @@ Regrets: Scott Hudson, Eliot Kimber, Christina Rothwell, Nancy Harrison
    * Kris: Schedule call with Dawn Stevens to work on glossary element-reference topics
  * 10 October 2023
    * Kris: Schedule call with Christina and Frank to consider structure of new wiki associated with TC [GitHub](https://wiki.oasis-open.org/dita/GitHub) repo
-  * Kris: Send e-mail about close of the bookmap review
-  * Kris and Robert: Hold a spec editors' call
+   * Kris: Send e-mail about close of the bookmap review
+   * Kris and Robert: Hold a spec editors' call
 
 **3. Announcements**
  * ?
