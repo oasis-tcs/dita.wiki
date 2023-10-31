@@ -4,6 +4,7 @@ Regrets: Scott Hudson, Eliot Kimber
 
 **1. Approve minutes from 10 October 2023**
 * https://lists.oasis-open.org/archives/dita/202310/msg00015.html (Eberlein, 17 October)
+
 **2. Action items**
  * 08 November 2022:
   * Kris: Sketch out organization of "Changes from DITA 1.3 to DITA 2.0" topics for base spec
