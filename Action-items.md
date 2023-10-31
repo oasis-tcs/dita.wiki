@@ -22,7 +22,7 @@
    * Kris: Send e-mail about close of the bookmap review
    * Kris and Robert: Hold a spec editors' call
 * # Archived action items
-  * 17 January 2023
-    * Robert: Devise way to generate aggregated "Rendering expectations" topic" **Moved to backlog**
-  * 24 January 2023
-    * Robert: Work on mentions of error conditions in body text; aggregated error conditions in appendix **Moved to backlog**
+ * 17 January 2023
+   * Robert: Devise way to generate aggregated "Rendering expectations" topic" **Moved to backlog**
+ * 24 January 2023
+   * Robert: Work on mentions of error conditions in body text; aggregated error conditions in appendix **Moved to backlog**
