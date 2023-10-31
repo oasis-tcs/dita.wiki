@@ -6,7 +6,7 @@ The DITA Technical Committee (TC) meets every Tuesday at 11 AM - noon ET. Meetin
 
 1. **Announcements**
    * The **[Boston DITA User's Group](https://bostondita.org/)** meeting is scheduled for 08 November 2023. Zoe Lawson will speak on "Managing DITAval files": "There are many scenarios in the modern technical writing world where you need to maintain dozens if not hundreds of conditions to maintain different versions of content. DITA and DITAVALs make this possible, but maintaining those DITAVAL files by hand is untenable. Come learn about one method to do this using spreadsheets and a bit of XSLT."
-   * **[DITA Europe](https://ditaeurope.infomanagementcenter.com/)** is scheduled for February 2023. The call for speakers is closed, and you can view the agenda.
+   * **[DITA Europe](https://ditaeurope.infomanagementcenter.com/)** is scheduled for February 2023. The call for speakers is closed.
    * **[Adobe DITA world](https://2024-adobe-dita-world.meetus.adobeevents.com/)** is scheduled for May 2023. If you are interested in speaking, send an e-mail to techcomm@adobe.com.
 
 1. **Action items**
