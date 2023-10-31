@@ -1,1 +1,1 @@
-Add links from old front page
+Add links from old front page - Leroy action item.
