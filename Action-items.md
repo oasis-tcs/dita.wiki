@@ -1,4 +1,6 @@
 # Current action items
+
+These action items are listed in old to new order.
   * **08 November 2022:**
     * Kris: Sketch out organization of "Changes from DITA 1.3 to DITA 2.0" topics for base spec
   * **24 January 2023**
