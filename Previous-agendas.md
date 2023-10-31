@@ -17,9 +17,9 @@ Regrets: Scott Hudson, Eliot Kimber, Christina Rothwell, Nancy Harrison
   * 07 March 2023
     * Kris & Robert: Consider Eliot's latest e-mail about "Cascading attribute values" and consider where adjustments are need in regard to text and examples
  * 11 July 2023
-   * Kris: Develop a DITA 2.0 backlog In progress
+    * Kris: Develop a DITA 2.0 backlog In progress
  * 18 July 2023
-   * Scott and Eliot: Start to update L&T files to work with 2.0 base. In progress
+    * Scott and Eliot: Start to update L&T files to work with 2.0 base. In progress
  * 15 August 2023
    * Nancy: Update public page for the DITA TC to let people know where to find the most recent DITA 2.0 PDF
  * 19 September 2023
