@@ -33,10 +33,11 @@ Regrets: Scott Hudson, Eliot Kimber
   * Kris and Robert: Hold a spec editors' call
 
 **3. Announcements**
+ * ?
 
 **4. Volunteer spec assignments**
 
- [Assignments](https://wiki.oasis-open.org/dita/DITA-2.0-Backlog)
+ * [Assignments](https://wiki.oasis-open.org/dita/DITA-2.0-Backlog)
 
 
  
