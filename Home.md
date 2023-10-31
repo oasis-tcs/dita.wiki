@@ -35,6 +35,10 @@ Regrets: Scott Hudson, Eliot Kimber, Christina Rothwell
 **3. Announcements**
  * ?
 
+**4. Review of old Front page**
+ * What functionality do we want to carry over to new Wiki?
+ * [Old front page](https://wiki.oasis-open.org/dita)
+
 **4. Volunteer spec assignments**
 
  * [Assignments](https://wiki.oasis-open.org/dita/DITA-2.0-Backlog)
