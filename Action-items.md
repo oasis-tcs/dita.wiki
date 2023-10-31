@@ -6,7 +6,7 @@
   * 07 March 2023
     * Kris & Robert: Consider Eliot's latest e-mail about "Cascading attribute values" and consider where adjustments are need in regard to text and examples
  * 11 July 2023
-    * Kris: Develop a DITA 2.0 backlog In progress
+    * Kris: Develop a DITA 2.0 backlog **In progress**
  * 18 July 2023
     * Scott and Eliot: Start to update L&T files to work with 2.0 base. **In progress**
  * 15 August 2023
@@ -16,7 +16,7 @@
  * 03 October 2023
    * Eliot: Identify titles for examples around cascading that we identified based on discussion of Denis Troaca's e-mail
    * Kris and Robert: Consider revisions and restructuring of spec content, based on cascading discussion
-   * Kris: Schedule call with Dawn Stevens to work on glossary element-reference topics **In progress**
+   * Kris: Schedule call with Dawn Stevens to work on glossary element-reference topics **Completed**
  * 10 October 2023
    * Kris: Schedule call with Christina and Frank to consider structure of new wiki associated with TC [GitHub](https://wiki.oasis-open.org/dita/GitHub) repo
    * Kris: Send e-mail about close of the bookmap review
