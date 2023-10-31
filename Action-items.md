@@ -2,9 +2,9 @@
 * **08 November 2022:**
   * Kris: Sketch out organization of "Changes from DITA 1.3 to DITA 2.0" topics for base spec
 * **17 January 2023**
-  ** Robert: Devise way to generate aggregated "Rendering expectations" topic"
-* 24 January 2023
-  ** Robert: Work on mentions of error conditions in body text; aggregated error conditions in appendix
+  * Robert: Devise way to generate aggregated "Rendering expectations" topic"
+* **24 January 2023**
+  * Robert: Work on mentions of error conditions in body text; aggregated error conditions in appendix
 * Kris: Update wording in spec about processing reltables
 * 07 March 2023
 * Kris & Robert: Consider Eliot's latest e-mail about "Cascading attribute values" and consider where adjustments are need in regard to text and examples
