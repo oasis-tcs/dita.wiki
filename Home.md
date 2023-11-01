@@ -5,7 +5,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
   * DITA Version 2.0 specification
   * DITA for Technical Content Version 2.0 specification: [Working draft 17, 01 November 2023](https://www.oasis-open.org/apps/org/workgroup/dita/document.php?document_id=71478)
-# Agenda, 07 November 2023 (in progress)
+## Agenda, 07 November 2023 (in progress)
 **Regrets:**
 1. **Approve minutes from previous business meeting**
 
