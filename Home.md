@@ -14,6 +14,8 @@ The DITA Technical Committee (TC) meets every Tuesday at 11 AM - noon ET. Meetin
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
 
+1. **Report back from LavaCon 2023**
+
 1. **DITA 2.0 spec assignments**
   
 
