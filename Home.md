@@ -1,4 +1,4 @@
-This is the official wiki for the OASIS DITA Technical committee. We use the wiki to host agendas for TC meeting, links to the draft DITA 2.0 specifications, useful links, and other artifacts that we need to support our work.
+This is the official wiki for the OASIS DITA Technical committee. We use the wiki to host agendas for TC meeting, information about the latest versions of the draft DITA 2.0 specifications, useful links, and other artifacts that we need to support our work.
 ## DITA Technical Committee meetings
 The DITA Technical Committee (TC) meets every Tuesday at 11 AM - noon ET. Meetings are open to members and observers of the DITA TC. The DITA TC meets on a [Zoom call](https://zoom.us/j/99350384016), and password for the Zoom meeting is stored in an [OASIS action item](https://www.oasis-open.org/apps/org/workgroup/dita/members/action_item.php?action_item_id=3938)
 ## Draft DITA 2.0 specifications
