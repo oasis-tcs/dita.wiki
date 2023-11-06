@@ -1,10 +1,10 @@
 
 - DITA TC administration
-    - Public page
-    - E-mail archive
-    - Aggregated meeting minutes
-    - Volunteer tasks
-    - Processes for DITA TC & orientation for new members
+    - [Public page](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=dita)
+    - [E-mail archive](https://lists.oasis-open.org/archives/dita/)
+    - [Aggregated meeting minutes](https://lists.oasis-open.org/archives/dita/)
+    - [Volunteer tasks](https://wiki.oasis-open.org/dita/volunteerTasks)
+    - [Processes for DITA TC & orientation for new members](https://wiki.oasis-open.org/dita/processesDITATC)
 - DITA TC subcommittees:
     - Lightweight DITA: https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=dita-lightweight-dita
     - Technical content: http://www.oasis-open.org/committees/tc_home.php?wg_abbrev=dita-techcomm
