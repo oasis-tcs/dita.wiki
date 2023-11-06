@@ -1,12 +1,37 @@
-* DITA TC administration
-* DITA TC subcommittees:
-* Draft specifications
-* DITA release:
-* dita-comment:
-* DITA TC tools:
-* OASIS GitHub repositories:
-* Open OASIS GitHub repositories:
-* Misc links:
+
+- DITA TC administration
+    - Public page
+    - E-mail archive
+    - Aggregated meeting minutes
+    - Volunteer tasks
+    - Processes for DITA TC & orientation for new members
+- DITA TC subcommittees:
+    - Lightweight DITA: https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=dita-lightweight-dita
+    - Technical content: http://www.oasis-open.org/committees/tc_home.php?wg_abbrev=dita-techcomm
+- Draft specifications
+    - DITA 2.0: https://www.oasis-open.org/committees/document.php?document_id=70374&wg_abbrev=dita
+    - DITA for Technical Content 2.0: https://www.oasis-open.org/committees/document.php?document_id=70503&wg_abbrev=dita
+    - Lightweight DITA: https://www.oasis-open.org/apps/org/workgroup/dita-lightweight-dita/document.php?document_id=70571
+- DITA releases:
+    - DITA 2.0 GitHub project: https://github.com/oasis-tcs/dita/projects/2
+    - Wiki pages about DITA 2.0 and earlier: https://wiki.oasis-open.org/dita/DITAReleasesWikiPages
+- dita-comment:
+    - E-mail archive
+    - Instructions for joining dita-comment list
+- DITA TC tools:
+    - DITAweb
+- OASIS GitHub repositories:
+    - Spec: https://github.com/oasis-tcs/dita
+    - Committee notes: https://github.com/oasis-tcs/dita-committee-notes
+    - DITA for Technical Content: https://github.com/oasis-tcs/dita-techcomm
+    - LwDITA: https://github.com/oasis-tcs/dita-lwdita
+- Open OASIS GitHub repositories:
+    - RNG converter: https://github.com/oasis-open/dita-rng-converter
+    - Style sheets: https://github.com/oasis-open/dita-stylesheets
+    - DITA specializations: https://github.com/oasis-open/dita-specializations
+- Misc links:
+    - LwDITA threads from Jan/Feb 2019
+
 
 
 
