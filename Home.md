@@ -21,7 +21,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * **[ConVex](https://convex.infomanagementcenter.com/)** is scheduled for 8-10 April 2024 in Minneapolis. The [call for speakers> ](https://convex.infomanagementcenter.com/call-for-speakers-2024/) is expected to close on 15 December 2024.
    * **[Adobe DITA world](https://2024-adobe-dita-world.meetus.adobeevents.com/)** is scheduled for May 2023. If you are interested in speaking, send an e-mail to techcomm@adobe.com.
 
-1. **Glossary issues for discussion (continued from 07 November 2023) **
+1. **Glossary issues for discussion (continued from 07 November 2023)**
    * [Dawn Stevens](https://lists.oasis-open.org/archives/dita/202311/msg00001.html) (01 November 2023)
      * [Scott Hudson](https://lists.oasis-open.org/archives/dita/202311/msg00007.html) (01 November 2023)
      * [Amber Swope](https://lists.oasis-open.org/archives/dita/202311/msg00007.html) (06 November 2023)
