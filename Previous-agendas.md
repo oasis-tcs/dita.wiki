@@ -2,7 +2,7 @@ For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-
 
 # November 2023
 
-## Agenda, 07 November 2023
+## 07 November 2023
 
 **Regrets:** Zoe Lawson, Stan Doherty, Eliot Kimber
 
