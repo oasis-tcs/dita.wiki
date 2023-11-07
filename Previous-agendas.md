@@ -1,4 +1,8 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
+
+# November 2023
+
+## 07 November 2023
 # October 2023
 ## 31 October 2023
 Regrets: Scott Hudson, Eliot Kimber, Christina Rothwell, Nancy Harrison
