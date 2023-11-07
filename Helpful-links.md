@@ -19,7 +19,7 @@
     - [E-mail archive](https://lists.oasis-open.org/archives/dita/)
     - [Instructions for joining dita-comment list](https://www.oasis-open.org/committees/comments/index.php?wg_abbrev=dita)
 - DITA TC tools:
-    - DITAweb
+    - [DITAweb](https://ditaweb.com/oasis-dita/#/Collaborate/00256878-FA_1/FA00256851/Introduction)
 - OASIS GitHub repositories:
     - Spec: https://github.com/oasis-tcs/dita
     - Committee notes: https://github.com/oasis-tcs/dita-committee-notes
