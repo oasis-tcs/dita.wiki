@@ -8,7 +8,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA for Technical Content Version 2.0 specification: [Working draft 17, 01 November 2023](https://www.oasis-open.org/apps/org/workgroup/dita/document.php?document_id=71478)
 ## Agenda, 07 November 2023 (in progress)
 
-**Regrets:** Zoe Lawson, Stan Doherty
+**Regrets:** Zoe Lawson, Stan Doherty, Eliot Kimber
 
 1. **Approve minutes from previous business meeting**
    * https://lists.oasis-open.org/archives/dita/202311/msg00003.html (Lawson, 05 November 2023)
