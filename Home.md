@@ -11,6 +11,9 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 1. **Approve minutes from previous business meeting**
    * https://lists.oasis-open.org/archives/dita/202311/msg00003.html (Lawson, 05 November 2023)
 
+1. **Glossary issues for discussion**
+   * [Glossary issues for discussion](https://lists.oasis-open.org/archives/dita/202311/msg00001.html)
+
 1. **Announcements**
    * The **[Boston DITA User's Group](https://bostondita.org/)** meeting is scheduled for 08 November 2023. Zoe Lawson will speak on _Managing DITAval files_: 
      * "There are many scenarios in the modern technical writing world where you need to maintain dozens if not hundreds of conditions to maintain different versions of content. DITA and DITAVALs make this possible, but maintaining those DITAVAL files by hand is untenable. Come learn about one method to do this using spreadsheets and a bit of XSLT."
