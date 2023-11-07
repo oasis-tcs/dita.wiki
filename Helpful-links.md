@@ -16,8 +16,8 @@
     - DITA 2.0 GitHub project: https://github.com/oasis-tcs/dita/projects/2
     - Wiki pages about DITA 2.0 and earlier: https://wiki.oasis-open.org/dita/DITAReleasesWikiPages
 - dita-comment:
-    - E-mail archive
-    - Instructions for joining dita-comment list
+    - [E-mail archive](https://lists.oasis-open.org/archives/dita/)
+    - [Instructions for joining dita-comment list](https://www.oasis-open.org/committees/comments/index.php?wg_abbrev=dita)
 - DITA TC tools:
     - DITAweb
 - OASIS GitHub repositories:
