@@ -17,6 +17,8 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * [Dawn Stevens](https://lists.oasis-open.org/archives/dita/202311/msg00001.html) (01 November 2023)
      * [Scott Hudson](https://lists.oasis-open.org/archives/dita/202311/msg00007.html) (01 November 2023)
      * [Amber Swope](https://lists.oasis-open.org/archives/dita/202311/msg00007.html) (06 November 2023)
+     * [Kris Eberlein](https://lists.oasis-open.org/archives/dita/202311/msg00010.html) (07 November 2023)
+     * [Glossary whitepaper links)[https://lists.oasis-open.org/archives/dita/202311/msg00011.html) (Eberlein, 07 November 2023)
 
 1. **Announcements**
    * The **[Boston DITA User's Group](https://bostondita.org/)** meeting is scheduled for 08 November 2023. Zoe Lawson will speak on _Managing DITAval files_: 
