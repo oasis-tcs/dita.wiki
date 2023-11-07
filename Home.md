@@ -13,13 +13,6 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 1. **Approve minutes from previous business meeting**
    * https://lists.oasis-open.org/archives/dita/202311/msg00003.html (Lawson, 05 November 2023)
 
-1. **Glossary issues for discussion**
-   * [Dawn Stevens](https://lists.oasis-open.org/archives/dita/202311/msg00001.html) (01 November 2023)
-     * [Scott Hudson](https://lists.oasis-open.org/archives/dita/202311/msg00007.html) (01 November 2023)
-     * [Amber Swope](https://lists.oasis-open.org/archives/dita/202311/msg00007.html) (06 November 2023)
-     * [Kris Eberlein](https://lists.oasis-open.org/archives/dita/202311/msg00010.html) (07 November 2023)
-     * [Glossary whitepaper links](https://lists.oasis-open.org/archives/dita/202311/msg00011.html) (Eberlein, 07 November 2023)
-
 1. **Announcements**
    * The **[Boston DITA User's Group](https://bostondita.org/)** meeting is scheduled for 08 November 2023. Zoe Lawson will speak on _Managing DITAval files_: 
      * "There are many scenarios in the modern technical writing world where you need to maintain dozens if not hundreds of conditions to maintain different versions of content. DITA and DITAVALs make this possible, but maintaining those DITAVAL files by hand is untenable. Come learn about one method to do this using spreadsheets and a bit of XSLT."
@@ -27,7 +20,19 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * **[ConVex](https://convex.infomanagementcenter.com/)** is scheduled for 8-10 April 2024 in Minneapolis. The [call for speakers> ](https://convex.infomanagementcenter.com/call-for-speakers-2024/) is expected to close on 15 December 2024.
    * **[Adobe DITA world](https://2024-adobe-dita-world.meetus.adobeevents.com/)** is scheduled for May 2023. If you are interested in speaking, send an e-mail to techcomm@adobe.com.
 
+1. **Glossary issues for discussion**
+   * [Dawn Stevens](https://lists.oasis-open.org/archives/dita/202311/msg00001.html) (01 November 2023)
+     * [Scott Hudson](https://lists.oasis-open.org/archives/dita/202311/msg00007.html) (01 November 2023)
+     * [Amber Swope](https://lists.oasis-open.org/archives/dita/202311/msg00007.html) (06 November 2023)
+     * [Kris Eberlein](https://lists.oasis-open.org/archives/dita/202311/msg00010.html) (07 November 2023)
+     * [Glossary whitepaper links](https://lists.oasis-open.org/archives/dita/202311/msg00011.html) (Eberlein, 07 November 2023)
+
+
 1. **Report back from LavaCon 2023**
+
+1. **What parts of the old DITA TC wiki did you use?**
+   * Report back from small group who met to talk about it
+   * To design a new wiki, we need to know what content we need to plan for
 
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
