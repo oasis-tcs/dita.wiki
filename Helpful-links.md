@@ -30,7 +30,7 @@
     - Style sheets: https://github.com/oasis-open/dita-stylesheets
     - DITA specializations: https://github.com/oasis-open/dita-specializations
 - Misc links:
-    - LwDITA threads from Jan/Feb 2019
+    - [LwDITA threads from Jan/Feb 2019](https://wiki.oasis-open.org/dita/LwDITA-thread)
 
 
 
