@@ -24,8 +24,11 @@ Lots of people have asked where they can download the most recent PDFs of the dr
      * [Scott Hudson](https://lists.oasis-open.org/archives/dita/202311/msg00007.html) (01 November 2023)
      * [Amber Swope](https://lists.oasis-open.org/archives/dita/202311/msg00007.html) (06 November 2023)
      * [Kris Eberlein](https://lists.oasis-open.org/archives/dita/202311/msg00010.html) (07 November 2023)
-     * [Glossary whitepaper links](https://lists.oasis-open.org/archives/dita/202311/msg00011.html) (Eberlein, 07 November 2023)
-     * **NEW** [Bob Johnson](https://lists.oasis-open.org/archives/dita/202311/msg00013.html) (Johnson, 13 November 2023)
+     * **NEW** [Bob Johnson](https://lists.oasis-open.org/archives/dita/202311/msg00013.html) (13 November 2023)
+   * [Glossary whitepaper links](https://lists.oasis-open.org/archives/dita/202311/msg00011.html) (Eberlein, 07 November 2023)
+
+1. **Learning and training rework**
+   * [Eliot Kimber](https://lists.oasis-open.org/archives/dita/202311/msg00018.html) (14 November 2023)
 
 1. **Report back from LavaCon 2023**
 
