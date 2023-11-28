@@ -7,16 +7,14 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 36, 19 September 2023](https://www.oasis-open.org/apps/org/workgroup/dita/document.php?document_id=71348)
   * DITA for Technical Content Version 2.0 specification: [Working draft 17, 01 November 2023](https://www.oasis-open.org/apps/org/workgroup/dita/document.php?document_id=71478)
 
-## Agenda, 14 November 2023 (in progress)
+## Agenda, 28 November 2023 
 
-**Regrets:** 
+**Regrets:** Dawn Stevens, Frank Wegmann, Scott Hudson
 
 1. **Approve minutes from previous business meeting**
-   * X (Harrison, X November 2023)
+   * [07 November 2023][https://lists.oasis-open.org/archives/dita/202311/msg00014.html] (Harrison, 14 November 2023)
 
 1. **Announcements**
-   * The **[Boston DITA User's Group](https://bostondita.org/)** meeting is scheduled for 08 November 2023. Zoe Lawson will speak on _Managing DITAval files_: 
-     * "There are many scenarios in the modern technical writing world where you need to maintain dozens if not hundreds of conditions to maintain different versions of content. DITA and DITAVALs make this possible, but maintaining those DITAVAL files by hand is untenable. Come learn about one method to do this using spreadsheets and a bit of XSLT."
    * **[DITA Europe](https://ditaeurope.infomanagementcenter.com/)** is scheduled for February 2023. The call for speakers is closed.
    * **[ConVex](https://convex.infomanagementcenter.com/)** is scheduled for 8-10 April 2024 in Minneapolis. The [call for speakers> ](https://convex.infomanagementcenter.com/call-for-speakers-2024/) is expected to close on 15 December 2024.
    * **[Adobe DITA world](https://2024-adobe-dita-world.meetus.adobeevents.com/)** is scheduled for May 2023. If you are interested in speaking, send an e-mail to techcomm@adobe.com.
