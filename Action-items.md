@@ -20,6 +20,7 @@ These action items are listed in old to new order.
    * Kris: Send e-mail about close of the bookmap review
  * **07 November 2023**
    * Kris: Ask Amber to attend future call to discuss glossary issues **Completed**
+   * All TC members: Review the glossary content in the DITA for Technical Content 2.0 spec draft; review the whitepapers about glossary
 # Archived action items
 
 These action items are listed in new to old order.
