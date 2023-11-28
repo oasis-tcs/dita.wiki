@@ -26,6 +26,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
      * [Kris Eberlein](https://lists.oasis-open.org/archives/dita/202311/msg00010.html) (07 November 2023)
      * **NEW** [Bob Johnson](https://lists.oasis-open.org/archives/dita/202311/msg00013.html) (13 November 2023)
    * [Glossary whitepaper links](https://lists.oasis-open.org/archives/dita/202311/msg00011.html) (Eberlein, 07 November 2023)
+   * **Action item for all voting members:** Review glossary content in draft spec as well as white papers
 
 1. **Learning and training rework**
    * [Eliot Kimber](https://lists.oasis-open.org/archives/dita/202311/msg00018.html) (14 November 2023)
