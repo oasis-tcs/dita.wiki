@@ -12,7 +12,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 **Regrets:** Dawn Stevens, Frank Wegmann, Scott Hudson
 
 1. **Approve minutes from previous business meeting**
-   * [07 November 2023][https://lists.oasis-open.org/archives/dita/202311/msg00014.html] (Harrison, 14 November 2023)
+   * [07 November 2023](https://lists.oasis-open.org/archives/dita/202311/msg00014.html) (Harrison, 14 November 2023)
 
 1. **Announcements**
    * **[DITA Europe](https://ditaeurope.infomanagementcenter.com/)** is scheduled for February 2023. The call for speakers is closed.
@@ -25,7 +25,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
      * [Amber Swope](https://lists.oasis-open.org/archives/dita/202311/msg00007.html) (06 November 2023)
      * [Kris Eberlein](https://lists.oasis-open.org/archives/dita/202311/msg00010.html) (07 November 2023)
      * [Glossary whitepaper links](https://lists.oasis-open.org/archives/dita/202311/msg00011.html) (Eberlein, 07 November 2023)
-
+     * **NEW** [Bob Johnson](https://lists.oasis-open.org/archives/dita/202311/msg00013.html) (Johnson, 13 November 2023)
 
 1. **Report back from LavaCon 2023**
 
