@@ -19,11 +19,14 @@ These action items are listed in old to new order.
  * **10 October 2023**
    * Kris: Send e-mail about close of the bookmap review
  * **07 November 2023**
-   * Kris: Ask Amber to attend future call to discuss glossary issues **Completed**
    * All TC members: Review the glossary content in the DITA for Technical Content 2.0 spec draft; review the whitepapers about glossary
+ * **28 November 2023**
+   * Kris: Send summary of glossary questions to list **Completed**
 # Archived action items
 
 These action items are listed in new to old order.
+ * **07 November 2023**
+   * Kris: Ask Amber to attend future call to discuss glossary issues **Completed**
  * **10 October 2023**
    * Kris: Schedule call with Christina and Frank to consider structure of new wiki associated with TC [GitHub](https://wiki.oasis-open.org/dita/GitHub) repo **Completed**
    * Kris and Robert: Hold a spec editors' call **Completed**
