@@ -25,6 +25,9 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Use of relationship tables**
    * [Eberlein, 21 December](https://www.oasis-open.org/apps/org/workgroup/dita/email/archives/202312/msg00015.html)
+     * [Doherty, 21 December 2023](https://www.oasis-open.org/apps/org/workgroup/dita/email/archives/202312/msg00016.html)
+     * [Kimber, 21 December 2023](https://www.oasis-open.org/apps/org/workgroup/dita/email/archives/202312/msg00017.html)
+     * [Priestley, 21 December 2023](https://www.oasis-open.org/apps/org/workgroup/dita/email/archives/202312/msg00018.html)
 
 1. **What parts of the old DITA TC wiki did you use?**
    * To design a new wiki, we need to know what content we need to plan for
