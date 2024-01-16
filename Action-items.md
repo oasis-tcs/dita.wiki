@@ -1,6 +1,6 @@
 # Current action items
 
- * **09 December 2024**
+ * **09 December 2023**
    * Robert: Review pull requests and merge them In progress **IN PROGRESS**
  * **12 December 2023**
    * Dawn: Update glossary element-reference topics; open pull request **COMPLETED**
