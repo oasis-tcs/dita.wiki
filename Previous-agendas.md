@@ -1,4 +1,33 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
+
+# January 2024
+## Agenda, 09 January 2024
+
+**Regrets:** Scott Hudson, Zoe Lawson will be late
+
+1. **Approve minutes from previous business meeting**
+   * [05 December 2023](https://www.oasis-open.org/apps/org/workgroup/dita/email/archives/202312/msg00009.html) (Harrison, 12 December 2023)
+
+1. **Announcements**
+   * **[ConVex](https://convex.infomanagementcenter.com/)** is scheduled for 8-10 April 2024 in Minneapolis. The [call for speakers](https://convex.infomanagementcenter.com/call-for-speakers-2024/) is expected to close on 15 December 2024.
+   * **[Adobe DITA world](https://2024-adobe-dita-world.meetus.adobeevents.com/)** is scheduled for May 2023. If you are interested in speaking, send an e-mail to techcomm@adobe.com.
+
+1. **Upcoming work**
+   * Review of glossary content
+   * Review of specialization elements and legacy clean-up
+   * Review of "Introduction to DITA"
+
+1. **Use of relationship tables**
+   * [Eberlein, 21 December](https://www.oasis-open.org/apps/org/workgroup/dita/email/archives/202312/msg00015.html)
+     * [Doherty, 21 December 2023](https://www.oasis-open.org/apps/org/workgroup/dita/email/archives/202312/msg00016.html)
+     * [Kimber, 21 December 2023](https://www.oasis-open.org/apps/org/workgroup/dita/email/archives/202312/msg00017.html)
+     * [Priestley, 21 December 2023](https://www.oasis-open.org/apps/org/workgroup/dita/email/archives/202312/msg00018.html)
+
+1. **What parts of the old DITA TC wiki did you use?**
+   * To design a new wiki, we need to know what content we need to plan for
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
 # December 2023
 ## Agenda, 05 December 2023 
 
