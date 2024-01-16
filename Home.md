@@ -7,9 +7,9 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 36, 19 September 2023](https://www.oasis-open.org/apps/org/workgroup/dita/document.php?document_id=71348)
   * DITA for Technical Content Version 2.0 specification: [Working draft 17, 01 November 2023](https://www.oasis-open.org/apps/org/workgroup/dita/document.php?document_id=71478)
 
-## Agenda, 09 January 2024
+## Agenda, 16 January 2024
 
-**Regrets:** Scott Hudson, Zoe Lawson will be late
+**Regrets:** Leroy Steinbacher, Eric Sirois
 
 1. **Approve minutes from previous business meeting**
    * [05 December 2023](https://www.oasis-open.org/apps/org/workgroup/dita/email/archives/202312/msg00009.html) (Harrison, 12 December 2023)
@@ -22,12 +22,6 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * Review of glossary content
    * Review of specialization elements and legacy clean-up
    * Review of "Introduction to DITA"
-
-1. **Use of relationship tables**
-   * [Eberlein, 21 December](https://www.oasis-open.org/apps/org/workgroup/dita/email/archives/202312/msg00015.html)
-     * [Doherty, 21 December 2023](https://www.oasis-open.org/apps/org/workgroup/dita/email/archives/202312/msg00016.html)
-     * [Kimber, 21 December 2023](https://www.oasis-open.org/apps/org/workgroup/dita/email/archives/202312/msg00017.html)
-     * [Priestley, 21 December 2023](https://www.oasis-open.org/apps/org/workgroup/dita/email/archives/202312/msg00018.html)
 
 1. **What parts of the old DITA TC wiki did you use?**
    * To design a new wiki, we need to know what content we need to plan for
