@@ -9,7 +9,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 ## Agenda, 16 January 2024
 
-**Regrets:** Leroy Steinbacher, Eric Sirois
+**Regrets:** Leroy Steinbacher, Eric Sirois, Nancy Harrison
 
 1. **Approve minutes from previous business meeting**
    * Not yet available (Harrison, X January 2023)
