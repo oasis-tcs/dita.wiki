@@ -13,8 +13,6 @@
    * Kris: Complete additional test about link on base spec PDF cover; ping OASIS about permalink if needed
  * **18 July 2023**
     * Scott and Eliot: Start to update L&T files to work with 2.0 base. **In progress**
- * **11 July 2023**
-    * Kris: Develop a DITA 2.0 backlog **In progress**
   * **07 March 2023**
     * Kris & Robert: Consider Eliot's latest e-mail about "Cascading attribute values" and consider where adjustments are need in regard to text and examples
   * **24 January 2023**
