@@ -1,9 +1,11 @@
 # Current action items
-
- * **09 December 2023**
-   * Robert: Review pull requests and merge them In progress **IN PROGRESS**
- * **12 December 2023**
-   * Dawn: Update glossary element-reference topics; open pull request **COMPLETED**
+ * **16 January 2024**
+ * Robert: Merge pull request from Dawn (technical content repo)
+ * Robert: Review and merge pull request from Christina (base repo)
+ * Robert: Review and merge pull request from Eliot (specializations repo)
+ * Kris: Update PDF of troubleshooting committee note
+ * Frank & Christina: Meet about GitHub repo wiki
+ * Kris: Send e-mail about the (old) wiki pages that she and Robert used most frequently
  * **10 October 2023**
    * Kris: Send e-mail about close of the bookmap review
  * **03 October 2023**
@@ -21,7 +23,9 @@
     * Kris: Sketch out organization of "Changes from DITA 1.3 to DITA 2.0" topics for base spec
 
 # Archived action items
-
+ * **09 December 2023**
+   * Robert: Review and merge pull request from Leroy **COMPLETED**
+   * Dawn: Update glossary element-reference topics; open pull request **COMPLETED**
  * **07 November 2023**
    * All TC members: Review the glossary content in the DITA for Technical Content 2.0 spec draft; review the whitepapers about glossary
  * **28 November 2023**
