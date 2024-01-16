@@ -12,10 +12,10 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 **Regrets:** Leroy Steinbacher, Eric Sirois
 
 1. **Approve minutes from previous business meeting**
-   * [05 December 2023](https://www.oasis-open.org/apps/org/workgroup/dita/email/archives/202312/msg00009.html) (Harrison, 12 December 2023)
+   * Not yet available (Harrison, X January 2023)
 
 1. **Announcements**
-   * **[ConVex](https://convex.infomanagementcenter.com/)** is scheduled for 8-10 April 2024 in Minneapolis. The [call for speakers](https://convex.infomanagementcenter.com/call-for-speakers-2024/) is expected to close on 15 December 2024.
+   * **[ConVex](https://convex.infomanagementcenter.com/)** is scheduled for 8-10 April 2024 in Minneapolis. The [call for speakers](https://convex.infomanagementcenter.com/call-for-speakers-2024/) is expected to close on ?
    * **[Adobe DITA world](https://2024-adobe-dita-world.meetus.adobeevents.com/)** is scheduled for May 2023. If you are interested in speaking, send an e-mail to techcomm@adobe.com.
 
 1. **Action items**
