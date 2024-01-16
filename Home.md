@@ -26,6 +26,10 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * Review of glossary content
    * Review of "Introduction to DITA"
 
+1. **Committee notes in progress**
+   * Troubleshooting
+   * Migrating to DITA 2.0
+
 1. **What parts of the old DITA TC wiki did you use?**
    * To design a new wiki, we need to know what content we need to plan for
 
