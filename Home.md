@@ -7,12 +7,13 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 36, 19 September 2023](https://www.oasis-open.org/apps/org/workgroup/dita/document.php?document_id=71348)
   * DITA for Technical Content Version 2.0 specification: [Working draft 17, 01 November 2023](https://www.oasis-open.org/apps/org/workgroup/dita/document.php?document_id=71478)
 
-## Agenda, 16 January 2024
+## Agenda, 23 January 2024
 
-**Regrets:** Leroy Steinbacher, Eric Sirois, Nancy Harrison
+**Regrets:** 
 
 1. **Approve minutes from previous business meeting**
    * Not yet available (Harrison, X January 2023)
+   * X (Doherty, X January 2023)
 
 1. **Announcements**
    * **[ConVex](https://convex.infomanagementcenter.com/)** is scheduled for 8-10 April 2024 in Minneapolis. The [call for speakers](https://convex.infomanagementcenter.com/call-for-speakers-2024/) is expected to close on ?
@@ -25,8 +26,6 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * Review of specialization elements and legacy clean-up **WILL OPEN TONIGHT**
    * Review of glossary content
    * Review of "Introduction to DITA"
-
-1. **What sort of QA work do we need to do for the specializations repo?**
 
 1. **Committee notes in progress**
    * Troubleshooting
