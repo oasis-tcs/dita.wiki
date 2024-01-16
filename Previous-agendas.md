@@ -1,6 +1,33 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
 
 # January 2024
+## Agenda, 16 January 2024
+
+**Regrets:** Leroy Steinbacher, Eric Sirois, Nancy Harrison
+
+1. **Approve minutes from previous business meeting**
+   * Not yet available (Harrison, X January 2023)
+
+1. **Announcements**
+   * **[ConVex](https://convex.infomanagementcenter.com/)** is scheduled for 8-10 April 2024 in Minneapolis. The [call for speakers](https://convex.infomanagementcenter.com/call-for-speakers-2024/) is expected to close on ?
+   * **[Adobe DITA world](https://2024-adobe-dita-world.meetus.adobeevents.com/)** is scheduled for May 2023. If you are interested in speaking, send an e-mail to techcomm@adobe.com.
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
+
+1. **Upcoming work**
+   * Review of specialization elements and legacy clean-up **WILL OPEN TONIGHT**
+   * Review of glossary content
+   * Review of "Introduction to DITA"
+
+1. **What sort of QA work do we need to do for the specializations repo?**
+
+1. **Committee notes in progress**
+   * Troubleshooting
+   * Migrating to DITA 2.0
+
+1. **What parts of the old DITA TC wiki did you use?**
+   * To design a new wiki, we need to know what content we need to plan for
 ## 09 January 2024
 
 **Regrets:** Scott Hudson, Zoe Lawson will be late
