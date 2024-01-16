@@ -26,6 +26,8 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * Review of glossary content
    * Review of "Introduction to DITA"
 
+1. **What sort of QA work do we need to do for the specializations repo?**
+
 1. **Committee notes in progress**
    * Troubleshooting
    * Migrating to DITA 2.0
