@@ -1,7 +1,7 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
 
 # January 2024
-## Agenda, 09 January 2024
+## 09 January 2024
 
 **Regrets:** Scott Hudson, Zoe Lawson will be late
 
@@ -29,7 +29,7 @@ For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
 # December 2023
-## Agenda, 05 December 2023 
+## 05 December 2023 
 
 **Regrets:** Scott Hudson
 
