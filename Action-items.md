@@ -1,31 +1,29 @@
 # Current action items
 
-These action items are listed in old to new order.
-  * **08 November 2022:**
-    * Kris: Sketch out organization of "Changes from DITA 1.3 to DITA 2.0" topics for base spec
-  * **24 January 2023**
-    * Kris: Update wording in spec about processing reltables
-  * **07 March 2023**
-    * Kris & Robert: Consider Eliot's latest e-mail about "Cascading attribute values" and consider where adjustments are need in regard to text and examples
- * **11 July 2023**
-    * Kris: Develop a DITA 2.0 backlog **In progress**
- * **18 July 2023**
-    * Scott and Eliot: Start to update L&T files to work with 2.0 base. **In progress**
- * **19 September 2023**
-   * Kris: Complete additional test about link on base spec PDF cover; ping OASIS about permalink if needed
+ * **09 December 2024**
+   * Robert: Review pull requests and merge them In progress **IN PROGRESS**
+ * **12 December 2023**
+   * Dawn: Update glossary element-reference topics; open pull request **COMPLETED**
+ * **10 October 2023**
+   * Kris: Send e-mail about close of the bookmap review
  * **03 October 2023**
    * Eliot: Identify titles for examples around cascading that we identified based on discussion of Denis Troaca's e-mail
    * Kris and Robert: Consider revisions and restructuring of spec content, based on cascading discussion
- * **10 October 2023**
-   * Kris: Send e-mail about close of the bookmap review
- * **12 December 2023**
-   * Dawn: Update glossary element-reference topics; open pull request **COMPLETED**
- * **09 December 2024**
-   * Robert: Review pull requests and merge them In progress **IN PROGRESS**
+ * **19 September 2023**
+   * Kris: Complete additional test about link on base spec PDF cover; ping OASIS about permalink if needed
+ * **18 July 2023**
+    * Scott and Eliot: Start to update L&T files to work with 2.0 base. **In progress**
+ * **11 July 2023**
+    * Kris: Develop a DITA 2.0 backlog **In progress**
+  * **07 March 2023**
+    * Kris & Robert: Consider Eliot's latest e-mail about "Cascading attribute values" and consider where adjustments are need in regard to text and examples
+  * **24 January 2023**
+    * Kris: Update wording in spec about processing reltables
+  * **08 November 2022:**
+    * Kris: Sketch out organization of "Changes from DITA 1.3 to DITA 2.0" topics for base spec
 
 # Archived action items
 
-These action items are listed in new to old order.
  * **07 November 2023**
    * All TC members: Review the glossary content in the DITA for Technical Content 2.0 spec draft; review the whitepapers about glossary
  * **28 November 2023**
