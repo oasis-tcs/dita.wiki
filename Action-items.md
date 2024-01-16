@@ -18,13 +18,18 @@ These action items are listed in old to new order.
    * Kris and Robert: Consider revisions and restructuring of spec content, based on cascading discussion
  * **10 October 2023**
    * Kris: Send e-mail about close of the bookmap review
+ * **12 December 2023**
+   * Dawn: Update glossary element-reference topics; open pull request **COMPLETED**
+ * **09 December 2024**
+   * Robert: Review pull requests and merge them In progress **In progress**
+
+# Archived action items
+
+These action items are listed in new to old order.
  * **07 November 2023**
    * All TC members: Review the glossary content in the DITA for Technical Content 2.0 spec draft; review the whitepapers about glossary
  * **28 November 2023**
    * Kris: Send summary of glossary questions to list **Completed**
-# Archived action items
-
-These action items are listed in new to old order.
  * **07 November 2023**
    * Kris: Ask Amber to attend future call to discuss glossary issues **Completed**
  * **10 October 2023**
