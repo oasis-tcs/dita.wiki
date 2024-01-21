@@ -5,6 +5,7 @@
  * Robert: Merge pull request from Dawn (technical content repo)
  * Robert: Review and merge pull request from Christina (base repo)
  * Robert: Review and merge pull request from Eliot (L&T specializations repo)
+ * Kris: Add agenda item about doing a QA on the L&T specializations repo.
  * Kris: Update PDF of troubleshooting committee note
  * Frank & Christina: Meet about GitHub repo wiki
  * Kris: Send e-mail about the (old) wiki pages that she and Robert used most frequently
