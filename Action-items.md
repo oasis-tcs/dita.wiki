@@ -14,7 +14,7 @@
    * Eliot: Identify titles for examples around cascading that we identified based on discussion of Denis Troaca's e-mail
    * Kris and Robert: Consider revisions and restructuring of spec content, based on cascading discussion
  * **19 September 2023**
-   * Kris: Complete additional test about link on base spec PDF cover; ping OASIS about permalink if needed. Closed as obsolete (per January 17 TC).
+   * Kris: Link added. Complete additional test about link on base spec PDF cover; ping OASIS about permalink if needed. Closed as obsolete (per January 17 TC).
  * **18 July 2023**
     * Scott and Eliot: Start to update L&T files to work with 2.0 base. **In progress**
   * **07 March 2023**
