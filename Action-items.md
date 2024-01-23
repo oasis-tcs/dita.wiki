@@ -6,7 +6,7 @@
    * Kris: Add agenda item about doing a QA on the L&T specializations repo.
    * Kris: Update PDF of troubleshooting committee note
    * Frank & Christina: Meet about GitHub repo wiki
-   * Kris: Send e-mail about the (old) wiki pages that she and Robert used most frequently
+   * Kris: Send e-mail about the (old) wiki pages that she and Robert used most frequently **COMPLETED**
  * **10 October 2023**
    * Kris: Send e-mail about close of the bookmap review
  * **03 October 2023**
