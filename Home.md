@@ -13,7 +13,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Approve minutes from previous business meeting**
    * Not yet available (Harrison, X January 2023)
-   * [17 January 2024](https://www.oasis-open.org/apps/org/workgroup/dita/download.php/71638/minutes20240117.txt) (Doherty, 21 January 2023)
+   * [16 January 2024](https://www.oasis-open.org/apps/org/workgroup/dita/download.php/71638/minutes20240117.txt) (Doherty, 21 January 2023)
 
 1. **Announcements**
    * **[ConVex](https://convex.infomanagementcenter.com/)** is scheduled for 8-10 April 2024 in Minneapolis. The [call for speakers](https://convex.infomanagementcenter.com/call-for-speakers-2024/) is expected to close on ?
