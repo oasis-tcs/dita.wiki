@@ -1,15 +1,12 @@
 # Current action items
  * **16 January 2024**
- * Robert: Merge pull requests related to bookmaps.
- * Eliot: Identify titles for examples around cascading that we identified based on discussion of Denis Troaca's e-mail
- * Robert: Merge pull request from Dawn (technical content repo)
- * Robert: Review and merge pull request from Christina (base repo)
- * Robert: Review and merge pull request from Eliot (L&T specializations repo)
- * Kris: Add agenda item about doing a QA on the L&T specializations repo.
- * Kris: Update PDF of troubleshooting committee note
- * Eliot and Zoe: Figure when they could get back to the Migration Guide. 
- * Frank & Christina: Meet about GitHub repo wiki
- * Kris: Send e-mail about the (old) wiki pages that she and Robert used most frequently
+   * Robert: Merge pull request from Dawn (technical content repo) **COMPLETED**
+   * Robert: Review and merge pull request from Christina (base repo)
+   * Robert: Review and merge pull request from Eliot (L&T specializations repo)
+   * Kris: Add agenda item about doing a QA on the L&T specializations repo.
+   * Kris: Update PDF of troubleshooting committee note
+   * Frank & Christina: Meet about GitHub repo wiki
+   * Kris: Send e-mail about the (old) wiki pages that she and Robert used most frequently
  * **10 October 2023**
    * Kris: Send e-mail about close of the bookmap review
  * **03 October 2023**
