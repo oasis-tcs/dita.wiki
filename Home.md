@@ -9,11 +9,11 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 ## Agenda, 23 January 2024
 
-**Regrets:** 
+**Regrets:** Dawn Stevens
 
 1. **Approve minutes from previous business meeting**
    * Not yet available (Harrison, X January 2023)
-   * X (Doherty, X January 2023)
+   * [17 January 2024](https://www.oasis-open.org/apps/org/workgroup/dita/download.php/71638/minutes20240117.txt) (Doherty, 21 January 2023)
 
 1. **Announcements**
    * **[ConVex](https://convex.infomanagementcenter.com/)** is scheduled for 8-10 April 2024 in Minneapolis. The [call for speakers](https://convex.infomanagementcenter.com/call-for-speakers-2024/) is expected to close on ?
@@ -22,17 +22,13 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
 
-1. **Upcoming work**
-   * Review of specialization elements and legacy clean-up **WILL OPEN TONIGHT**
-   * Review of glossary content
-   * Review of "Introduction to DITA"
+1. **Review A, 2024: Glossentry and <abbreviated-form> elements**
+   * [Opening of review](https://lists.oasis-open.org/archives/dita/202401/msg00009.html) (Eberlein, 23 January 2024)
 
-1. **Committee notes in progress**
-   * Troubleshooting
-   * Migrating to DITA 2.0
+1. **Work on new wiki**
+   * Report back?
 
-1. **What parts of the old DITA TC wiki did you use?**
-   * To design a new wiki, we need to know what content we need to plan for
+1. **Report from LwDITA subcommittee** (Wegmann)
 
 
 
