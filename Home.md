@@ -7,13 +7,13 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 36, 19 September 2023](https://www.oasis-open.org/apps/org/workgroup/dita/document.php?document_id=71348)
   * DITA for Technical Content Version 2.0 specification: [Working draft 17, 01 November 2023](https://www.oasis-open.org/apps/org/workgroup/dita/document.php?document_id=71478)
 
-## Agenda, 23 January 2024
+## Agenda, 30 January 2024
 
-**Regrets:** Dawn Stevens
+**Regrets:** 
 
 1. **Approve minutes from previous business meeting**
-   * Not yet available (Harrison, X January 2023)
-   * [16 January 2024](https://www.oasis-open.org/apps/org/workgroup/dita/download.php/71638/minutes20240117.txt) (Doherty, 21 January 2023)
+   * [09 January 2024](https://lists.oasis-open.org/archives/dita/202401/msg00013.html) (Harrison, 26 January 2024)
+   * [23 January 2024](https://lists.oasis-open.org/archives/dita/202401/msg00014.html)
 
 1. **Announcements**
    * **[ConVex](https://convex.infomanagementcenter.com/)** is scheduled for 8-10 April 2024 in Minneapolis. The [call for speakers](https://convex.infomanagementcenter.com/call-for-speakers-2024/) is expected to close on ?
@@ -24,11 +24,11 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Review A, 2024: Glossentry and <abbreviated-form> elements**
    * [Opening of review](https://lists.oasis-open.org/archives/dita/202401/msg00009.html) (Eberlein, 23 January 2024)
+   * Status of review
 
 1. **Work on new wiki**
    * Report back?
 
-1. **Report from LwDITA subcommittee** (Wegmann)
 
 
 
