@@ -24,10 +24,10 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Review A, 2024: Glossentry and <abbreviated-form> elements**
    * [Opening of review](https://lists.oasis-open.org/archives/dita/202401/msg00009.html) (Eberlein, 23 January 2024)
-   * [Status of review](https://lists.oasis-open.org/archives/dita/202401/msg00018.html) (Eberlein, 30 January 2024
+   * [Status of review](https://lists.oasis-open.org/archives/dita/202401/msg00018.html) (Eberlein, 30 January 2024)
 
 1. **Work on new wiki**
-   * Report back?
+   * [Report of current discussion](https://lists.oasis-open.org/archives/dita/202401/msg00019.html) (Wegmann, 30 January 2024)
 
 
 
