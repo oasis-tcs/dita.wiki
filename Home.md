@@ -9,11 +9,11 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 ## Agenda, 30 January 2024
 
-**Regrets:** 
+**Regrets:** Bob Johnson, Stan Doherty, Christina Rothwell
 
 1. **Approve minutes from previous business meeting**
    * [09 January 2024](https://lists.oasis-open.org/archives/dita/202401/msg00013.html) (Harrison, 26 January 2024)
-   * [23 January 2024](https://lists.oasis-open.org/archives/dita/202401/msg00014.html)
+   * [23 January 2024](https://lists.oasis-open.org/archives/dita/202401/msg00014.html) (Harrison, 26 January 2024)
 
 1. **Announcements**
    * **[ConVex](https://convex.infomanagementcenter.com/)** is scheduled for 8-10 April 2024 in Minneapolis. The [call for speakers](https://convex.infomanagementcenter.com/call-for-speakers-2024/) is expected to close on ?
@@ -24,7 +24,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Review A, 2024: Glossentry and <abbreviated-form> elements**
    * [Opening of review](https://lists.oasis-open.org/archives/dita/202401/msg00009.html) (Eberlein, 23 January 2024)
-   * Status of review
+   * [Status of review](https://lists.oasis-open.org/archives/dita/202401/msg00018.html) (Eberlein, 30 January 2024
 
 1. **Work on new wiki**
    * Report back?
