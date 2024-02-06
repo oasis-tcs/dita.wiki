@@ -1,5 +1,15 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
+# February 2024
+## 06 February 2024
+1. **What to do with the glossentry specialization**
+   * [Summary of glossentry elements: What to keep, what to get rid off](https://lists.oasis-open.org/archives/dita/202402/msg00003.html) (Anderson, 06 February 2024)
 
+1. **Review A, 2024: Glossentry and <abbreviated-form> elements**
+   * [Opening of review](https://lists.oasis-open.org/archives/dita/202401/msg00009.html) (Eberlein, 23 January 2024)
+   * [Status of review](https://lists.oasis-open.org/archives/dita/202401/msg00018.html) (Eberlein, 30 January 2024)
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
 # January 2024
 ## 30 January 2024
 
