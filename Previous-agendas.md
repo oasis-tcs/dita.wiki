@@ -1,6 +1,27 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
 
 # January 2024
+## Agenda, 30 January 2024
+
+**Regrets:** Bob Johnson, Stan Doherty, Christina Rothwell
+
+1. **Approve minutes from previous business meeting**
+   * [09 January 2024](https://lists.oasis-open.org/archives/dita/202401/msg00013.html) (Harrison, 26 January 2024)
+   * [23 January 2024](https://lists.oasis-open.org/archives/dita/202401/msg00014.html) (Harrison, 26 January 2024)
+
+1. **Announcements**
+   * **[ConVex](https://convex.infomanagementcenter.com/)** is scheduled for 8-10 April 2024 in Minneapolis. The [call for speakers](https://convex.infomanagementcenter.com/call-for-speakers-2024/) is expected to close on ?
+   * **[Adobe DITA world](https://2024-adobe-dita-world.meetus.adobeevents.com/)** is scheduled for May 2023. If you are interested in speaking, send an e-mail to techcomm@adobe.com.
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
+
+1. **Review A, 2024: Glossentry and <abbreviated-form> elements**
+   * [Opening of review](https://lists.oasis-open.org/archives/dita/202401/msg00009.html) (Eberlein, 23 January 2024)
+   * [Status of review](https://lists.oasis-open.org/archives/dita/202401/msg00018.html) (Eberlein, 30 January 2024)
+
+1. **Work on new wiki**
+   * [Report of current discussion](https://lists.oasis-open.org/archives/dita/202401/msg00019.html) (Wegmann, 30 January 2024)
 
 ## Agenda, 16 January 2024
 
