@@ -2,7 +2,7 @@ For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-
 # February 2024
 ## 06 February 2024
 1. **What to do with the glossentry specialization**
-   * [Summary of glossentry elements: What to keep, what to get rid off](https://lists.oasis-open.org/archives/dita/202402/msg00003.html) (Anderson, 06 February 2024)
+   * [Summary of glossentry elements: What to keep, what to get rid of](https://lists.oasis-open.org/archives/dita/202402/msg00003.html) (Anderson, 06 February 2024)
 
 1. **Review A, 2024: Glossentry and <abbreviated-form> elements**
    * [Opening of review](https://lists.oasis-open.org/archives/dita/202401/msg00009.html) (Eberlein, 23 January 2024)
