@@ -1,6 +1,7 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
 
 # January 2024
+
 ## Agenda, 16 January 2024
 
 **Regrets:** Leroy Steinbacher, Eric Sirois, Nancy Harrison
