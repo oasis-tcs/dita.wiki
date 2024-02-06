@@ -5,7 +5,7 @@
    * Robert: Review and merge pull request from Eliot (L&T specializations repo)
    * Kris: Add agenda item about doing a QA on the L&T specializations repo.
    * Kris: Update PDF of troubleshooting committee note
-   * Frank & Christina: Meet about GitHub repo wiki
+   * Frank & Christina: Meet about GitHub repo wiki **COMPLETED**
    * Kris: Send e-mail about the (old) wiki pages that she and Robert used most frequently **COMPLETED**
  * **10 October 2023**
    * Kris: Send e-mail about close of the bookmap review
@@ -22,6 +22,10 @@
     * Kris: Sketch out organization of "Changes from DITA 1.3 to DITA 2.0" topics for base spec
 
 # Archived action items
+ * **16 January 2024**
+   * Robert: Merge pull request from Dawn (technical content repo) **COMPLETED**
+   * Frank & Christina: Meet about GitHub repo wiki **COMPLETED**
+   * Kris: Send e-mail about the (old) wiki pages that she and Robert used most frequently **COMPLETED**
  * **09 December 2023**
    * Robert: Review and merge pull request from Leroy **COMPLETED**
    * Dawn: Update glossary element-reference topics; open pull request **COMPLETED**
