@@ -9,7 +9,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 ## Agenda, 20 February 2024
 
-**Regrets:** 
+**Regrets:** Robert Anderson
 
 1. **Approve minutes from previous business meeting**
    * [30 January 2024](https://lists.oasis-open.org/archives/dita/202402/msg00004.html) (Harrison, 06 February 2024)
