@@ -21,7 +21,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. [Information for OASIS members on the Kavi to Higher Logic transition](https://www.oasis-open.org/information-for-oasis-members-on-the-kavi-to-higher-logic-transition-2/#1-where-to-find-the-new-platform)
 
-1. **Navigating the new OASIS site**
+1. **What to do until the new site is usable?**
 
 1. **Review A, 2024: Glossentry and <abbreviated-form> elements**
    * [Opening of review](https://lists.oasis-open.org/archives/dita/202401/msg00009.html) (Eberlein, 23 January 2024)
