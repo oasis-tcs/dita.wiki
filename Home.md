@@ -19,6 +19,8 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * **[Adobe DITA world](https://2024-adobe-dita-world.meetus.adobeevents.com/)** is scheduled for May 2023. If you are interested in speaking, send an e-mail to techcomm@adobe.com.
    * **[Boston DITA Users Group](https:/bostondita.org)** March meeting is scheduled for March 13. Frank Wegmann will give an update on Lightweight DITA. The meeting link is on the BDUG home page. 
 
+1. [Information for OASIS members on the Kavi to Higher Logic transition](https://www.oasis-open.org/information-for-oasis-members-on-the-kavi-to-higher-logic-transition-2/#1-where-to-find-the-new-platform)
+
 1. **Navigating the new OASIS site**
 
 1. **Review A, 2024: Glossentry and <abbreviated-form> elements**
