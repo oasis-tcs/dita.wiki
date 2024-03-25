@@ -20,11 +20,15 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * **[Boston DITA Users Group](https:/bostondita.org)** April meeting is scheduled for April X. The meeting link is on the BDUG home page at X. 
 
 1. Transition to new OASIS infrastructure: How is it going?
+   * Add info to your profile, especially a photo or image
 
 1. **Review A, 2024: Glossentry and <abbreviated-form> elements**
    * [Opening of review](https://lists.oasis-open.org/archives/dita/202401/msg00009.html) (Eberlein, 23 January 2024)
    * [Interim status of review](https://lists.oasis-open.org/archives/dita/202401/msg00018.html) (Eberlein, 30 January 2024)
-   * [Final summary of review](https://groups.oasis-open.org/discussion/final-summary-review-a-2024-gloss-entry-topics-and) (Eberlein, 25 March 2024)
+   * **NEW** [Final summary of review](https://groups.oasis-open.org/discussion/final-summary-review-a-2024-gloss-entry-topics-and) (Eberlein, 25 March 2024)
+
+1. Gloss group topics: Need for new example for the spec
+   * [Glossgroup topics: How have you seen them used?](https://groups.oasis-open.org/discussion/glossgroup-topics-how-have-you-seen-them-used) (Eberlein, 25 March 2024)
 
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
