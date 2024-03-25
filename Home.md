@@ -7,25 +7,24 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 36, 19 September 2023](https://www.oasis-open.org/apps/org/workgroup/dita/document.php?document_id=71348)
   * DITA for Technical Content Version 2.0 specification: [Working draft 17, 01 November 2023](https://www.oasis-open.org/apps/org/workgroup/dita/document.php?document_id=71478)
 
-## Agenda, 19 March 2024
+## Agenda, 26 March 2024
 
-**Regrets:** 
+**Regrets:** Stan Doherty
 
 1. **Approve minutes from previous business meeting**
-   * [05 March 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-5-march-2024-uploaded) (Harrison, 12 March 2024)
+   * [19 March 2024](X) (Harrison, X March 2024)
 
 1. **Announcements**
    * **[ConVex](https://convex.infomanagementcenter.com/)** is scheduled for 8-10 April 2024 in Minneapolis. The [call for speakers](https://convex.infomanagementcenter.com/call-for-speakers-2024/) is closed.
-   * **[Adobe DITA world](https://2024-adobe-dita-world.meetus.adobeevents.com/)** is scheduled for May 2023. If you are interested in speaking, send an e-mail to techcomm@adobe.com.
-   * **[Boston DITA Users Group](https:/bostondita.org)** March meeting is scheduled for March 13. Frank Wegmann will give an update on Lightweight DITA. The meeting link is on the BDUG home page. 
+   * **[Adobe DITA world](https://2024-adobe-dita-world.meetus.adobeevents.com/)** is scheduled for May 2024. If you are interested in speaking, send an e-mail to techcomm@adobe.com.
+   * **[Boston DITA Users Group](https:/bostondita.org)** April meeting is scheduled for April X. The meeting link is on the BDUG home page at X. 
 
-1. [Information for OASIS members on the Kavi to Higher Logic transition](https://www.oasis-open.org/information-for-oasis-members-on-the-kavi-to-higher-logic-transition-2/#1-where-to-find-the-new-platform)
-
-1. **What to do until the new site is usable?**
+1. Transition to new OASIS infrastructure: How is it going?
 
 1. **Review A, 2024: Glossentry and <abbreviated-form> elements**
    * [Opening of review](https://lists.oasis-open.org/archives/dita/202401/msg00009.html) (Eberlein, 23 January 2024)
-   * [Status of review](https://lists.oasis-open.org/archives/dita/202401/msg00018.html) (Eberlein, 30 January 2024)
+   * [Interim status of review](https://lists.oasis-open.org/archives/dita/202401/msg00018.html) (Eberlein, 30 January 2024)
+   * [Final summary of review](https://groups.oasis-open.org/discussion/final-summary-review-a-2024-gloss-entry-topics-and) (Eberlein, 25 March 2024)
 
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
