@@ -21,6 +21,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. Transition to new OASIS infrastructure: How is it going?
    * Add info to your profile, especially a photo or image
+   * [DITA TC e-mail messages with attachments](https://groups.oasis-open.org/discussion/dita-tc-e-mail-messages-with-attachments) (Eberlein, 25 March 2024)
 
 1. **Review A, 2024: Glossentry and <abbreviated-form> elements**
    * [Opening of review](https://lists.oasis-open.org/archives/dita/202401/msg00009.html) (Eberlein, 23 January 2024)
