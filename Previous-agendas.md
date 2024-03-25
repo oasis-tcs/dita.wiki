@@ -1,4 +1,30 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
+
+# March 2024
+
+## Agenda, 19 March 2024
+
+**Regrets:** 
+
+1. **Approve minutes from previous business meeting**
+   * [05 March 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-5-march-2024-uploaded) (Harrison, 12 March 2024)
+
+1. **Announcements**
+   * **[ConVex](https://convex.infomanagementcenter.com/)** is scheduled for 8-10 April 2024 in Minneapolis. The [call for speakers](https://convex.infomanagementcenter.com/call-for-speakers-2024/) is closed.
+   * **[Adobe DITA world](https://2024-adobe-dita-world.meetus.adobeevents.com/)** is scheduled for May 2023. If you are interested in speaking, send an e-mail to techcomm@adobe.com.
+   * **[Boston DITA Users Group](https:/bostondita.org)** March meeting is scheduled for March 13. Frank Wegmann will give an update on Lightweight DITA. The meeting link is on the BDUG home page. 
+
+1. [Information for OASIS members on the Kavi to Higher Logic transition](https://www.oasis-open.org/information-for-oasis-members-on-the-kavi-to-higher-logic-transition-2/#1-where-to-find-the-new-platform)
+
+1. **What to do until the new site is usable?**
+
+1. **Review A, 2024: Glossentry and <abbreviated-form> elements**
+   * [Opening of review](https://lists.oasis-open.org/archives/dita/202401/msg00009.html) (Eberlein, 23 January 2024)
+   * [Status of review](https://lists.oasis-open.org/archives/dita/202401/msg00018.html) (Eberlein, 30 January 2024)
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
+
 # February 2024
 
 ## Agenda, 27 February 2024
