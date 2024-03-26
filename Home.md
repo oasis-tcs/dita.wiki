@@ -17,10 +17,12 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 1. **Announcements**
    * **[ConVex](https://convex.infomanagementcenter.com/)** is scheduled for 8-10 April 2024 in Minneapolis. The [call for speakers](https://convex.infomanagementcenter.com/call-for-speakers-2024/) is closed.
    * **[Adobe DITA world](https://2024-adobe-dita-world.meetus.adobeevents.com/)** is scheduled for May 2024. If you are interested in speaking, send an e-mail to techcomm@adobe.com.
-   * **[Boston DITA Users Group](https:/bostondita.org)** April meeting is scheduled for April X. The meeting link is on the BDUG home page at X. 
 
 1. Transition to new OASIS infrastructure: How is it going?
-   * Add info to your profile, especially a photo or image
+   * Meeting invitations and the calendar
+   * Each TC member
+     * Add info to your profile, especially a photo or avatar
+     * Check settings, especially those that relate to privacy
    * [DITA TC e-mail messages with attachments](https://groups.oasis-open.org/discussion/dita-tc-e-mail-messages-with-attachments) (Eberlein, 25 March 2024)
 
 1. **Review A, 2024: Glossentry and <abbreviated-form> elements**
