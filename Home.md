@@ -18,7 +18,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * **[ConVex](https://convex.infomanagementcenter.com/)** is scheduled for 8-10 April 2024 in Minneapolis. The [call for speakers](https://convex.infomanagementcenter.com/call-for-speakers-2024/) is closed.
    * **[Adobe DITA world](https://2024-adobe-dita-world.meetus.adobeevents.com/)** is scheduled for May 2024. If you are interested in speaking, send an e-mail to techcomm@adobe.com.
 
-1. Transition to new OASIS infrastructure: How is it going?
+1. **Transition to new OASIS infrastructure: How is it going?**
    * Meeting invitations and the calendar
    * Each TC member
      * Add info to your profile, especially a photo or avatar
@@ -30,8 +30,10 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * [Interim status of review](https://lists.oasis-open.org/archives/dita/202401/msg00018.html) (Eberlein, 30 January 2024)
    * **NEW** [Final summary of review](https://groups.oasis-open.org/discussion/final-summary-review-a-2024-gloss-entry-topics-and) (Eberlein, 25 March 2024)
 
-1. Gloss group topics: Need for new example for the spec
+1. **Gloss group topics: Need for new example for the spec**
    * [Glossgroup topics: How have you seen them used?](https://groups.oasis-open.org/discussion/glossgroup-topics-how-have-you-seen-them-used) (Eberlein, 25 March 2024)
+
+1. **Navigation and functionality for new wiki** (Wegmann and Rothwell)
 
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
