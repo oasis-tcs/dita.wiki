@@ -12,7 +12,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 **Regrets:** Stan Doherty, Leroy Steinbacher
 
 1. **Approve minutes from previous business meeting**
-   * [19 March 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-19-march-2024) (Harrison, X March 2024)
+   * [19 March 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-19-march-2024) (Harrison, 25 March 2024)
 
 1. **Announcements**
    * **[ConVex](https://convex.infomanagementcenter.com/)** is scheduled for 8-10 April 2024 in Minneapolis. The [call for speakers](https://convex.infomanagementcenter.com/call-for-speakers-2024/) is closed.
