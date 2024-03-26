@@ -16,7 +16,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Announcements**
    * **[ConVex](https://convex.infomanagementcenter.com/)** is scheduled for 8-10 April 2024 in Minneapolis. The [call for speakers](https://convex.infomanagementcenter.com/call-for-speakers-2024/) is closed.
-   * **[Adobe DITA world](https://2024-adobe-dita-world.meetus.adobeevents.com/)** is scheduled for May 2024. If you are interested in speaking, send an e-mail to techcomm@adobe.com.
+   * **[Adobe DITA world](https://2024-adobe-dita-world.meetus.adobeevents.com/)** is scheduled for 11-13 June 2024. If you are interested in speaking, send an e-mail to techcomm@adobe.com.
 
 1. **Transition to new OASIS infrastructure: How is it going?**
    * Meeting invitations and the calendar
