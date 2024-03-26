@@ -5,11 +5,11 @@ The DITA Technical Committee (TC) meets every Tuesday at 11 AM - noon ET. Meetin
 Lots of people have asked where they can download the most recent PDFs of the draft DITA 2.0 specification. You've come to the right place!
 
   * DITA Version 2.0 specification: [Working draft 36, 19 September 2023](https://www.oasis-open.org/apps/org/workgroup/dita/document.php?document_id=71348)
-  * DITA for Technical Content Version 2.0 specification: [Working draft 17, 01 November 2023](https://www.oasis-open.org/apps/org/workgroup/dita/document.php?document_id=71478)
+  * DITA for Technical Content Version 2.0 specification: [Working draft 18, 26 March 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71760&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
 
 ## Agenda, 26 March 2024
 
-**Regrets:** Stan Doherty
+**Regrets:** Stan Doherty, Leroy Steinbacher
 
 1. **Approve minutes from previous business meeting**
    * [19 March 2024](X) (Harrison, X March 2024)
