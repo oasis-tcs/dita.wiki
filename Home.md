@@ -9,7 +9,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 ## Agenda, 26 March 2024
 
-**Regrets:** Stan Doherty, Leroy Steinbacher
+**Regrets:** Leroy Steinbacher
 
 1. **Approve minutes from previous business meeting**
    * [19 March 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-19-march-2024) (Harrison, 25 March 2024)
