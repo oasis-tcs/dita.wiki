@@ -7,12 +7,12 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 36, 19 September 2023](https://www.oasis-open.org/apps/org/workgroup/dita/document.php?document_id=71348)
   * DITA for Technical Content Version 2.0 specification: [Working draft 18, 26 March 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71760&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
 
-## Agenda, 02 April 2024
+## Agenda, 16 April 2024
 
-**Regrets:** Zoe Lawson, Frank Wegmann
+**Regrets:** 
 
 1. **Approve minutes from previous business meeting**
-   * [26 March 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-26-march-2024) (Harrison, 02 April 2024)
+   * [02 April 2024](X) (Harrison, X April 2024)
 
 1. **Announcements**
    * **[ConVex](https://convex.infomanagementcenter.com/)** is scheduled for 8-10 April 2024 in Minneapolis. The [call for speakers](https://convex.infomanagementcenter.com/call-for-speakers-2024/) is closed.
@@ -23,9 +23,6 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * Each TC member
      * Add info to your profile, especially a photo or avatar
      * Check settings, especially those that relate to privacy
-
-1. **Gloss group: Are we removing this from DITA 2.0?**
-   * 
 
 1. **Navigation and functionality for new wiki** (Wegmann and Rothwell)
 
