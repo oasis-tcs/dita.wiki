@@ -30,7 +30,9 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 1. **Next review of glossentry content?**
    * Update from Stevens?
 
-1. Scheduling reviews of base spec
+1. ****Scheduling reviews of base spec****
+   * [Past DITA 2.0 reviews: Base](https://wiki.oasis-open.org/dita/DITA2.0Reviews#preview)
+   * [(Open) work items from DITA 2.0 base reviews](https://wiki.oasis-open.org/dita/DITA2.0-review-work-items)
 
 1. **Navigation and functionality for new wiki** (Wegmann and Rothwell)
 
