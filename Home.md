@@ -12,7 +12,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 **Regrets:** Frank Wegmann
 
 1. **Approve minutes from previous business meeting**
-   * [02 April 2024](X) (Harrison, X April 2024)
+   * [02 April 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-2-april-2024) (Harrison, 09 April 2024)
 
 1. **Announcements**
    * **[Adobe DITA world](https://2024-adobe-dita-world.meetus.adobeevents.com/)** is scheduled for 11-13 June 2024. If you are interested in speaking, send an e-mail to techcomm@adobe.com.
