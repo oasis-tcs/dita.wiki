@@ -17,6 +17,8 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 1. **Announcements**
    * **[Adobe DITA world](https://2024-adobe-dita-world.meetus.adobeevents.com/)** is scheduled for 11-13 June 2024. If you are interested in speaking, send an e-mail to techcomm@adobe.com.
 
+1. **Report back from ConVEx**
+
 1. **Transition to new OASIS infrastructure: How is it going?**
    * Meeting invitations and the calendar
    * Each TC member
