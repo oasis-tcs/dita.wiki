@@ -27,6 +27,11 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * [Eberlein, 29 April 2024](https://groups.oasis-open.org/discussion/what-does-it-mean-in-plain-language-to-call-dita-a-standard#bmeb4875bd-01d4-4d86-a712-9fe5cd1b70d8)
      * [Doherty, 30 April 2024](https://groups.oasis-open.org/discussion/what-does-it-mean-in-plain-language-to-call-dita-a-standard#bm5615a8a2-e9bf-41d1-908e-ad6b13be167d)
 
+1. **Next review of glossentry content?**
+   * Update from Stevens?
+
+1. Scheduling reviews of base spec
+
 1. **Navigation and functionality for new wiki** (Wegmann and Rothwell)
 
 1. **Action items**
