@@ -1,4 +1,9 @@
 # Current action items
+ * **30 April 2024**
+   * Kris: Correct link to base spec on wiki front page COMPLETED
+   * Kris: Check with Kelly about issues that Frank and Eric are experiencing with the new web site COMPLETED
+   * Kris: Look at e-mail from Joe Russo on dita-users (Feb?) about inability to get to draft spec; post to dita-users COMPLETED
+   * Kris & Robert: Hold a spec editors' call, begin plan for continued reviews of DITA 2.0 base spec COMPLETED
  * **16 January 2024**
    * Robert: Review and merge pull request from Christina (base repo)
    * Robert: Review and merge pull request from Eliot (L&T specializations repo)
