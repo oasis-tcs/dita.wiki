@@ -2,6 +2,40 @@ For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-
 
 # April 2024
 
+## Agenda, 30 April 2024
+
+**Regrets:** Frank Wegmann
+
+1. **Approve minutes from previous business meeting**
+   * [02 April 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-2-april-2024) (Harrison, 09 April 2024)
+
+1. **Announcements**
+   * **[Adobe DITA world](https://2024-adobe-dita-world.meetus.adobeevents.com/)** is scheduled for 11-13 June 2024. If you are interested in speaking, send an e-mail to techcomm@adobe.com.
+
+1. **Report back from ConVEx**
+
+1. **Transition to new OASIS infrastructure: How is it going?**
+   * Meeting invitations and the calendar
+   * Each TC member
+     * Add info to your profile, especially a photo or avatar
+     * Check settings, especially those that relate to privacy
+
+1. **What does it mean -- in plain language -- to call DITA a standard?**
+   * [Eberlein, 29 April 2024](https://groups.oasis-open.org/discussion/what-does-it-mean-in-plain-language-to-call-dita-a-standard#bmeb4875bd-01d4-4d86-a712-9fe5cd1b70d8)
+     * [Doherty, 30 April 2024](https://groups.oasis-open.org/discussion/what-does-it-mean-in-plain-language-to-call-dita-a-standard#bm5615a8a2-e9bf-41d1-908e-ad6b13be167d)
+
+1. **Next review of glossentry content?**
+   * Update from Stevens?
+
+1. ****Scheduling reviews of base spec****
+   * [Past DITA 2.0 reviews: Base](https://wiki.oasis-open.org/dita/DITA2.0Reviews#preview)
+   * [(Open) work items from DITA 2.0 base reviews](https://wiki.oasis-open.org/dita/DITA2.0-review-work-items)
+
+1. **Navigation and functionality for new wiki** (Wegmann and Rothwell)
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
+
 ## Agenda, 02 April 2024
 
 **Regrets:** Zoe Lawson, Frank Wegmann
