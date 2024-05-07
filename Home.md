@@ -9,7 +9,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 ## Agenda, 07 May 2024
 
-**Regrets:** 
+**Regrets:** Scott Hudson
 
 1. **Approve minutes from previous business meeting**
    * [30 April 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-30-april-2024) (Harrison, 07 May 2024)
@@ -23,11 +23,8 @@ Lots of people have asked where they can download the most recent PDFs of the dr
      * Add info to your profile, especially a photo or avatar
      * Check settings, especially those that relate to privacy
 
-1. **Next review of glossentry content?**
-   * Update from Stevens?
-
-1. **Review schedules**
-   * 
+1. **DITA 2.0 reviews**
+   * [Eberlein, 07 May 2024](https://groups.oasis-open.org/discussion/dita-20-reviews)
 
 1. **Navigation and functionality for new wiki** (Wegmann and Rothwell)
 
