@@ -4,7 +4,7 @@ For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-
 
 ## Agenda, 30 April 2024
 
-**Regrets:** Frank Wegmann
+**Regrets:** Frank Wegmann, Scott Hudson, Eliot Kimber
 
 1. **Approve minutes from previous business meeting**
    * [02 April 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-2-april-2024) (Harrison, 09 April 2024)
