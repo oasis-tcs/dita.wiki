@@ -1,5 +1,7 @@
 # Current action items
-
+ 
+ * 14 May 2024
+   * Eliot: Review draft DITA 2.0 spec content about branch filtering and DITAVALREF domain
  * **16 January 2024**
    * Robert: Review and merge pull request from Christina (base repo)
    * Robert: Review and merge pull request from Eliot (L&T specializations repo)
