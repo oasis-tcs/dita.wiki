@@ -1,5 +1,31 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
 
+# May 2024
+
+## Agenda, 07 May 2024
+
+**Regrets:** Scott Hudson
+
+1. **Approve minutes from previous business meeting**
+   * [30 April 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-30-april-2024) (Harrison, 07 May 2024)
+
+1. **Announcements**
+   * **[Adobe DITA world](https://2024-adobe-dita-world.meetus.adobeevents.com/)** is scheduled for 11-13 June 2024. If you are interested in speaking, send an e-mail to techcomm@adobe.com.
+
+1. **Transition to new OASIS infrastructure: How is it going?**
+   * Meeting invitations and the calendar
+   * Each TC member
+     * Add info to your profile, especially a photo or avatar
+     * Check settings, especially those that relate to privacy
+
+1. **DITA 2.0 reviews**
+   * [Eberlein, 07 May 2024](https://groups.oasis-open.org/discussion/dita-20-reviews)
+
+1. **Navigation and functionality for new wiki** (Wegmann and Rothwell)
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
+
 # April 2024
 
 ## Agenda, 30 April 2024
