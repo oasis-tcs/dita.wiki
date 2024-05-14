@@ -2,6 +2,31 @@ For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-
 
 # May 2024
 
+## Agenda, 14 May 2024
+
+**Regrets:** Stan Doherty, Frank Wegmann
+
+1. **Approve minutes from previous business meeting**
+   * [07 May 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-7-may-2024) (Rothwell, 08 May 2024)
+
+1. **Announcements**
+   * **[Adobe DITA world](https://2024-adobe-dita-world.meetus.adobeevents.com/)** is scheduled for 11-13 June 2024. If you are interested in speaking, send an e-mail to techcomm@adobe.com.
+
+1. **Transition to new OASIS infrastructure: How is it going?**
+   * Any issues?
+
+1. **Base spec: Review Aretha Franklin: Specialization elements**
+   * [Eberlein, 14 May 2024](https://groups.oasis-open.org/discussion/base-spec-review-aretha-franklin-specialization-elements-2)
+
+1. **Technical content spec: Review Big Bill Broonzy: Glossentry, take two** 
+   * [Eberlein, 14 May 2024](https://groups.oasis-open.org/discussion/technical-content-spec-review-big-bill-broonzy-glossentry-take-two)
+
+1. **Future DITA 2.0 reviews**
+   * [Eberlein, 07 May 2024](https://groups.oasis-open.org/discussion/dita-20-reviews)
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
+
 ## Agenda, 07 May 2024
 
 **Regrets:** Scott Hudson
