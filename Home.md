@@ -26,6 +26,9 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 1. **Technical content spec: Review Big Bill Broonzy: Glossentry, take two** 
    * [Eberlein, 14 May 2024](https://groups.oasis-open.org/discussion/technical-content-spec-review-big-bill-broonzy-glossentry-take-two)
 
+1. **Future DITA 2.0 reviews**
+   * [Eberlein, 07 May 2024](https://groups.oasis-open.org/discussion/dita-20-reviews)
+
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
 
