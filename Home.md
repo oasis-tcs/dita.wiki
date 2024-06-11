@@ -15,7 +15,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * [14 May 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-14-may-2024) (Harrison, 14 May 2024)
 
 1. **Announcements**
-   * **[Adobe DITA world](https://2024-adobe-dita-world.meetus.adobeevents.com/)** is scheduled for 11-13 June 2024. You still can register!
+   * **[Adobe DITA world](https://2024-adobe-dita-world.meetus.adobeevents.com/)** is scheduled for 11-13 June 2024. You still can [register](https://2024-adobe-dita-world.meetus.adobeevents.com/register/)!
 
 1. **Update from Eberlein**
 
