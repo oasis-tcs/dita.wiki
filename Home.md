@@ -20,15 +20,8 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 1. **Transition to new OASIS infrastructure: How is it going?**
    * Any issues?
 
-1. **Base spec: Review Aretha Franklin: Specialization elements**
-   * [Eberlein, 14 May 2024](https://groups.oasis-open.org/discussion/base-spec-review-aretha-franklin-specialization-elements-2)
-
-1. **Technical content spec: Review Big Bill Broonzy: Glossentry, take two** 
-   * [Eberlein, 14 May 2024](https://groups.oasis-open.org/discussion/technical-content-spec-review-big-bill-broonzy-glossentry-take-two)
-
-1. **Future DITA 2.0 reviews**
-   * [Eberlein, 07 May 2024](https://groups.oasis-open.org/discussion/dita-20-reviews)
-   * **NEW** Subject for next review, what's needed from TC members (Anderson)
+1. Next review: Indexing
+   * [Eberlein, 18 June 2024](https://groups.oasis-open.org/discussion/next-review-indexing)
 
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
