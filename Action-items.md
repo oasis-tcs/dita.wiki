@@ -1,5 +1,6 @@
 # Current action items
- 
+ * 11 June 2024
+   * Robert: Remove unknown and state element from grammar files and spec
  * 14 May 2024
    * Eliot: Review draft DITA 2.0 spec content about branch filtering and DITAVALREF domain
  * **16 January 2024**
