@@ -8,6 +8,7 @@ For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-
 
 1. **Approve minutes from previous business meeting**
    * [11 June 2024](https://groups.oasis-open.org/discussion/tc-meeting-minutes-for-11-june-2024-corrected) (Harrison, 17 June 2024)
+     * [Corrections from Bob Johnson](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-18-june-2024#bm088c086f-4f53-4bf7-bf0a-00cbd74c4dfb)
 
 1. **Announcements**
    * 
