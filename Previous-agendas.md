@@ -2,6 +2,25 @@ For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-
 
 # June 2024
 
+## Agenda, 18 June 2024
+
+**Regrets:** Scott Hudson, Christina Rothwell
+
+1. **Approve minutes from previous business meeting**
+   * [11 June 2024](https://groups.oasis-open.org/discussion/tc-meeting-minutes-for-11-june-2024-corrected) (Harrison, 17 June 2024)
+
+1. **Announcements**
+   * 
+
+1. **Transition to new OASIS infrastructure: How is it going?**
+   * Any issues?
+
+1. Next review: Indexing
+   * [Eberlein, 18 June 2024](https://groups.oasis-open.org/discussion/next-review-indexing)
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
+
 ## Agenda, 11 June 2024
 
 **Regrets:** 
