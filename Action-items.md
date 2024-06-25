@@ -1,8 +1,7 @@
 # Current action items
- * 11 June 2024
-   * Robert: Remove unknown and state element from grammar files and spec
- * 14 May 2024
-   * Eliot: Review draft DITA 2.0 spec content about branch filtering and DITAVALREF domain
+ * **25 June 2024**
+   * Nancy: Investigate how to get link to home page of wiki on the "official home page"
+   * Kris: Talk to OASIS about our need to reference unique e-mails, not just threaded "discussion items"
  * **16 January 2024**
    * Robert: Review and merge pull request from Christina (base repo)
    * Robert: Review and merge pull request from Eliot (L&T specializations repo)
@@ -23,6 +22,10 @@
     * Kris: Sketch out organization of "Changes from DITA 1.3 to DITA 2.0" topics for base spec
 
 # Archived action items
+ * 11 June 2024
+   * Robert: Remove unknown and state element from grammar files and spec COMPLETED
+ * 14 May 2024
+   * Eliot: Review draft DITA 2.0 spec content about branch filtering and DITAVALREF domain COMPLETED
  * **30 April 2024**
    * Kris: Correct link to base spec on wiki front page COMPLETED
    * Kris: Check with Kelly about issues that Frank and Eric are experiencing with the new web site COMPLETED
