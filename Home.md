@@ -9,7 +9,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 ## Agenda, 25 June 2024
 
-**Regrets:** Leroy Steinbacher
+**Regrets:** Leroy Steinbacher, Eric Sirois
 
 1. **Approve minutes from previous business meeting**
    * [18 June 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-18-june-2024) (Harrison, 25 June 2024)
