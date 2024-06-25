@@ -7,12 +7,12 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 37, 14 May 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71909&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
   * DITA for Technical Content Version 2.0 specification: [Working draft 19, 14 May 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71911&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
 
-## Agenda, 18 June 2024
+## Agenda, 25 June 2024
 
-**Regrets:** 
+**Regrets:** Leroy Steinbacher
 
 1. **Approve minutes from previous business meeting**
-   * [11 June 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-11-june-2024) (Harrison, 17 June 2024)
+   * [18 June 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-18-june-2024) (Harrison, 25 June 2024)
 
 1. **Announcements**
    * 
@@ -20,8 +20,8 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 1. **Transition to new OASIS infrastructure: How is it going?**
    * Any issues?
 
-1. Next review: Indexing
-   * [Eberlein, 18 June 2024](https://groups.oasis-open.org/discussion/next-review-indexing)
+1. Review Clifton Chenier: Indexes and indexing elements
+   * [Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-clifton-chenier-indexes-and-index-elements)
 
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
