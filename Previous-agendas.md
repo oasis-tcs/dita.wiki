@@ -2,6 +2,25 @@ For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-
 
 # June 2024
 
+## Agenda, 25 June 2024
+
+**Regrets:** Leroy Steinbacher, Eric Sirois
+
+1. **Approve minutes from previous business meeting**
+   * [18 June 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-18-june-2024) (Harrison, 25 June 2024)
+
+1. **Announcements**
+   * 
+
+1. **Transition to new OASIS infrastructure: How is it going?**
+   * Any issues?
+
+1. Review Clifton Chenier: Indexes and indexing elements
+   * [Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-clifton-chenier-indexes-and-index-elements)
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
+
 ## Agenda, 18 June 2024
 
 **Regrets:** Scott Hudson, Christina Rothwell
