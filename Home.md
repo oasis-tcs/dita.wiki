@@ -28,7 +28,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * Summary of participation and review comments
    * Questions to consider
      * Do we remove implementation details? (The spec should focus on what DITA markup means.)
-     * Do we remove normative statements about errors? (The spec should not mandate what is or is not a content error.)
+     * Do we remove normative statements about errors? (The spec should not mandate what is or is not a valid way to render an index.)
      * What should the spec state about index ranges?
 
 1. **Action items**
