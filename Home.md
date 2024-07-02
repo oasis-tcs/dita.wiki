@@ -9,7 +9,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 ## Agenda, 02 July 2024
 
-**Regrets:** Scott Hudson
+**Regrets:** Scott Hudson, Stan Doherty
 
 1. **Approve minutes from previous business meeting**
    * [25 June 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-25-june-2024) (Harrison, 02 July 2024)
