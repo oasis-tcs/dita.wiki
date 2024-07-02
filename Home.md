@@ -20,11 +20,16 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 1. **Transition to new OASIS infrastructure: How is it going?**
    * Any issues?
 
-1. 
+1. Question about titles in examples
+   * [Robert Anderson, 30 June 2024](https://groups.oasis-open.org/discussion/question-about-titles-in-example)
 
 1. Review Clifton Chenier: Indexes and indexing elements
    * [Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-clifton-chenier-indexes-and-index-elements)
    * Summary of participation and review comments
+   * Questions to consider
+     * Do we remove implementation details? (The spec should focus on what DITA markup means.)
+     * Do we remove normative statements about errors? (The spec should not mandate what is or is not a content error.)
+     * What should the spec state about index ranges?
 
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
