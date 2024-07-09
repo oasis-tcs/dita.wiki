@@ -1,5 +1,34 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
 
+# July 2024
+
+## Agenda, 02 July 2024
+
+**Regrets:** Scott Hudson, Stan Doherty
+
+1. **Approve minutes from previous business meeting**
+   * [25 June 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-25-june-2024) (Harrison, 02 July 2024)
+
+1. **Announcements**
+   * 
+
+1. **Transition to new OASIS infrastructure: How is it going?**
+   * Any issues?
+
+1. Question about titles in examples
+   * [Robert Anderson, 30 June 2024](https://groups.oasis-open.org/discussion/question-about-titles-in-example)
+
+1. Review Clifton Chenier: Indexes and indexing elements
+   * [Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-clifton-chenier-indexes-and-index-elements)
+   * Summary of participation and review comments
+   * Questions to consider
+     * Do we remove implementation details? (The spec should focus on what DITA markup means.)
+     * Do we remove normative statements about errors? (The spec should not mandate what is or is not a valid way to render an index.)
+     * What should the spec state about index ranges?
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
+
 # June 2024
 
 ## Agenda, 25 June 2024
