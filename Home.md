@@ -23,10 +23,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 1. Review Clifton Chenier: Indexes and indexing elements
    * [Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-clifton-chenier-indexes-and-index-elements)
    * Summary of participation and review comments
-   * Questions to consider
-     * Do we remove implementation details? (The spec should focus on what DITA markup means.)
-     * Do we remove normative statements about errors? (The spec should not mandate what is or is not a valid way to render an index.)
-     * What should the spec state about index ranges?
+   * Updates from editors?
 
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
