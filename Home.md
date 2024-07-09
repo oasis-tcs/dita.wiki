@@ -7,21 +7,18 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 37, 14 May 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71909&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
   * DITA for Technical Content Version 2.0 specification: [Working draft 19, 14 May 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71911&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
 
-## Agenda, 02 July 2024
+## Agenda, 09 July 2024
 
-**Regrets:** Scott Hudson, Stan Doherty
+**Regrets:** Stan Doherty, Scott Hudson
 
 1. **Approve minutes from previous business meeting**
-   * [25 June 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-25-june-2024) (Harrison, 02 July 2024)
+   * [08 July 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-2-july-2024) (Harrison, 09 July 2024)
 
 1. **Announcements**
    * 
 
 1. **Transition to new OASIS infrastructure: How is it going?**
    * Any issues?
-
-1. Question about titles in examples
-   * [Robert Anderson, 30 June 2024](https://groups.oasis-open.org/discussion/question-about-titles-in-example)
 
 1. Review Clifton Chenier: Indexes and indexing elements
    * [Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-clifton-chenier-indexes-and-index-elements)
