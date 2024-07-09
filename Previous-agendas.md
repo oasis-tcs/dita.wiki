@@ -7,7 +7,7 @@ For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-
 **Regrets:** Stan Doherty, Scott Hudson, Eliot Kimber
 
 1. **Approve minutes from previous business meeting**
-   * [08 July 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-2-july-2024) (Harrison, 09 July 2024)
+   * [02 July 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-2-july-2024) (Harrison, 09 July 2024)
 
 1. **Announcements**
    * 
