@@ -9,7 +9,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 ## Agenda, 09 July 2024
 
-**Regrets:** Stan Doherty, Scott Hudson
+**Regrets:** Stan Doherty, Scott Hudson, Eliot Kimber
 
 1. **Approve minutes from previous business meeting**
    * [08 July 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-2-july-2024) (Harrison, 09 July 2024)
@@ -22,9 +22,8 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. Review Clifton Chenier: Indexes and indexing elements
    * [Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-clifton-chenier-indexes-and-index-elements)
-   * Summary of participation and review comments
-   * Updates from editors?
-
+   * Summary of rules to be removed
+   * Boundaries for ranges
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
 
