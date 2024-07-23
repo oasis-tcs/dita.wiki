@@ -7,22 +7,27 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 37, 14 May 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71909&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
   * DITA for Technical Content Version 2.0 specification: [Working draft 19, 14 May 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71911&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
 
-## Agenda, 16 July 2024
+## Agenda, 23 July 2024
 
-**Regrets:** Frank Wegmann
+**Regrets:** Frank Wegmann, Robert Anderson
 
 1. **Approve minutes from previous business meeting**
-   * [09 July 2024](X) (Harrison, X July 2024)
+   * [09 July 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-9-july-2024) (Rothwell, 09 July 2024)
 
 1. **Announcements**
 
 1. **Transition to new OASIS infrastructure: How is it going?**
    * Any issues?
 
-1. Review Clifton Chenier: Indexes and indexing elements
+1. **Definition of index**
+   * [Definition](https://groups.oasis-open.org/discussion/action-item-definition-of-index) (Kimber, 15 July 2024)
+
+1. E-mails to dita-comment
+   * [questions about the DITAVAL "passthrough" action](https://groups.oasis-open.org/discussion/questions-about-the-ditaval-passthrough-action) (Chris Papademetrious, 20 July 2024)
+
+1. **Review Clifton Chenier: Indexes and indexing elements**
    * [Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-clifton-chenier-indexes-and-index-elements)
-   * Summary of rules to be removed
-   * Boundaries for ranges
+   * Update from editors
 
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
