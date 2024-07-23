@@ -2,6 +2,36 @@ For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-
 
 # July 2024
 
+## Agenda, 23 July 2024
+
+**Regrets:** Frank Wegmann, Robert Anderson (Dawn Stevens and Zoe Lawson might be late)
+
+1. **Approve minutes from previous business meeting**
+   * [09 July 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-9-july-2024) (Rothwell, 09 July 2024)
+
+1. **Announcements**
+
+1. **Transition to new OASIS infrastructure: How is it going?**
+   * Any issues?
+
+1. **Definition of index**
+   * [Definition](https://groups.oasis-open.org/discussion/action-item-definition-of-index) (Kimber, 15 July 2024)
+
+1. E-mails to dita-comment
+   * [questions about the DITAVAL "passthrough" action](https://groups.oasis-open.org/discussion/questions-about-the-ditaval-passthrough-action) (Chris Papademetrious, 20 July 2024)
+     * [Thoughts by Kimber](https://groups.oasis-open.org/discussion/dita-comment-question-about-ditaval-passthrough) (Kimber, 21 July 2024)
+   * Relevant portions of DITA 2.0 draft spec:
+     * [Conditional processing attribute values with groups](https://dita-lang.org/dita/archspec/base/usage-of-conditional-processing-attribute-groups)
+     * [prop element](https://dita-lang.org/dita/langref/ditaval/prop)
+
+
+1. **Review Clifton Chenier: Indexes and indexing elements**
+   * [Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-clifton-chenier-indexes-and-index-elements)
+   * Update from editors
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
+
 ## Agenda, 09 July 2024
 
 **Regrets:** Stan Doherty, Scott Hudson, Eliot Kimber
