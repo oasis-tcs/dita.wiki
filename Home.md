@@ -27,7 +27,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
      * [Thoughts by Kimber](https://groups.oasis-open.org/discussion/dita-comment-question-about-ditaval-passthrough) (Kimber, 21 July 2024)
    * Relevant portions of DITA spec:
      * [DITA 2.0 draft: Conditional processing attribute values with groups](https://dita-lang.org/dita/archspec/base/usage-of-conditional-processing-attribute-groups)
-     * [<prop> element](https://dita-lang.org/dita/langref/ditaval/prop)
+     * [prop element](https://dita-lang.org/dita/langref/ditaval/prop)
 
 
 1. **Review Clifton Chenier: Indexes and indexing elements**
