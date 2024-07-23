@@ -25,6 +25,10 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 1. E-mails to dita-comment
    * [questions about the DITAVAL "passthrough" action](https://groups.oasis-open.org/discussion/questions-about-the-ditaval-passthrough-action) (Chris Papademetrious, 20 July 2024)
      * [Thoughts by Kimber](https://groups.oasis-open.org/discussion/dita-comment-question-about-ditaval-passthrough) (Kimber, 21 July 2024)
+   * Relevant portions of DITA spec:
+     * [DITA 1.3: 2.4.3.1 Conditional processing values and groups](https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/usage-of-conditional-processing-attributes.html#usage-of-conditional-processing-attributes)
+     * [DITA 2.0 draft: Conditional processing attribute values with groups](https://dita-lang.org/dita/archspec/base/usage-of-conditional-processing-attribute-groups)
+
 
 1. **Review Clifton Chenier: Indexes and indexing elements**
    * [Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-clifton-chenier-indexes-and-index-elements)
