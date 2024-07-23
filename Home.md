@@ -24,6 +24,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. E-mails to dita-comment
    * [questions about the DITAVAL "passthrough" action](https://groups.oasis-open.org/discussion/questions-about-the-ditaval-passthrough-action) (Chris Papademetrious, 20 July 2024)
+     * [Thoughts by Kimber](https://groups.oasis-open.org/discussion/dita-comment-question-about-ditaval-passthrough) (Kimber, 21 July 2024)
 
 1. **Review Clifton Chenier: Indexes and indexing elements**
    * [Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-clifton-chenier-indexes-and-index-elements)
