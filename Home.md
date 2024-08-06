@@ -9,7 +9,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 ## Agenda, 06 August 2024
 
-**Regrets:** Frank Wegmann, Dawn Stevens,
+**Regrets:** Frank Wegmann, Dawn Stevens, Zoe Lawson
 
 1. **Approve minutes from previous business meeting**
    * [23 July 2024](https://groups.oasis-open.org/discussion/oasis-darwin-information-typing-architecture-dita-tc-dita-tc-meeting-minutes-23-july-2024-with-fixed-link-for-previous-meeting-minutes) (Rothwell, 24 July 2024)
