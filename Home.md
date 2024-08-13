@@ -7,12 +7,12 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 37, 14 May 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71909&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
   * DITA for Technical Content Version 2.0 specification: [Working draft 19, 14 May 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71911&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
 
-## Agenda, 06 August 2024
+## Agenda, 13 August 2024
 
-**Regrets:** Frank Wegmann, Dawn Stevens, Zoe Lawson
+**Regrets:** Frank Wegmann
 
 1. **Approve minutes from previous business meeting**
-   * [23 July 2024](https://groups.oasis-open.org/discussion/oasis-darwin-information-typing-architecture-dita-tc-dita-tc-meeting-minutes-23-july-2024-with-fixed-link-for-previous-meeting-minutes) (Rothwell, 24 July 2024)
+   * [06 August 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-6-august-2024) (Harrison, 11 July 2024)
 
 1. **Announcements**
    
