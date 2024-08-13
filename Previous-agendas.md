@@ -1,5 +1,36 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
 
+# August 2024
+
+## Agenda, 06 August 2024
+
+**Regrets:** Frank Wegmann, Dawn Stevens, Zoe Lawson
+
+1. **Approve minutes from previous business meeting**
+   * [23 July 2024](https://groups.oasis-open.org/discussion/oasis-darwin-information-typing-architecture-dita-tc-dita-tc-meeting-minutes-23-july-2024-with-fixed-link-for-previous-meeting-minutes) (Rothwell, 24 July 2024)
+
+1. **Announcements**
+   
+   * Boston DITA Users Group August meeting for August: Dr. Harald Stadlebauer will speak on integration of the Intelligent Information Request and Delivery Standard (iiRDS). https://bostondita.org/
+
+1. **Transition to new OASIS infrastructure: How is it going?**
+   * Any issues?
+
+1. E-mails to dita-comment
+   * [questions about the DITAVAL "passthrough" action](https://groups.oasis-open.org/discussion/questions-about-the-ditaval-passthrough-action) (Chris Papademetrious, 20 July 2024)
+     * [Thoughts by Kimber](https://groups.oasis-open.org/discussion/dita-comment-question-about-ditaval-passthrough) (Kimber, 21 July 2024)
+   * Relevant portions of DITA 2.0 draft spec:
+     * [Conditional processing attribute values with groups](https://dita-lang.org/dita/archspec/base/usage-of-conditional-processing-attribute-groups)
+     * [prop element](https://dita-lang.org/dita/langref/ditaval/prop)
+
+
+1. **Review Clifton Chenier: Indexes and indexing elements**
+   * [Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-clifton-chenier-indexes-and-index-elements)
+   * Update from editors
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
+
 # July 2024
 
 ## Agenda, 23 July 2024
