@@ -16,7 +16,8 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Announcements**
    
-   * Boston DITA Users Group August meeting for August: Dr. Harald Stadlebauer will speak on integration of the Intelligent Information Request and Delivery Standard (iiRDS). https://bostondita.org/
+   * Boston DITA Users Group August meeting for August: Dr. Harald Stadlebauer will speak on integration of the Intelligent Information Request and Delivery Standard (iiRDS). https://bostondita.org/ ZOOM = https://us02web.zoom.us/j/89420829379 (Meeting ID: 894 2082 9379 / Passcode: 298372)
+
 
 1. **Transition to new OASIS infrastructure: How is it going?**
    * Any issues?
