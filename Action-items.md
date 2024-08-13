@@ -1,9 +1,12 @@
 # Current action items
 
+ * **06 August 2024**
+   * Kris: Respond to Chris P's e-mail to dita-comment
+   * Kris: Merge pull requests to specializations repo
  * **16 January 2024**
    * Robert: Review and merge pull request from Christina (base repo)
-   * Robert: Review and merge pull request from Eliot (L&T specializations repo)
-   * Kris: Add agenda item about doing a QA on the L&T specializations repo.
+   * Robert: Review and merge pull request from Eliot (specializations repo)
+   * Kris: Add agenda item about doing a QA on the specializations repo
    * Kris: Update PDF of troubleshooting committee note
  * **10 October 2023**
    * Kris: Send e-mail about close of the bookmap review
