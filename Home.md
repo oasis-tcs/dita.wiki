@@ -24,6 +24,9 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 1. **Review Clifton Chenier: Indexes and indexing elements**
    * [Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-clifton-chenier-indexes-and-index-elements)
    * Update from editors
+   * See of resolved comments from the Chenier review: https://groups.oasis-open.org/discussion/pdf-for-new-indexing-review
+
+1. **New indexing review: Dave Alvin**
 
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
