@@ -20,8 +20,8 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * Call for speakers: ConVEx
 
 1. **New indexing review: Dave Alvin**
-   * [Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-dave-alvin-indexes-and-index-elements-take-two)
-   * [Interim status of review](https://groups.oasis-open.org/discussion/update-on-2nd-indexing-review-dave-alvin)
+   * [14 August 2024: Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-dave-alvin-indexes-and-index-elements-take-two)
+   * [26 August 2024: Interim status of review](https://groups.oasis-open.org/discussion/update-on-2nd-indexing-review-dave-alvin)
 
 1. **Open items from Dave Alvin review**
    * [26 August 2004: E-mail from Eberlein](https://groups.oasis-open.org/discussion/open-items-from-indexing-review-dave-alvin)
