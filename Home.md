@@ -7,27 +7,24 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 38, 26 August 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72167&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
   * DITA for Technical Content Version 2.0 specification: [Working draft 19, 14 May 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71911&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
 
-## Agenda, 13 August 2024
+## Agenda, 27 August 2024
 
-**Regrets:** Frank Wegmann
+**Regrets:** 
 
 1. **Approve minutes from previous business meeting**
-   * [06 August 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-6-august-2024) (Harrison, 11 July 2024)
+   * [13 August 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-13-august-2024) (Harrison, 15 August 2024)
 
 1. **Announcements**
    
-   * Boston DITA Users Group August meeting for August: Dr. Harald Stadlebauer will speak on integration of the Intelligent Information Request and Delivery Standard (iiRDS). https://bostondita.org/ ZOOM = https://us02web.zoom.us/j/89420829379 (Meeting ID: 894 2082 9379 / Passcode: 298372)
-
-
-1. **Transition to new OASIS infrastructure: How is it going?**
-   * Any issues?
-
-1. **Review Clifton Chenier: Indexes and indexing elements**
-   * [Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-clifton-chenier-indexes-and-index-elements)
-   * Update from editors
-   * See of resolved comments from the Chenier review: https://groups.oasis-open.org/discussion/pdf-for-new-indexing-review
+   * Call for speakers: DITA Europe
+   * Call for speakers: ConVEx
 
 1. **New indexing review: Dave Alvin**
+   * [Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-dave-alvin-indexes-and-index-elements-take-two)
+   * [Interim status of review](https://groups.oasis-open.org/discussion/update-on-2nd-indexing-review-dave-alvin)
+
+1. **Open items from Dave Alvin review**
+   * [26 August 2004: E-mail from Eberlein](https://groups.oasis-open.org/discussion/open-items-from-indexing-review-dave-alvin)
 
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
