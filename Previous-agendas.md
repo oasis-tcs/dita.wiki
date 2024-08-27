@@ -2,6 +2,31 @@ For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-
 
 # August 2024
 
+## Agenda, 27 August 2024
+
+**Regrets:** 
+
+1. **Approve minutes from previous business meeting**
+   * [13 August 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-13-august-2024) (Harrison, 15 August 2024)
+
+1. **Announcements**
+   
+   * [Call for speakers](https://ditaeurope.infomanagementcenter.com/call-for-speakers/): DITA Europe, 17-18 February 2025, Copenhagen, Denmark. Deadline is 01 October 2024.
+   * [Call for speakers](https://convex.infomanagementcenter.com/call-for-speakers-2025/): ConVEx 2025, 07-09 April 2025, San Jose, CA
+
+1. **New indexing review: Dave Alvin**
+   * [14 August 2024: Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-dave-alvin-indexes-and-index-elements-take-two)
+   * [26 August 2024: Interim status of review](https://groups.oasis-open.org/discussion/update-on-2nd-indexing-review-dave-alvin)
+
+1. **Open items from Dave Alvin review**
+   * [26 August 2004: E-mail from Eberlein](https://groups.oasis-open.org/discussion/open-items-from-indexing-review-dave-alvin)
+
+1. **FW: Increasing confusion around LwDITA versions**
+   * [E-mail forwarded by Eberlein, 27 August 2024](https://groups.oasis-open.org/discussion/fw-increasing-confusion-around-lwdita-versions-1)
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
+
 ## Agenda, 13 August 2024
 
 **Regrets:** Frank Wegmann
