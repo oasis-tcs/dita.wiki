@@ -16,8 +16,8 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Announcements**
    
-   * [Call for speakers](https://ditaeurope.infomanagementcenter.com/call-for-speakers/): DITA Europe, 17-18 2025, Copenhagen, Denmark. Deadline is 01 October 2024.
-   * [Call for speakers](https://ditaeurope.infomanagementcenter.com/call-for-speakers/): ConVEx 2025, 07 - 09 Aoril 2025
+   * [Call for speakers](https://ditaeurope.infomanagementcenter.com/call-for-speakers/): DITA Europe, 17-18 February 2025, Copenhagen, Denmark. Deadline is 01 October 2024.
+   * [Call for speakers](https://ditaeurope.infomanagementcenter.com/call-for-speakers/): ConVEx 2025, 07 - 09 April 2025
 
 1. **New indexing review: Dave Alvin**
    * [14 August 2024: Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-dave-alvin-indexes-and-index-elements-take-two)
