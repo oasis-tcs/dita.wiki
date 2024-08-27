@@ -26,6 +26,9 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 1. **Open items from Dave Alvin review**
    * [26 August 2004: E-mail from Eberlein](https://groups.oasis-open.org/discussion/open-items-from-indexing-review-dave-alvin)
 
+1. **FW: Increasing confusion around LwDITA versions**
+   * [E-mail forwarded by Eberlein, 27 August 2024](https://groups.oasis-open.org/discussion/fw-increasing-confusion-around-lwdita-versions-1)
+
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
 
