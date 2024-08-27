@@ -7,24 +7,22 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 38, 26 August 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72167&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
   * DITA for Technical Content Version 2.0 specification: [Working draft 19, 14 May 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71911&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
 
-## Agenda, 27 August 2024
+## Agenda, 03 September 2024
 
 **Regrets:** 
 
 1. **Approve minutes from previous business meeting**
-   * [13 August 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-13-august-2024) (Harrison, 15 August 2024)
+   * [27 August 2024](X) (Harrison, 15 August 2024)
 
 1. **Announcements**
    
    * [Call for speakers](https://ditaeurope.infomanagementcenter.com/call-for-speakers/): DITA Europe, 17-18 February 2025, Copenhagen, Denmark. Deadline is 01 October 2024.
    * [Call for speakers](https://convex.infomanagementcenter.com/call-for-speakers-2025/): ConVEx 2025, 07-09 April 2025, San Jose, CA
 
-1. **New indexing review: Dave Alvin**
+1. **Indexing review: Dave Alvin**
    * [14 August 2024: Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-dave-alvin-indexes-and-index-elements-take-two)
    * [26 August 2024: Interim status of review](https://groups.oasis-open.org/discussion/update-on-2nd-indexing-review-dave-alvin)
-
-1. **Open items from Dave Alvin review**
-   * [26 August 2004: E-mail from Eberlein](https://groups.oasis-open.org/discussion/open-items-from-indexing-review-dave-alvin)
+   * Final status of review
 
 1. **FW: Increasing confusion around LwDITA versions**
    * [E-mail forwarded by Eberlein, 27 August 2024](https://groups.oasis-open.org/discussion/fw-increasing-confusion-around-lwdita-versions-1)
