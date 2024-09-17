@@ -19,6 +19,10 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * [Call for speakers](https://ditaeurope.infomanagementcenter.com/call-for-speakers/): DITA Europe, 17-18 February 2025, Copenhagen, Denmark. Deadline is 01 October 2024.
    * [Call for speakers](https://convex.infomanagementcenter.com/call-for-speakers-2025/): ConVEx 2025, 07-09 April 2025, San Jose, CA
 
+1. **Indexing review**
+   * [Wording for indexing range info that we agreed upon at this week's TC meeting](https://groups.oasis-open.org/discussion/wording-for-indexing-range-info-that-we-agreed-upon-at-this-weeks-tc-meeting) (Eberlein)
+     * [Response](https://groups.oasis-open.org/discussion/wording-for-indexing-range-info-that-we-agreed-upon-at-this-weeks-tc-meeting#bm456b0b64-07a2-449d-b48f-60ff80541987)
+
 1. **Conref review: Ella Fitzgerald**
    * [PDF](https://groups.oasis-open.org/discussion/dita-20-review-e-conref-uploaded)
    * [Content Fusion review] (X)
