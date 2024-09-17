@@ -26,7 +26,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 1. **Conref review: Ella Fitzgerald**
    * [Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-ella-fitzgerald-all-about-content-referencing) (Anderson, 17 September 2024)
    * [PDF](https://groups.oasis-open.org/discussion/dita-20-review-e-conref-uploaded)
-   * [Content Fusion review] (https://fusion.oxygenxml.com/tasks/ngbco2onlce6jm39qa6r07d2bvgtohtl5c5in7ohj0nmkckr/)
+   * [Content Fusion review](https://fusion.oxygenxml.com/tasks/ngbco2onlce6jm39qa6r07d2bvgtohtl5c5in7ohj0nmkckr)
 
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
