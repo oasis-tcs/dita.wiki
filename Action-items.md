@@ -1,5 +1,8 @@
 # Current action items
-
+ * **27 August 2024**
+   * Kris: Respond to Adam Retter
+   * Frank: Respond to Adam Retter (COMPLETED)
+   * Kris: Add link to LwDITA spec draft to TC wiki
  * **06 August 2024**
    * Kris: Respond to Chris P's e-mail to dita-comment
    * Kris: Merge pull requests to specializations repo
