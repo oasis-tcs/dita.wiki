@@ -19,6 +19,10 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * [Call for speakers](https://ditaeurope.infomanagementcenter.com/call-for-speakers/): DITA Europe, 17-18 February 2025, Copenhagen, Denmark. Deadline is 01 October 2024.
    * [Call for speakers](https://convex.infomanagementcenter.com/call-for-speakers-2025/): ConVEx 2025, 07-09 April 2025, San Jose, CA
 
+1. **Warehouse (library) topics vs reusable component topics**
+   * [E-mail from Eberlein, 21 September 2024](https://groups.oasis-open.org/discussion/warehouse-library-topics-vs-reusable-component-topics)
+   * Response by Kimber, then Eberlein
+
 1. **Conref review: Ella Fitzgerald**
    * [Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-ella-fitzgerald-all-about-content-referencing) (Anderson, 17 September 2024)
    * [PDF](https://groups.oasis-open.org/discussion/dita-20-review-e-conref-uploaded)
