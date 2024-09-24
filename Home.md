@@ -28,6 +28,8 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * [PDF](https://groups.oasis-open.org/discussion/dita-20-review-e-conref-uploaded)
    * [Content Fusion review](https://fusion.oxygenxml.com/tasks/ngbco2onlce6jm39qa6r07d2bvgtohtl5c5in7ohj0nmkckr)
    * Update on review
+     * [Participation as of 24 September 2024](https://groups.oasis-open.org/discussion/participation-in-conref-review-so-far)
+     * Trends?
 
 1. **Question about conref and generalization**
    * [E-mail from Anderson, 24 September 2024](https://groups.oasis-open.org/discussion/question-about-conref-and-generalization)
