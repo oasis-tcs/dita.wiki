@@ -1,4 +1,6 @@
 # Current action items
+ * 17 September 2024
+   * Kris: Check with Eliot about definition of "leaf <indexterm>"
  * **27 August 2024**
    * Kris: Respond to Adam Retter
    * Frank: Respond to Adam Retter (COMPLETED)
