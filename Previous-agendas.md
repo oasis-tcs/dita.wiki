@@ -1,5 +1,39 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
+
+# October 2024
+
 # September 2024
+
+## Agenda, 24 September 2024
+
+**Regrets:** 
+
+1. **Approve minutes from previous business meeting**
+   * [17 September 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-17-september-2024) (Harrison, 23 September 2024)
+
+1. **Announcements**
+   
+   * [Call for speakers](https://ditaeurope.infomanagementcenter.com/call-for-speakers/): DITA Europe, 17-18 February 2025, Copenhagen, Denmark. Deadline is 01 October 2024.
+   * [Call for speakers](https://convex.infomanagementcenter.com/call-for-speakers-2025/): ConVEx 2025, 07-09 April 2025, San Jose, CA
+
+1. **Warehouse (library) topics vs reusable component topics**
+   * [E-mail from Eberlein, 21 September 2024](https://groups.oasis-open.org/discussion/warehouse-library-topics-vs-reusable-component-topics)
+   * Response by Kimber, then Eberlein
+
+1. **Conref review: Ella Fitzgerald**
+   * [Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-ella-fitzgerald-all-about-content-referencing) (Anderson, 17 September 2024)
+   * [PDF](https://groups.oasis-open.org/discussion/dita-20-review-e-conref-uploaded)
+   * [Content Fusion review](https://fusion.oxygenxml.com/tasks/ngbco2onlce6jm39qa6r07d2bvgtohtl5c5in7ohj0nmkckr)
+   * Update on review
+     * [Participation as of 24 September 2024](https://groups.oasis-open.org/discussion/participation-in-conref-review-so-far)
+     * Trends?
+
+1. **Question about conref and generalization**
+   * [E-mail from Anderson, 24 September 2024](https://groups.oasis-open.org/discussion/question-about-conref-and-generalization)
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
+
 
 ## Agenda, 17 September 2024
 
