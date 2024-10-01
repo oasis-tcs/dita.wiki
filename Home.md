@@ -27,6 +27,9 @@ Lots of people have asked where they can download the most recent PDFs of the dr
      * [Participation as of 01 October 2024](https://groups.oasis-open.org/discussion/participation-in-conref-review-as-of-01-october-2024)
      * Trends?
 
+1. **Need for better conref examples**
+   * [E-mail from Eberlein, 01 October 2024](https://groups.oasis-open.org/discussion/need-for-better-conref-examples)
+
 1. **Question about conref and generalization**
    * [E-mail from Anderson, 24 September 2024](https://groups.oasis-open.org/discussion/question-about-conref-and-generalization)
 
