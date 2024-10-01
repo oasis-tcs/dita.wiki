@@ -7,21 +7,17 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 38, 26 August 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72167&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
   * DITA for Technical Content Version 2.0 specification: [Working draft 19, 14 May 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71911&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
 
-## Agenda, 24 September 2024
+## Agenda, 01 October 2024
 
-**Regrets:** 
+**Regrets:** Zoe Lawson, Frank Wegmann, Eliot Kimber
 
 1. **Approve minutes from previous business meeting**
-   * [17 September 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-17-september-2024) (Harrison, 23 September 2024)
+   * [24 September 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-24-september-2024) (Harrison, 30 September 2024)
 
 1. **Announcements**
    
    * [Call for speakers](https://ditaeurope.infomanagementcenter.com/call-for-speakers/): DITA Europe, 17-18 February 2025, Copenhagen, Denmark. Deadline is 01 October 2024.
    * [Call for speakers](https://convex.infomanagementcenter.com/call-for-speakers-2025/): ConVEx 2025, 07-09 April 2025, San Jose, CA
-
-1. **Warehouse (library) topics vs reusable component topics**
-   * [E-mail from Eberlein, 21 September 2024](https://groups.oasis-open.org/discussion/warehouse-library-topics-vs-reusable-component-topics)
-   * Response by Kimber, then Eberlein
 
 1. **Conref review: Ella Fitzgerald**
    * [Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-ella-fitzgerald-all-about-content-referencing) (Anderson, 17 September 2024)
@@ -33,6 +29,10 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Question about conref and generalization**
    * [E-mail from Anderson, 24 September 2024](https://groups.oasis-open.org/discussion/question-about-conref-and-generalization)
+
+1. **Question: @keyscope on subjectSchem**
+   * [01 October 2024](https://groups.oasis-open.org/discussion/question-keyscope-on-subjectscheme) (Kimber)
+     * Response from Eberlein
 
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
