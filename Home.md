@@ -31,7 +31,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * [E-mail from Anderson, 24 September 2024](https://groups.oasis-open.org/discussion/question-about-conref-and-generalization)
 
 1. **Question: @keyscope on subjectSchem**
-   * [01 October 2024](https://groups.oasis-open.org/discussion/question-keyscope-on-subjectscheme) (Kimber)
+   * [E-mail from Kimber, 01 October 2024](https://groups.oasis-open.org/discussion/question-keyscope-on-subjectscheme)
      * Response from Eberlein
 
 1. **Action items**
