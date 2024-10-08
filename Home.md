@@ -6,17 +6,16 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
   * DITA Version 2.0 specification: [Working draft 38, 26 August 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72167&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
   * DITA for Technical Content Version 2.0 specification: [Working draft 19, 14 May 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71911&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
+## Agenda, 08 October 2024
 
-## Agenda, 01 October 2024
-
-**Regrets:** Zoe Lawson, Frank Wegmann, Eliot Kimber
+**Regrets:** 
 
 1. **Approve minutes from previous business meeting**
-   * [24 September 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-24-september-2024) (Harrison, 30 September 2024)
+   * [01 October 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-1-october-2024) (Harrison, 07 October 2024)
 
 1. **Announcements**
-   
-   * [Call for speakers](https://ditaeurope.infomanagementcenter.com/call-for-speakers/): DITA Europe, 17-18 February 2025, Copenhagen, Denmark. Deadline is 01 October 2024.
+   * [Call for speakers](https://www.oxygenxml.com/events/2025/dita-ot_day.html): DITA-OT Day, 16 February 2025, Copenhagen, Denmark
+   * [Call for speakers](https://ditaeurope.infomanagementcenter.com/call-for-speakers/): DITA Europe, 17-18 February 2025, Copenhagen, Denmark. Deadline is 08 October 2024.
    * [Call for speakers](https://convex.infomanagementcenter.com/call-for-speakers-2025/): ConVEx 2025, 07-09 April 2025, San Jose, CA
 
 1. **Conref review: Ella Fitzgerald**
@@ -27,8 +26,8 @@ Lots of people have asked where they can download the most recent PDFs of the dr
      * [Participation as of 01 October 2024](https://groups.oasis-open.org/discussion/participation-in-conref-review-as-of-01-october-2024)
      * Trends?
 
-1. **Need for better conref examples**
-   * [E-mail from Eberlein, 01 October 2024](https://groups.oasis-open.org/discussion/need-for-better-conref-examples)
+1. **How to highlight conref rules?**
+   * [E-mail from Anderson, 01 October 2024](https://groups.oasis-open.org/discussion/how-to-highlight-conref-rules)
 
 1. **Question about conref and generalization**
    * [E-mail from Anderson, 24 September 2024](https://groups.oasis-open.org/discussion/question-about-conref-and-generalization)
@@ -39,6 +38,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
+
 
 
 
