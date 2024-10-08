@@ -10,10 +10,9 @@ For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-
    * [01 October 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-1-october-2024) (Harrison, 07 October 2024)
 
 1. **Announcements**
-   
-   * [Call for speakers](https://ditaeurope.infomanagementcenter.com/call-for-speakers/): DITA Europe, 17-18 February 2025, Copenhagen, Denmark. Deadline is 01 October 2024.
+   * [Call for speakers](https://www.oxygenxml.com/events/2025/dita-ot_day.html): DITA-OT Day, 16 February 2025, Copenhagen, Denmark
+   * [Call for speakers](https://ditaeurope.infomanagementcenter.com/call-for-speakers/): DITA Europe, 17-18 February 2025, Copenhagen, Denmark. Deadline is 08 October 2024.
    * [Call for speakers](https://convex.infomanagementcenter.com/call-for-speakers-2025/): ConVEx 2025, 07-09 April 2025, San Jose, CA
-   * [Call for speakers] (https://www.oxygenxml.com/events/2025/dita-ot_day.html): DITA-OT Day, 16 February 2025, Copenhagen, Denmark
 
 1. **Conref review: Ella Fitzgerald**
    * [Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-ella-fitzgerald-all-about-content-referencing) (Anderson, 17 September 2024)
