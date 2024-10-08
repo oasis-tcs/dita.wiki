@@ -2,6 +2,39 @@ For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-
 
 # October 2024
 
+## Agenda, 01 October 2024
+
+**Regrets:** Zoe Lawson, Frank Wegmann, Eliot Kimber
+
+1. **Approve minutes from previous business meeting**
+   * [24 September 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-24-september-2024) (Harrison, 30 September 2024)
+
+1. **Announcements**
+   
+   * [Call for speakers](https://ditaeurope.infomanagementcenter.com/call-for-speakers/): DITA Europe, 17-18 February 2025, Copenhagen, Denmark. Deadline is 01 October 2024.
+   * [Call for speakers](https://convex.infomanagementcenter.com/call-for-speakers-2025/): ConVEx 2025, 07-09 April 2025, San Jose, CA
+
+1. **Conref review: Ella Fitzgerald**
+   * [Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-ella-fitzgerald-all-about-content-referencing) (Anderson, 17 September 2024)
+   * [PDF](https://groups.oasis-open.org/discussion/dita-20-review-e-conref-uploaded)
+   * [Content Fusion review](https://fusion.oxygenxml.com/tasks/ngbco2onlce6jm39qa6r07d2bvgtohtl5c5in7ohj0nmkckr)
+   * Update on review
+     * [Participation as of 01 October 2024](https://groups.oasis-open.org/discussion/participation-in-conref-review-as-of-01-october-2024)
+     * Trends?
+
+1. **Need for better conref examples**
+   * [E-mail from Eberlein, 01 October 2024](https://groups.oasis-open.org/discussion/need-for-better-conref-examples)
+
+1. **Question about conref and generalization**
+   * [E-mail from Anderson, 24 September 2024](https://groups.oasis-open.org/discussion/question-about-conref-and-generalization)
+
+1. **Question: @keyscope on subjectSchem**
+   * [E-mail from Kimber, 01 October 2024](https://groups.oasis-open.org/discussion/question-keyscope-on-subjectscheme)
+     * Response from Eberlein
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
+
 # September 2024
 
 ## Agenda, 24 September 2024
