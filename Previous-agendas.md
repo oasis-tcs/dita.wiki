@@ -1,6 +1,38 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
 
 # October 2024
+## Agenda, 08 October 2024
+
+**Regrets:** 
+
+1. **Approve minutes from previous business meeting**
+   * [01 October 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-1-october-2024) (Harrison, 07 October 2024)
+
+1. **Announcements**
+   * [Call for speakers](https://www.oxygenxml.com/events/2025/dita-ot_day.html): DITA-OT Day, 16 February 2025, Copenhagen, Denmark
+   * [Call for speakers](https://ditaeurope.infomanagementcenter.com/call-for-speakers/): DITA Europe, 17-18 February 2025, Copenhagen, Denmark. Deadline is 08 October 2024.
+   * [Call for speakers](https://convex.infomanagementcenter.com/call-for-speakers-2025/): ConVEx 2025, 07-09 April 2025, San Jose, CA
+
+1. **Conref review: Ella Fitzgerald**
+   * [Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-ella-fitzgerald-all-about-content-referencing) (Anderson, 17 September 2024)
+   * [PDF](https://groups.oasis-open.org/discussion/dita-20-review-e-conref-uploaded)
+   * [Content Fusion review](https://fusion.oxygenxml.com/tasks/ngbco2onlce6jm39qa6r07d2bvgtohtl5c5in7ohj0nmkckr)
+   * Update on review
+     * [Participation as of 01 October 2024](https://groups.oasis-open.org/discussion/participation-in-conref-review-as-of-01-october-2024)
+     * Trends?
+
+1. **How to highlight conref rules?**
+   * [E-mail from Anderson, 01 October 2024](https://groups.oasis-open.org/discussion/how-to-highlight-conref-rules)
+
+1. **Question about conref and generalization**
+   * [E-mail from Anderson, 24 September 2024](https://groups.oasis-open.org/discussion/question-about-conref-and-generalization)
+
+1. **Question: @keyscope on subjectScheme**
+   * [E-mail from Kimber, 01 October 2024](https://groups.oasis-open.org/discussion/question-keyscope-on-subjectscheme)
+     * Response from Eberlein
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
 
 
 
