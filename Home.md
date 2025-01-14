@@ -17,6 +17,10 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 1. **Announcements**
    * 
 
+1. **New Zoom meeting for future calls**
+
+1. **Need for a volunteer to look at PDF plug-in**
+
 1. **Conref review: Ella Fitzgerald**
    * [Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-ella-fitzgerald-all-about-content-referencing) (Anderson, 17 September 2024)
    * [PDF](https://groups.oasis-open.org/discussion/dita-20-review-e-conref-uploaded)
