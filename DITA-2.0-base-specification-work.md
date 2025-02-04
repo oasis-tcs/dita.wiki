@@ -1,6 +1,7 @@
-# Sections thathave not yet been reviewed
+# Sections that have not yet been reviewed
 1. [DITA terminology, notation, and conventions](https://dita-lang.org/dita/archspec/base/dita-terminology)
-1. [DITA maps and their usage](https://dita-lang.org/dita/archspec/base/dita-maps-and-their-usage)
+1. DITA map processing
+    1. [DITA maps and their usage](https://dita-lang.org/dita/archspec/base/dita-maps-and-their-usage)
 1. DITA addressing:
     1. [@id attribute](https://dita-lang.org/dita/archspec/base/id)
     1. [URI-based (direct) addressing](https://dita-lang.org/dita/archspec/base/uri-based-addressing)
@@ -14,3 +15,5 @@
 1. Element reference
     1. Domain elements
         1. [DITAVAL reference domain](https://dita-lang.org/dita/langref/containers/ditaval-d)
+1. [Attributes](https://dita-lang.org/dita/langref/attributes/attributes)
+1. [Conformance](https://dita-lang.org/dita/conformance/conformance)
