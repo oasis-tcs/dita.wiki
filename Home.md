@@ -15,9 +15,9 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * [13 January 2025](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-14-january-2025-uploaded) (Harrison, January 2024)
 
 1. **Announcements**
-   * 
 
 1. **Review of base spec sections**
+   * [List of not reviewed sections](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work)
 
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
