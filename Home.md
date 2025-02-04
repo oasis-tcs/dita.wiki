@@ -7,27 +7,17 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 38, 26 August 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72167&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
   * DITA for Technical Content Version 2.0 specification: [Working draft 19, 14 May 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71911&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
 
-## Agenda, 14 January 2025
+## Agenda, 04 February 2025
 
 **Regrets:** 
 
 1. **Approve minutes from previous business meeting**
-   * [08 October 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-1-october-2024) (Harrison, 07 October 2024)
+   * [13 January 2025](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-14-january-2025-uploaded) (Harrison, January 2024)
 
 1. **Announcements**
    * 
 
-1. **New Zoom meeting for future calls**
-
-1. **Need for a volunteer to look at PDF plug-in**
-
-1. **Conref review: Ella Fitzgerald**
-   * [Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-ella-fitzgerald-all-about-content-referencing) (Anderson, 17 September 2024)
-   * [PDF](https://groups.oasis-open.org/discussion/dita-20-review-e-conref-uploaded)
-   * [Content Fusion review](https://fusion.oxygenxml.com/tasks/ngbco2onlce6jm39qa6r07d2bvgtohtl5c5in7ohj0nmkckr)
-   * Update on review
-     * [Participation as of 01 October 2024](https://groups.oasis-open.org/discussion/participation-in-conref-review-as-of-01-october-2024)
-     * Trends?
+1. **Review of base spec sections**
 
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
