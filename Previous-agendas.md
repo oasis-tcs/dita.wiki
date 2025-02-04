@@ -1,5 +1,29 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
+# January 2025
+## Agenda, 14 January 2025
 
+**Regrets:** 
+
+1. **Approve minutes from previous business meeting**
+   * [08 October 2024](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-1-october-2024) (Harrison, 07 October 2024)
+
+1. **Announcements**
+   * 
+
+1. **New Zoom meeting for future calls**
+
+1. **Need for a volunteer to look at PDF plug-in**
+
+1. **Conref review: Ella Fitzgerald**
+   * [Opening of review](https://groups.oasis-open.org/discussion/base-spec-review-ella-fitzgerald-all-about-content-referencing) (Anderson, 17 September 2024)
+   * [PDF](https://groups.oasis-open.org/discussion/dita-20-review-e-conref-uploaded)
+   * [Content Fusion review](https://fusion.oxygenxml.com/tasks/ngbco2onlce6jm39qa6r07d2bvgtohtl5c5in7ohj0nmkckr)
+   * Update on review
+     * [Participation as of 01 October 2024](https://groups.oasis-open.org/discussion/participation-in-conref-review-as-of-01-october-2024)
+     * Trends?
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
 # October 2024
 ## Agenda, 08 October 2024
 
