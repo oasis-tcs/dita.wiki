@@ -2,5 +2,15 @@
 1. [DITA terminology, notation, and conventions](https://dita-lang.org/dita/archspec/base/dita-terminology)
 1. [DITA maps and their usage](https://dita-lang.org/dita/archspec/base/dita-maps-and-their-usage)
 1. DITA addressing:
-     1. [@id attribute](https://dita-lang.org/dita/archspec/base/id)
-
+    1. [@id attribute](https://dita-lang.org/dita/archspec/base/id)
+    1. [URI-based (direct) addressing](https://dita-lang.org/dita/archspec/base/uri-based-addressing)
+    1. [Indirect key-based addressing](https://dita-lang.org/dita/archspec/base/key-based-addressing)
+    1. [Context hooks for user assistance](https://dita-lang.org/dita/archspec/base/context-hooks-for-user-assistance)
+1. DITA processing
+    1. [Navigation](https://dita-lang.org/dita/archspec/base/navigation)
+    1. [Conditional processing](https://dita-lang.org/dita/archspec/base/condproc)
+    1. [Branch filtering](https://dita-lang.org/dita/archspec/base/branch-filtering)
+    1. [Determing effective attribute values](https://dita-lang.org/dita/archspec/base/determining-effective-attribute-values)
+1. Element reference
+    1. Domain elements
+        1. [DITAVAL reference domain](https://dita-lang.org/dita/langref/containers/ditaval-d)
