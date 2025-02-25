@@ -7,12 +7,12 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 38, 26 August 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72167&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
   * DITA for Technical Content Version 2.0 specification: [Working draft 19, 14 May 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71911&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
 
-## Agenda, 04 February 2025
+## Agenda, 25 February 2025
 
-**Regrets:** 
+**Regrets:** soctt Hudson, Eliot Kimber
 
 1. **Approve minutes from previous business meeting**
-   * [13 January 2025](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-14-january-2025-uploaded) (Harrison, January 2024)
+   * [04 February 2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-4-february-2025-read-now-uploaded)
 
 1. **Announcements**
 
