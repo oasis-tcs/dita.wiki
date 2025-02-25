@@ -16,6 +16,8 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Announcements**
 
+1. **Updates from DITA-OT Day and DITA Europe**
+
 1. **Review of base spec sections**
    * [List of not reviewed sections](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work)
 
