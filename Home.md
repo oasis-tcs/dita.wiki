@@ -9,7 +9,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 ## Agenda, 25 February 2025
 
-**Regrets:** soctt Hudson, Eliot Kimber
+**Regrets:** Scott Hudson, Eliot Kimber
 
 1. **Approve minutes from previous business meeting**
    * [04 February 2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-4-february-2025-read-now-uploaded)
