@@ -1,4 +1,19 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
+# February 2025
+## Agenda, 04 February 2025
+
+**Regrets:** 
+
+1. **Approve minutes from previous business meeting**
+   * [13 January 2025](https://groups.oasis-open.org/discussion/dita-tc-meeting-minutes-14-january-2025-uploaded) (Harrison, January 2024)
+
+1. **Announcements**
+
+1. **Review of base spec sections**
+   * [List of not reviewed sections](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work)
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
 # January 2025
 ## Agenda, 14 January 2025
 
