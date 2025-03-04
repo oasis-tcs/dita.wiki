@@ -4,13 +4,13 @@ What we are asking folks to do is:
 * Provide feedback about what needs editing and why. Examples:
   * "ID and conref attributes": The coverage of conref attributes needs to align with the wording established as a result of the TC review of conref content
 
-1. [DITA terminology, notation, and conventions](https://dita-lang.org/dita/archspec/base/dita-terminology) -- Stan (26 Feb), Zoe (03 March)
+1. [DITA terminology, notation, and conventions](https://dita-lang.org/dita/archspec/base/dita-terminology) -- Stan (26 Feb), Zoe (03 March) **COMPLETED**
 1. DITA map processing
     1. [DITA maps and their usage](https://dita-lang.org/dita/archspec/base/dita-maps-and-their-usage) -- Dawn (late April), Kris
 1. DITA addressing:
     1. [@id attribute](https://dita-lang.org/dita/archspec/base/id) -- Bob, Frank (15 Mar)
-    1. [URI-based (direct) addressing](https://dita-lang.org/dita/archspec/base/uri-based-addressing) -- Stan (06 Mar), Christina (06 Mar)
-    1. [Indirect key-based addressing](https://dita-lang.org/dita/archspec/base/key-based-addressing) -- Eric, Zoe (without keyscopes, 03 Mar), Bob
+    1. [URI-based (direct) addressing](https://dita-lang.org/dita/archspec/base/uri-based-addressing) -- Stan (06 Mar), Christina (06 Mar) **COMPLETED**
+    1. [Indirect key-based addressing](https://dita-lang.org/dita/archspec/base/key-based-addressing) -- Eric, Zoe (without keyscopes, 03 Mar), Bob **COMPLETED by Zoe**
     1. [Context hooks for user assistance](https://dita-lang.org/dita/archspec/base/context-hooks-for-user-assistance) -- Stan (20 Mar)
 1. DITA processing
     1. [Navigation](https://dita-lang.org/dita/archspec/base/navigation) -- Eliot, Frank (15 Mar)
