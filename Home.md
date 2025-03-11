@@ -7,26 +7,20 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 38, 26 August 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72167&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
   * DITA for Technical Content Version 2.0 specification: [Working draft 19, 14 May 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71911&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
 
-## Agenda, 04 March 2025
+## Agenda, 11 March 2025
 
 **Regrets:** 
 
 1. **Approve minutes from previous business meeting**
-   * [25 February 2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-25-february-2025)
+   * [04 March 2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-4-march-2025)
 
 1. **Announcements**
 
 1. **Report back from DITA-OT Day and DITA Europe**
 
 1. **Walk through spec review feedback**
-   * DITA terminology, notation, and conventions
-     * [Stan Doherty](https://groups.oasis-open.org/discussion/spec-review-feedback-dita-terminology-notation-and-conventions)
-     * [Zoe Lawson](https://groups.oasis-open.org/discussion/reviews-of-spec-sections)
-   * URI-based (direct) addressing
-     * [Christina Rothwell](https://groups.oasis-open.org/discussion/specification-feedback-for-uri-based-direct-addressing)
-     * [Stan Doherty](https://groups.oasis-open.org/discussion/spec-feedback-on-uri-based-references)
-   * Indirect key-based addressing
-     * [Zoe Lawson](https://groups.oasis-open.org/discussion/reviews-of-spec-sections) 
+   * Conditional processing
+     * [Leroy Steinbacher](https://groups.oasis-open.org/discussion/spec-feedback-on-uri-based-references#bm815e7af7-dbc2-4c71-a5e4-5b37541fb3dc) 
 
 1. **Review of base spec sections**
    * [List of not reviewed sections](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work)
