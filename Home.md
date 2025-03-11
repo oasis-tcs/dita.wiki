@@ -16,8 +16,6 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Announcements**
 
-1. **Report back from DITA-OT Day and DITA Europe**
-
 1. **Walk through spec review feedback**
    * Conditional processing
      * [Leroy Steinbacher](https://groups.oasis-open.org/discussion/spec-feedback-on-uri-based-references#bm815e7af7-dbc2-4c71-a5e4-5b37541fb3dc) 
