@@ -1,4 +1,32 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
+# March 2025
+## Agenda, 04 March 2025
+
+**Regrets:** 
+
+1. **Approve minutes from previous business meeting**
+   * [25 February 2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-25-february-2025)
+
+1. **Announcements**
+
+1. **Report back from DITA-OT Day and DITA Europe**
+
+1. **Walk through spec review feedback**
+   * DITA terminology, notation, and conventions
+     * [Stan Doherty](https://groups.oasis-open.org/discussion/spec-review-feedback-dita-terminology-notation-and-conventions)
+     * [Zoe Lawson](https://groups.oasis-open.org/discussion/reviews-of-spec-sections)
+   * URI-based (direct) addressing
+     * [Christina Rothwell](https://groups.oasis-open.org/discussion/specification-feedback-for-uri-based-direct-addressing)
+     * [Stan Doherty](https://groups.oasis-open.org/discussion/spec-feedback-on-uri-based-references)
+   * Indirect key-based addressing
+     * [Zoe Lawson](https://groups.oasis-open.org/discussion/reviews-of-spec-sections) 
+
+1. **Review of base spec sections**
+   * [List of not reviewed sections](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work)
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
+
 # February 2025
 
 ## Agenda, 25 February 2025
