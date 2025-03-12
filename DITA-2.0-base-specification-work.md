@@ -24,3 +24,22 @@ What we are asking folks to do is:
 1. [Conformance](https://dita-lang.org/dita/conformance/conformance)
 
 # Examples for conditional processing
+
+1. 7.4.9.1 Setting conditional processing values
+   1. Goal: Show how conditional processing attributes are specified on DITA content
+1. 7.4.9.2 Simple DITAVAL document
+   1. Goal: Show a simple DITAVAL document that specifies rules for filtering and flagging. Should work with the DITA content outlined in 7.4.9.1
+1. 7.4.9.3 Changing the default behavior to "exclude"
+   1. Goal: Shows a simple DITAVAL document that sets the default behavior to "exclude" and then specifies two rules for inclusion
+1. 7.4.9.4 Flagging with @outputclass
+   1. Goal: Are we trying to show new DITA 2.0 DITAVAL features here? If so, we might be trying to do too much in one example. We might need a simple example of using flagging with @platform that renders icons for Windows, MacOS, and Linux.
+1. 7.4.9.5 Filtering based on groups
+   1. Goal:
+1. 7.4.9.6 Filtering and flagging topic content
+   1. Goal: Shows DITA content with conditional processing attributes and the DITAVAL that is used with the content
+1. 7.4.9.7 Simple DITAVAL document (INCORRECT TITLE)
+   1. Goal: Should show a DITAVAL document and a subjectScheme. Example: DITAVAL excludes "windows", and subjectScheme enumerates values that are types of "windows". Those types are excluded based on the subjectScheme enumeration.
+1. 7.4.9.8 DITAVAL with conditions for groups
+   1. Goal:
+
+
