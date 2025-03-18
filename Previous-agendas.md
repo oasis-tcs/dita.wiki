@@ -1,5 +1,25 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
 # March 2025
+
+## Agenda, 11 March 2025
+
+**Regrets:** 
+
+1. **Approve minutes from previous business meeting**
+   * [04 March 2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-4-march-2025)
+
+1. **Announcements**
+
+1. **Walk through spec review feedback**
+   * Conditional processing
+     * [Leroy Steinbacher](https://groups.oasis-open.org/discussion/spec-feedback-on-uri-based-references#bm815e7af7-dbc2-4c71-a5e4-5b37541fb3dc) 
+
+1. **Review of base spec sections**
+   * [List of not reviewed sections](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work)
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
+
 ## Agenda, 04 March 2025
 
 **Regrets:** 
