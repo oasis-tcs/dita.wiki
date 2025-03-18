@@ -7,18 +7,22 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 38, 26 August 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72167&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
   * DITA for Technical Content Version 2.0 specification: [Working draft 19, 14 May 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71911&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
 
-## Agenda, 11 March 2025
+## Agenda, 18 March 2025
 
-**Regrets:** 
+**Regrets:** Leroy Steinbacher
 
 1. **Approve minutes from previous business meeting**
-   * [04 March 2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-4-march-2025)
+   * [11 March 2025](https://groups.oasis-open.org/discussion/minutes-for-11-march-2025)
 
 1. **Announcements**
 
+1. **Regression in capabilities with chunk update**
+   * [Robert Anderson, 17 March 2025](https://groups.oasis-open.org/discussion/regression-in-capabilities-with-chunk-update)
+
 1. **Walk through spec review feedback**
-   * Conditional processing
-     * [Leroy Steinbacher](https://groups.oasis-open.org/discussion/spec-feedback-on-uri-based-references#bm815e7af7-dbc2-4c71-a5e4-5b37541fb3dc) 
+   * DITA processing
+     * Navigation
+     * Conditional processing
 
 1. **Review of base spec sections**
    * [List of not reviewed sections](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work)
