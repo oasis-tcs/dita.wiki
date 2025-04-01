@@ -35,11 +35,11 @@ What we are asking folks to do is:
    1. Goal: Are we trying to show new DITA 2.0 DITAVAL features here? If so, we might be trying to do too much in one example. We might need a simple example of using flagging with @platform that renders icons for Windows, MacOS, and Linux.
 1. 7.4.9.5 [Filtering based on groups](https://dita-lang.org/dita/archspec/base/example-ditaval-groups)
    1. Goal:
-1. 7.4.9.6 Filtering and flagging topic content
+1. 7.4.9.6 [Filtering and flagging topic content](https://dita-lang.org/dita/archspec/base/evaluating-conditional-processing-attributes)
    1. Goal: Shows DITA content with conditional processing attributes and the DITAVAL that is used with the content
-1. 7.4.9.7 Simple DITAVAL document (INCORRECT TITLE)
+1. 7.4.9.7 [Simple DITAVAL document (INCORRECT TITLE)](https://dita-lang.org/dita/archspec/base/example-ditaval-subjectscheme)
    1. Goal: Should show a DITAVAL document and a subjectScheme. Example: DITAVAL excludes "windows", and subjectScheme enumerates values that are types of "windows". Those types are excluded based on the subjectScheme enumeration.
-1. 7.4.9.8 DITAVAL with conditions for groups
+1. 7.4.9.8 [DITAVAL with conditions for groups](https://dita-lang.org/dita/archspec/base/example-ditaval-with-conditions-for-groups)
    1. Goal:
 
 
