@@ -14,14 +14,13 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 1. **Approve minutes from previous business meeting**
    * [1 April 2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-1-april-2025-uploaded)
 
-1. **Announcements**
-   * 
-
 1. **Approve minutes from previous business meeting**
    * [18 March 2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-18-march-2025)
 
 1. **Announcements**
-   * DITA TC call cancelled for 08 April 2025 (ConVEX)
+   * 
+
+1. **Report back from ConVEX**
 
 1. **Walk through spec review feedback**
    * DITA addressing
@@ -46,24 +45,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
 
-1. **Walk through spec review feedback**
-   * DITA addressing
-     * Context hooks for user assistance
-       * [Stan Doherty, 25 March 2025](https://groups.oasis-open.org/discussion/dita-20-spec-review-context-hooks-for-user-assistance)
-       * Response by Eliot Kimber
-   * DITA processing
-     * Branch filtering
-       * [Eliot Kimber, 24 March 2025](https://groups.oasis-open.org/discussion/review-branch-filtering)
-   * Element reference
-     * DITAVAL reference domain
-       * [Eliot Kimber, 24 March 2025](https://groups.oasis-open.org/discussion/review-ditaval-reference-domain
 
-1. **Review of base spec sections**
-   * [List of not reviewed sections](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work)
-   * [Examples for conditional processing](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work#examples-for-conditional-processing)
-
-1. **Action items**
-   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
 
 
 
