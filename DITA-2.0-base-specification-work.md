@@ -8,9 +8,9 @@ What we are asking folks to do is:
 1. DITA map processing
     1. [DITA maps and their usage](https://dita-lang.org/dita/archspec/base/dita-maps-and-their-usage) -- Dawn (late April), Kris
 1. DITA addressing:
-    1. [@id attribute](https://dita-lang.org/dita/archspec/base/id) -- Bob (22 March), Frank (15 Mar) **COMPLETED** by Frank
+    1. [@id attribute](https://dita-lang.org/dita/archspec/base/id) -- Bob (22 March), Frank (15 Mar) **COMPLETED** by Bob and Frank
     1. [URI-based (direct) addressing](https://dita-lang.org/dita/archspec/base/uri-based-addressing) -- Stan (06 Mar), Christina (06 Mar) **COMPLETED**
-    1. [Indirect key-based addressing](https://dita-lang.org/dita/archspec/base/key-based-addressing) -- Eric (21 March), Zoe (without keyscopes, 03 Mar), Bob (29 March) **COMPLETED by Zoe**
+    1. [Indirect key-based addressing](https://dita-lang.org/dita/archspec/base/key-based-addressing) -- Eric (21 March), Zoe (without keyscopes, 03 Mar), Bob (29 March) **COMPLETED by Zoe and Bob**
     1. [Context hooks for user assistance](https://dita-lang.org/dita/archspec/base/context-hooks-for-user-assistance) -- Stan (20 Mar), also resourceID element **COMPLETED**
 1. DITA processing
     1. [Navigation](https://dita-lang.org/dita/archspec/base/navigation) -- Eliot (15 Mar), Frank (15 Mar) **COMPLETED** by Eliot
