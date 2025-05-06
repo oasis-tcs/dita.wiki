@@ -14,8 +14,8 @@ What we are asking folks to do is:
     1. [Context hooks for user assistance](https://dita-lang.org/dita/archspec/base/context-hooks-for-user-assistance) -- Stan (20 Mar), also resourceID element **COMPLETED**
 1. DITA processing
     1. [Navigation](https://dita-lang.org/dita/archspec/base/navigation) -- Eliot (15 Mar), Frank (15 Mar) **COMPLETED** by Eliot
-    1. [Conditional processing](https://dita-lang.org/dita/archspec/base/condproc) -- Nancy, Dawn (17 Mar), Leroy (10 Mar) **COMPLETED by Leroy**
-    1. [Branch filtering](https://dita-lang.org/dita/archspec/base/branch-filtering) -- Eliot (01 Apr), Stan (01 Apr), Dawn (17 Mar) **COMPLETED** by Eliot
+    1. [Conditional processing](https://dita-lang.org/dita/archspec/base/condproc) -- Nancy, Dawn (17 Mar), Leroy (10 Mar) **COMPLETED by Leroy and Dawn**
+    1. [Branch filtering](https://dita-lang.org/dita/archspec/base/branch-filtering) -- Eliot (01 Apr), Stan (01 Apr), Dawn (17 Mar) **COMPLETED** by Eliot and Stan
     1. [Determining effective attribute values](https://dita-lang.org/dita/archspec/base/determining-effective-attribute-values)
 1. Element reference
     1. Domain elements
