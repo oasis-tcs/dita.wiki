@@ -23,11 +23,11 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * DITA processing
      * Branch filtering
        * [Eliot Kimber, 24 March 2025](https://groups.oasis-open.org/discussion/review-branch-filtering)
-       * [Stan Doherty, ? April 2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-15-april-2025-uploaded)
+       * [Stan Doherty, ? April 2025](https://groups.oasis-open.org/discussion/20-spec-feedback-branch-filtering-and)
    * Element reference
      * DITAVAL reference domain
        * [Eliot Kimber, 24 March 2025](https://groups.oasis-open.org/discussion/review-ditaval-reference-domain)
-       * [Stan Doherty, ? April 2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-15-april-2025-uploaded)
+       * [Stan Doherty, ? April 2025](https://groups.oasis-open.org/discussion/20-spec-feedback-branch-filtering-and)
 1. **Review of base spec sections**
    * [List of not reviewed sections](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work)
    * [Examples for conditional processing](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work#examples-for-conditional-processing)
