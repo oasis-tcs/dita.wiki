@@ -15,11 +15,11 @@ What we are asking folks to do is:
 1. DITA processing
     1. [Navigation](https://dita-lang.org/dita/archspec/base/navigation) -- Eliot (15 Mar), Frank (15 Mar) **COMPLETED** by Eliot
     1. [Conditional processing](https://dita-lang.org/dita/archspec/base/condproc) -- Nancy, Dawn (17 Mar), Leroy (10 Mar) **COMPLETED by Leroy and Dawn**
-    1. [Branch filtering](https://dita-lang.org/dita/archspec/base/branch-filtering) -- Eliot (01 Apr), Stan (01 Apr), Dawn (17 Mar) **COMPLETED** by Eliot and Stan
+    1. [Branch filtering](https://dita-lang.org/dita/archspec/base/branch-filtering) -- Eliot (01 Apr), Stan (01 Apr), Dawn (17 Mar) **COMPLETED by Eliot and Stan**
     1. [Determining effective attribute values](https://dita-lang.org/dita/archspec/base/determining-effective-attribute-values)
 1. Element reference
     1. Domain elements
-        1. [DITAVAL reference domain](https://dita-lang.org/dita/langref/containers/ditaval-d) -- Eliot (01 Apr), Stan (01 Apr), Dawn (17 Mar) **COMPLETED** by Eliot
+        1. [DITAVAL reference domain](https://dita-lang.org/dita/langref/containers/ditaval-d) -- Eliot (01 Apr), Stan (01 Apr), Dawn (17 Mar) **COMPLETED by Eliot and Stan** 
 1. [Attributes](https://dita-lang.org/dita/langref/attributes/attributes) -- Kris (28 Feb) and Robert
 1. [Conformance](https://dita-lang.org/dita/conformance/conformance)
 
