@@ -15,12 +15,8 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * [15 April 2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-15-april-2025-uploaded)
 
 1. **Announcements**
-   * 
 
 1. **Walk through spec review feedback**
-   * DITA addressing
-     * Indirect key-based addressing:
-       * [Bob Johnson](https://groups.oasis-open.org/discussion/fw-external-fwd-dita-review-content-from-bob-johnson-indirect-addressing)
      * Context hooks for user assistance
        * [Stan Doherty, 25 March 2025](https://groups.oasis-open.org/discussion/dita-20-spec-review-context-hooks-for-user-assistance)
        * Response by Eliot Kimber
