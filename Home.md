@@ -19,9 +19,11 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 1. **Exploring Line Spacing Challenges and Best Practices for Task Steps in DITA**
    * [Christina Rothwell](https://groups.oasis-open.org/discussion/exploring-line-spacing-challenges-and-best-practices-for-task-steps-in-dita)
 
+1. **Examples for conditional processing**
+   * [Wiki page](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work#examples-for-conditional-processing)
+
 1. **Review of base spec sections**
    * [List of not reviewed sections](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work)
-   * [Examples for conditional processing](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work#examples-for-conditional-processing)
 
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
