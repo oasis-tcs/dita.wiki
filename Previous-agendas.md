@@ -1,5 +1,32 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
 # May 2025
+## Agenda, 06 May 2025
+
+**Regrets:** 
+
+1. **Approve minutes from previous business meeting**
+   * [15 April 2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-15-april-2025-uploaded)
+
+1. **Announcements**
+
+1. **Walk through spec review feedback**
+     * Context hooks for user assistance
+       * [Stan Doherty, 25 March 2025](https://groups.oasis-open.org/discussion/dita-20-spec-review-context-hooks-for-user-assistance)
+       * Response by Eliot Kimber
+   * DITA processing
+     * Branch filtering
+       * [Eliot Kimber, 24 March 2025](https://groups.oasis-open.org/discussion/review-branch-filtering)
+       * [Stan Doherty, ? April 2025](https://groups.oasis-open.org/discussion/20-spec-feedback-branch-filtering-and)
+   * Element reference
+     * DITAVAL reference domain
+       * [Eliot Kimber, 24 March 2025](https://groups.oasis-open.org/discussion/review-ditaval-reference-domain)
+       * [Stan Doherty, ? April 2025](https://groups.oasis-open.org/discussion/20-spec-feedback-branch-filtering-and)
+1. **Review of base spec sections**
+   * [List of not reviewed sections](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work)
+   * [Examples for conditional processing](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work#examples-for-conditional-processing)
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
 # April 2025
 ## Agenda, 15 April 2025
 
