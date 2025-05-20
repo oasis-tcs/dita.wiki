@@ -7,27 +7,18 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 38, 26 August 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72167&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
   * DITA for Technical Content Version 2.0 specification: [Working draft 19, 14 May 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71911&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
 
-## Agenda, 06 May 2025
+## Agenda, 20 May 2025
 
-**Regrets:** 
+**Regrets:** Eric Sirois, Leroy Steinbacher
 
 1. **Approve minutes from previous business meeting**
-   * [15 April 2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-15-april-2025-uploaded)
+   * [06 May 2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-6-may-2025-uploaded)
 
 1. **Announcements**
 
-1. **Walk through spec review feedback**
-     * Context hooks for user assistance
-       * [Stan Doherty, 25 March 2025](https://groups.oasis-open.org/discussion/dita-20-spec-review-context-hooks-for-user-assistance)
-       * Response by Eliot Kimber
-   * DITA processing
-     * Branch filtering
-       * [Eliot Kimber, 24 March 2025](https://groups.oasis-open.org/discussion/review-branch-filtering)
-       * [Stan Doherty, ? April 2025](https://groups.oasis-open.org/discussion/20-spec-feedback-branch-filtering-and)
-   * Element reference
-     * DITAVAL reference domain
-       * [Eliot Kimber, 24 March 2025](https://groups.oasis-open.org/discussion/review-ditaval-reference-domain)
-       * [Stan Doherty, ? April 2025](https://groups.oasis-open.org/discussion/20-spec-feedback-branch-filtering-and)
+1. **Exploring Line Spacing Challenges and Best Practices for Task Steps in DITA**
+   * [Christina Rothwell](https://groups.oasis-open.org/discussion/exploring-line-spacing-challenges-and-best-practices-for-task-steps-in-dita)
+
 1. **Review of base spec sections**
    * [List of not reviewed sections](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work)
    * [Examples for conditional processing](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work#examples-for-conditional-processing)
