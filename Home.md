@@ -17,12 +17,10 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 1. **Announcements**
 
 1. **Examples for conditional processing**
-   * Zoe:
-     * [Simple DITAVAL examples](https://groups.oasis-open.org/discussion/conditional-text-example)
-   * Kris:
-     * [DITAVAL plus subjectScheme](https://groups.oasis-open.org/discussion/conditional-processing-example-ditaval-subjectscheme)
-   * Dawn:
-   * Eliot:
+   * Zoe: [Simple DITAVAL examples](https://groups.oasis-open.org/discussion/conditional-text-example)
+   * Kris: [DITAVAL plus subjectScheme](https://groups.oasis-open.org/discussion/conditional-processing-example-ditaval-subjectscheme)
+   * Dawn: Filtering using group syntax
+   * Eliot: Example using DITAVAL with outputclass attribute
 
 1. **Review of base spec sections**
    * [List of not reviewed sections](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work)
