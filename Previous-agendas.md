@@ -1,5 +1,25 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
 # May 2025
+## Agenda, 20 May 2025
+
+**Regrets:** Eric Sirois, Leroy Steinbacher
+
+1. **Approve minutes from previous business meeting**
+   * [06 May 2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-6-may-2025-uploaded)
+
+1. **Announcements**
+
+1. **Exploring Line Spacing Challenges and Best Practices for Task Steps in DITA**
+   * [Christina Rothwell](https://groups.oasis-open.org/discussion/exploring-line-spacing-challenges-and-best-practices-for-task-steps-in-dita)
+
+1. **Examples for conditional processing**
+   * [Wiki page](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work#examples-for-conditional-processing)
+
+1. **Review of base spec sections**
+   * [List of not reviewed sections](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work)
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
 ## Agenda, 06 May 2025
 
 **Regrets:** 
