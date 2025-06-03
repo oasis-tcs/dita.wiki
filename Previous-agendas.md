@@ -1,5 +1,26 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
 # May 2025
+
+## Agenda, 27 May 2025
+
+**Regrets:** Eric Sirois, Robert Anderson
+
+1. **Approve minutes from previous business meeting**
+   * [20 May 2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-20-may-2025-uploaded)
+
+1. **Announcements**
+
+1. **Examples for conditional processing**
+   * Zoe: [Flagging](https://groups.oasis-open.org/discussion/conditional-text-example)
+   * Kris: [DITAVAL plus subjectScheme](https://groups.oasis-open.org/discussion/conditional-processing-example-ditaval-subjectscheme)
+   * Dawn: Filtering using group syntax
+   * Eliot: Using DITAVAL with outputclass attribute
+
+1. **Review of base spec sections**
+   * [List of not reviewed sections](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work)
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
 ## Agenda, 20 May 2025
 
 **Regrets:** Eric Sirois, Leroy Steinbacher
