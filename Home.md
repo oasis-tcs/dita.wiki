@@ -12,7 +12,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 **Regrets:** 
 
 1. **Approve minutes from previous business meeting**
-   * [03 June 2025](X)
+   * Minutes for 03 June 2025 not available
 
 1. **Announcements**
 
