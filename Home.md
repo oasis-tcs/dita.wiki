@@ -7,22 +7,21 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 38, 26 August 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72167&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
   * DITA for Technical Content Version 2.0 specification: [Working draft 19, 14 May 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71911&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
 
-## Agenda, 03 June 2025
+## Agenda, 22 July 2025
 
-**Regrets:** Stan Doherty, Leroy Steinbacher
+**Regrets:** 
 
 1. **Approve minutes from previous business meeting**
-   * [27 June 2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-27-may-2025-uploaded)
+   * [03 June 2025](X)
 
 1. **Announcements**
 
-1. **Clarifications to simpletable definition**
-   * [Robert Anderson, 30 May 2025](https://groups.oasis-open.org/discussion/clarifications-to-simpletable-definition)
+1. **Proposal to change name of outputclass in DITAVAL (and only in DITAVAL)**
+   * [Robert Anderson, 30 May 2025](https://groups.oasis-open.org/discussion/proposal-to-change-name-of-outputclass-in-ditaval-and-only-in-ditaval)
 
 1. **Examples for conditional processing**
    * Dawn: Filtering using group syntax
-   * Eliot: Using DITAVAL with outputclass attribute
-     * [Flagging with outputclass](https://groups.oasis-open.org/discussion/action-item-example-of-flagging-with-outputclass)
+
 
 1. **Review of base spec sections**
    * [List of not reviewed sections](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work)
