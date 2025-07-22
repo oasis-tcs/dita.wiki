@@ -1,4 +1,28 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
+#June 2025
+## Agenda, 03 June 2025
+
+**Regrets:** Stan Doherty, Leroy Steinbacher
+
+1. **Approve minutes from previous business meeting**
+   * [27 June 2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-27-may-2025-uploaded)
+
+1. **Announcements**
+
+1. **Clarifications to simpletable definition**
+   * [Robert Anderson, 30 May 2025](https://groups.oasis-open.org/discussion/clarifications-to-simpletable-definition)
+
+1. **Examples for conditional processing**
+   * Dawn: Filtering using group syntax
+   * Eliot: Using DITAVAL with outputclass attribute
+     * [Flagging with outputclass](https://groups.oasis-open.org/discussion/action-item-example-of-flagging-with-outputclass)
+
+1. **Review of base spec sections**
+   * [List of not reviewed sections](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work)
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
+
 # May 2025
 
 ## Agenda, 27 May 2025
