@@ -1,5 +1,28 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
-#June 2025
+# July 2025
+
+## Agenda, 22 July 2025
+
+**Regrets:** 
+
+1. **Approve minutes from previous business meeting**
+   * Minutes for 03 June 2025 not available
+
+1. **Announcements**
+
+1. **Proposal to change name of outputclass in DITAVAL (and only in DITAVAL)**
+   * [Robert Anderson, 30 May 2025](https://groups.oasis-open.org/discussion/proposal-to-change-name-of-outputclass-in-ditaval-and-only-in-ditaval)
+
+1. **Examples for conditional processing**
+   * Dawn: Filtering using group syntax
+
+
+1. **Review of base spec sections**
+   * [List of not reviewed sections](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work)
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
+# June 2025
 ## Agenda, 03 June 2025
 
 **Regrets:** Stan Doherty, Leroy Steinbacher
