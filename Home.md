@@ -16,6 +16,10 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Announcements**
 
+1. **DITA maps and their usage**
+   * Group review of [placeholder content](https://dita-lang.org/dita/archspec/base/dita-maps-and-their-usage)
+   * What else really needs to be covered?
+
 1. **Examples for conditional processing**
    * Dawn: Filtering using group syntax
 
