@@ -1,8 +1,15 @@
 # Current action items
+ * 22 July 2025
+   * Kris: Reach out to Nancy Harrison for the June 3 meeting minutes. (COMPLETED)
+   * Dawn: Send examples for filtering using group syntax.
+   * Kris and Dawn: Review DITA Maps and Processing sections by the end of August.
+   * Eliot, Kris and Robert: Hold meeting to discuss effective attribute values / a meeting to discuss conformance statement
+   * Robert: Schedule above meetings
+   * Kris: Schedule meeting with Bob regarding iiRDS. 
  * 17 September 2024
    * Kris: Check with Eliot about definition of "leaf <indexterm>"
  * **27 August 2024**
-   * Kris: Respond to Adam Retter
+   * Kris: Respond to Adam Retter (COMPLETED)
    * Frank: Respond to Adam Retter (COMPLETED)
    * Kris: Add link to LwDITA spec draft to TC wiki
  * **06 August 2024**
