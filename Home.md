@@ -13,7 +13,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Approve minutes from previous business meetings**
    * [Minutes, 05 August2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-5-august-2025-uploaded) Taken by Nancy Harrison
-   * [Minutes, 03 June 2025] (x) Taken by Nancy Harrison
+   * [Minutes, 03 June 2025] (https://groups.oasis-open.org/discussion/dita-tc-minutes-3-june-2025-uploaded#bm97b2d46b-abd6-4dab-8c42-14e54e4273a2) Taken by Nancy Harrison
 
 1. **Announcements**
    * Boston DITA user's group, 13 August 2025 at noon ET: "Tool-independent migration practices" by Stan Doherty
