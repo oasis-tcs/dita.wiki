@@ -1,4 +1,28 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
+
+# August 2025
+
+## Agenda, 05 August 2025
+
+**Regrets:** Zoe Lawson, Leroy Steinbacher
+
+1. **Approve minutes from previous business meetings**
+   * [Minutes, 22 July 2025](https://groups.oasis-open.org/discussion/meeting-notes-from-july-22-2025) Taken by Christina Rothwell
+
+1. **Announcements**
+
+1. **DITA maps and their usage**
+   * Group review of [placeholder content](https://dita-lang.org/dita/archspec/base/dita-maps-and-their-usage)
+   * What else really needs to be covered?
+
+1. **Examples for conditional processing**
+   * Dawn: Filtering using group syntax
+
+1. **Review of base spec sections**
+   * [List of not reviewed sections](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work)
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
 # July 2025
 
 ## Agenda, 22 July 2025
