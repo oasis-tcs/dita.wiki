@@ -1,10 +1,14 @@
 # Current action items
+ * 05 August 2025
+   * Robert will ask Jarno what he found problematical about map processing
+   * Kris will post on dita-users asking what people have found difficult to understand re map processing
+   * Bob will post on Github forum asking what people have found difficult to understand re map processing
  * 22 July 2025
    * Kris: Reach out to Nancy Harrison for the June 3 meeting minutes. (COMPLETED)
    * Dawn: Send examples for filtering using group syntax.
    * Kris and Dawn: Review DITA Maps and Processing sections by the end of August.
    * Eliot, Kris and Robert: Hold meeting to discuss effective attribute values / a meeting to discuss conformance statement
-   * Robert: Schedule above meetings
+   * Robert: Schedule above meetings (COMPLETED)
    * Kris: Schedule meeting with Bob regarding iiRDS. 
  * 17 September 2024
    * Kris: Check with Eliot about definition of "leaf <indexterm>"
