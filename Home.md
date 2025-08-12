@@ -7,18 +7,25 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 38, 26 August 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72167&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
   * DITA for Technical Content Version 2.0 specification: [Working draft 19, 14 May 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71911&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
 
-## Agenda, 05 August 2025
+## Agenda, 12 August 2025
 
-**Regrets:** Zoe Lawson, Leroy Steinbacher
+**Regrets:** Frank Wegmann, Christina Rothwell, Dawn Stevens
 
 1. **Approve minutes from previous business meetings**
-   * [Minutes, 22 July 2025](https://groups.oasis-open.org/discussion/meeting-notes-from-july-22-2025) Taken by Christina Rothwell
+   * [Minutes, 05 August2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-5-august-2025-uploaded) Taken by Nancy Harrison
+   * [Minutes, 03 June 2025] (x) Taken by Nancy Harrison
 
 1. **Announcements**
 
-1. **DITA maps and their usage**
-   * Group review of [placeholder content](https://dita-lang.org/dita/archspec/base/dita-maps-and-their-usage)
-   * What else really needs to be covered?
+1. **Discussion items from Jarno/GitHub issues**
+   * Should we have a grammar file / schema related to the <dita> element in the base package, and if so, how do we make that happen?
+     * [952](https://github.com/oasis-tcs/dita/issues/952)
+   * How can we improve the language (and/or what is actually allowed) for turning non-linking elements into links with keyref?
+     * [954](https://github.com/oasis-tcs/dita/issues/954)
+
+1. **Items from dita-comment list**
+   * [Question about DITAVAL, Chris Papademetrious, 30 May 2025](https://groups.oasis-open.org/discussion/question-about-ditaval-1)
+   * [Question about DITAVAL prop specifications with @val but no @att, Chris Papademetrious, 30 May 2025](https://groups.oasis-open.org/discussion/question-about-ditaval)
 
 1. **Examples for conditional processing**
    * Dawn: Filtering using group syntax
