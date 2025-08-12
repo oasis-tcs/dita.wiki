@@ -16,6 +16,11 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * [Minutes, 03 June 2025] (x) Taken by Nancy Harrison
 
 1. **Announcements**
+   * Boston DITA user's group, 13 August 2025 at noon ET: "Tool-independent migration practices" by Stan Doherty
+   * Deadlines for speakers call:
+     * DITA Europe 2026
+     * ConVEx 2026
+     * DITA-OT Day 2026
 
 1. **Discussion items from Jarno/GitHub issues**
    * Should we have a grammar file / schema related to the <dita> element in the base package, and if so, how do we make that happen?
