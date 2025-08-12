@@ -29,8 +29,8 @@ Lots of people have asked where they can download the most recent PDFs of the dr
      * [954](https://github.com/oasis-tcs/dita/issues/954)
 
 1. **Items from dita-comment list**
-   * [[question about DITAVAL prop specifications with @val that targets group name](https://groups.oasis-open.org/discussion/question-about-ditaval-1), Chris Papademetrious, 30 May 2025](https://groups.oasis-open.org/discussion/question-about-ditaval-1)
    * [Question about DITAVAL prop specifications with @val but no @att, Chris Papademetrious, 30 May 2025](https://groups.oasis-open.org/discussion/question-about-ditaval)
+   * [[question about DITAVAL prop specifications with @val that targets group name, Chris Papademetrious, 30 May 2025](https://groups.oasis-open.org/discussion/question-about-ditaval-1)
 
 1. **Examples for conditional processing**
    * Dawn: Filtering using group syntax
