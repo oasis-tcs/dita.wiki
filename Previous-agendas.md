@@ -2,6 +2,40 @@ For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-
 
 # August 2025
 
+## Agenda, 12 August 2025
+
+**Regrets:** Frank Wegmann, Christina Rothwell, Dawn Stevens
+
+1. **Approve minutes from previous business meetings**
+   * [Minutes, 05 August 2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-5-august-2025-uploaded) Taken by Nancy Harrison
+   * [Minutes, 03 June 2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-3-june-2025-uploaded#bm97b2d46b-abd6-4dab-8c42-14e54e4273a2) Taken by Nancy Harrison
+
+1. **Announcements**
+   * Boston DITA user's group, 13 August 2025 at noon ET: "Tool-independent migration practices" by Stan Doherty
+   * Deadlines for speakers call:
+     * DITA Europe 2026
+     * ConVEx 2026
+     * DITA-OT Day 2026
+
+1. **Discussion items from Jarno/GitHub issues**
+   * Should we have a grammar file / schema related to the <dita> element in the base package, and if so, how do we make that happen?
+     * [952](https://github.com/oasis-tcs/dita/issues/952)
+   * How can we improve the language (and/or what is actually allowed) for turning non-linking elements into links with keyref?
+     * [954](https://github.com/oasis-tcs/dita/issues/954)
+
+1. **Items from dita-comment list**
+   * [Question about DITAVAL prop specifications with @val but no @att, Chris Papademetrious, 30 May 2025](https://groups.oasis-open.org/discussion/question-about-ditaval)
+   * [[question about DITAVAL prop specifications with @val that targets group name, Chris Papademetrious, 30 May 2025](https://groups.oasis-open.org/discussion/question-about-ditaval-1)
+
+1. **Examples for conditional processing**
+   * Dawn: Filtering using group syntax
+
+1. **Review of base spec sections**
+   * [List of not reviewed sections](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work)
+
+1. **Action items**
+   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
+
 ## Agenda, 05 August 2025
 
 **Regrets:** Zoe Lawson, Leroy Steinbacher
