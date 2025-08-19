@@ -7,16 +7,14 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 38, 26 August 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72167&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
   * DITA for Technical Content Version 2.0 specification: [Working draft 19, 14 May 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71911&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
 
-## Agenda, 12 August 2025
+## Agenda, 19 August 2025
 
-**Regrets:** Frank Wegmann, Christina Rothwell, Dawn Stevens
+**Regrets:** 
 
 1. **Approve minutes from previous business meetings**
-   * [Minutes, 05 August 2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-5-august-2025-uploaded) Taken by Nancy Harrison
-   * [Minutes, 03 June 2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-3-june-2025-uploaded#bm97b2d46b-abd6-4dab-8c42-14e54e4273a2) Taken by Nancy Harrison
+   * Taken by Nancy Harrison
 
 1. **Announcements**
-   * Boston DITA user's group, 13 August 2025 at noon ET: "Tool-independent migration practices" by Stan Doherty
    * Deadlines for speakers call:
      * DITA Europe 2026
      * ConVEx 2026
