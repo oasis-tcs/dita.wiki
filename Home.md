@@ -20,14 +20,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
      * ConVEx 2026
      * DITA-OT Day 2026
 
-1. **Discussion items from Jarno/GitHub issues**
-   * Should we have a grammar file / schema related to the <dita> element in the base package, and if so, how do we make that happen?
-     * [952](https://github.com/oasis-tcs/dita/issues/952)
-   * How can we improve the language (and/or what is actually allowed) for turning non-linking elements into links with keyref?
-     * [954](https://github.com/oasis-tcs/dita/issues/954)
-
 1. **Items from dita-comment list**
-   * [Question about DITAVAL prop specifications with @val but no @att, Chris Papademetrious, 30 May 2025](https://groups.oasis-open.org/discussion/question-about-ditaval)
    * [[question about DITAVAL prop specifications with @val that targets group name, Chris Papademetrious, 30 May 2025](https://groups.oasis-open.org/discussion/question-about-ditaval-1)
 
 1. **Examples for conditional processing**
