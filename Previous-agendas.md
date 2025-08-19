@@ -2,16 +2,14 @@ For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-
 
 # August 2025
 
-## Agenda, 12 August 2025
+## Agenda, 19 August 2025
 
-**Regrets:** Frank Wegmann, Christina Rothwell, Dawn Stevens
+**Regrets:** X
 
 1. **Approve minutes from previous business meetings**
-   * [Minutes, 05 August 2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-5-august-2025-uploaded) Taken by Nancy Harrison
-   * [Minutes, 03 June 2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-3-june-2025-uploaded#bm97b2d46b-abd6-4dab-8c42-14e54e4273a2) Taken by Nancy Harrison
+   *  Taken by Nancy Harrison
 
 1. **Announcements**
-   * Boston DITA user's group, 13 August 2025 at noon ET: "Tool-independent migration practices" by Stan Doherty
    * Deadlines for speakers call:
      * DITA Europe 2026
      * ConVEx 2026
