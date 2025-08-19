@@ -1,4 +1,11 @@
 # Current action items
+ * 15 August 2025 call between Kris, Robert, and Eliot
+   * Kris: Update "Bindings" topic; point to other topic
+   * Kris: Double check OASIS conformance guidelines
+   * Eliot: Read the current conformance page in more detail
+   * Kris: Remove the “attribute cascade” topic, and fix the 2 locations that the content was pulled from
+ * 12 August 2025
+   * Minutes not yet available
  * 05 August 2025
    * Robert will ask Jarno what he found problematical about map processing
    * Kris will post on dita-users asking what people have found difficult to understand re map processing
@@ -7,7 +14,7 @@
    * Kris: Reach out to Nancy Harrison for the June 3 meeting minutes. (COMPLETED)
    * Dawn: Send examples for filtering using group syntax.
    * Kris and Dawn: Review DITA Maps and Processing sections by the end of August.
-   * Eliot, Kris and Robert: Hold meeting to discuss effective attribute values / a meeting to discuss conformance statement
+   * Eliot, Kris and Robert: Hold meeting to discuss effective attribute values / a meeting to discuss conformance statement (COMPLETED)
    * Robert: Schedule above meetings (COMPLETED)
    * Kris: Schedule meeting with Bob regarding iiRDS. 
  * 17 September 2024
