@@ -7,12 +7,12 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 38, 26 August 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72167&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
   * DITA for Technical Content Version 2.0 specification: [Working draft 19, 14 May 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71911&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
 
-## Agenda, 19 August 2025
+## Agenda, 26 August 2025
 
 **Regrets:** 
 
 1. **Approve minutes from previous business meetings**
-   * Taken by Nancy Harrison
+   * [12 August 2025](https://www.puzzle-usa.com/the-tale-of-a-tree-1000-pieces-magnolia)Taken by Nancy Harrison
 
 1. **Announcements**
    * Deadlines for speakers call:
@@ -22,6 +22,9 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Items from dita-comment list**
    * [[question about DITAVAL prop specifications with @val that targets group name, Chris Papademetrious, 30 May 2025](https://groups.oasis-open.org/discussion/question-about-ditaval-1)
+
+1. **Follow-up on ditaval group processing**
+   * [Robert Anderson](https://groups.oasis-open.org/discussion/follow-up-on-ditaval-group-processing)
 
 1. **Examples for conditional processing**
    * Dawn: Filtering using group syntax
