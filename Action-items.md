@@ -1,15 +1,22 @@
 # Current action items
+ * 26 August 2026
+   * Kris: Change Stan back to voting member
+   * Kris: Respond on dita-comment to Chris P's e-mail about example that included a group
+   * Robert: Update spec based on "Follow -up on DITAVAL processing" e-mail
  * 15 August 2025 call between Kris, Robert, and Eliot
    * Kris: Update "Bindings" topic; point to other topic
    * Kris: Double check OASIS conformance guidelines
    * Eliot: Read the current conformance page in more detail
    * Kris: Remove the “attribute cascade” topic, and fix the 2 locations that the content was pulled from
  * 12 August 2025
-   * Minutes not yet available
+   * Robert: Fix grammar files to include a module for dita in base package
+   * Kris: Make change to spec re description of how non-link items can get turned into links using keyref
+   * Kris: Update prop topic table in response to Chris P's first dita-comment question, Robert will review the change.
+   * Robert: Consider Chris P's second dita-comment question, and bring it back to the TC (COMPLETED)
  * 05 August 2025
    * Robert will ask Jarno what he found problematical about map processing
    * Kris will post on dita-users asking what people have found difficult to understand re map processing
-   * Bob will post on Github forum asking what people have found difficult to understand re map processing
+   * Bob will post on Github forum asking what people have found difficult to understand re map processing (COMPLETED)
  * 22 July 2025
    * Kris: Reach out to Nancy Harrison for the June 3 meeting minutes. (COMPLETED)
    * Dawn: Send examples for filtering using group syntax.
