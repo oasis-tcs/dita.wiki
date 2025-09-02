@@ -7,7 +7,7 @@ For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-
 **Regrets:** Eric Sirois
 
 1. **Approve minutes from previous business meetings**
-   * [12 August 2025](https://www.puzzle-usa.com/the-tale-of-a-tree-1000-pieces-magnolia)Taken by Nancy Harrison
+   * [12 August 2025](https://groups.oasis-open.org/higherlogic/ws/groups/c2c11e3a-c9cd-43d9-840b-018dc7cd5db9/documents/meetings/document?document_id=72965) Taken by Nancy Harrison
 
 1. **Announcements**
    * Deadlines for speakers call:
