@@ -11,20 +11,12 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 **Regrets:** Eliot Kimber, Scott Hudson
 
-1. **Approve minutes from previous business meetings**
-   * [26 August 2025](X)Taken by Nancy Harrison
-
 1. **Announcements**
    * ?
 
 1. **Proposal for TC Discussion - DITA 2.0 User Guide**
    * [Stan Doherty](https://groups.oasis-open.org/discussion/proposal-for-tc-discussion-dita-20-user-guide)
 
-1. **Review of base spec sections**
-   * [List of not reviewed sections](https://github.com/oasis-tcs/dita/wiki/DITA-2.0-base-specification-work)
-
-1. **Action items**
-   * See [Current action items](https://github.com/oasis-tcs/dita/wiki/Action-items)
 
 
 
