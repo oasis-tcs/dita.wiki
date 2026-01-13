@@ -12,7 +12,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 **Regrets:** Eric Sirois
 
 1. **Announcements**
-   * ?
+   * Boston DITA Users Group: Wednesday, 01-14-2026 (12:00PM/EST) - US. attorney Dallas Mosier of Gesmer Updegrove LLP provide us with a practical, plain-English look at how U.S. copyright law intersects with AI technologies and what it means for organizations working with structured content, DITA, and enterprise documentation. Contact admin@BostonDITA.org for details. 
 
 1. **Minutes**
    * [09 December 2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-9-december-2025)
