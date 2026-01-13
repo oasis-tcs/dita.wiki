@@ -21,13 +21,13 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * [Stan Doherty, X December 2026](https://groups.oasis-open.org/discussion/proposal-for-tc-discussion-dita-20-user-guide)
 
 1. **User guide topics from meeting minutes**
-   [Zoe Lawson, X January 2026](https://groups.oasis-open.org/discussion/user-guide-topics-from-meeting-minutes)
+   * [Zoe Lawson, X January 2026](https://groups.oasis-open.org/discussion/user-guide-topics-from-meeting-minutes)
 
 1. **Review PDFs with comments**
-   [Zoe Lawson, X January 2026](https://groups.oasis-open.org/discussion/review-pdfs-with-comments)
+   * [Zoe Lawson, X January 2026](https://groups.oasis-open.org/discussion/review-pdfs-with-comments)
 
 1. **Background Info - DITA Adoption TC uploaded**
-   [Stan Doherty, X January 2026](https://groups.oasis-open.org/discussion/background-info-dita-adoption-tc-uploaded)
+   * [Stan Doherty, X January 2026](https://groups.oasis-open.org/discussion/background-info-dita-adoption-tc-uploaded)
 
 
 
