@@ -25,6 +25,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Review PDFs with comments**
    * [Zoe Lawson, X January 2026](https://groups.oasis-open.org/discussion/review-pdfs-with-comments)
+     * [Kris Eberlein](13 January 2026)
 
 1. **Background Info - DITA Adoption TC uploaded**
    * [Stan Doherty, X January 2026](https://groups.oasis-open.org/discussion/background-info-dita-adoption-tc-uploaded)
