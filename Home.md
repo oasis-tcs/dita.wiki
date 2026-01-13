@@ -18,7 +18,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * [09 December 2025](https://groups.oasis-open.org/discussion/dita-tc-minutes-9-december-2025)
 
 1. **Proposal for TC Discussion - DITA 2.0 User Guide**
-   * [Stan Doherty, X December 2026](https://groups.oasis-open.org/discussion/proposal-for-tc-discussion-dita-20-user-guide)
+   * [Stan Doherty, 25 November 2026](https://groups.oasis-open.org/discussion/proposal-for-tc-discussion-dita-20-user-guide)
 
 1. **User guide topics from meeting minutes**
    * [Zoe Lawson, X January 2026](https://groups.oasis-open.org/discussion/user-guide-topics-from-meeting-minutes)
