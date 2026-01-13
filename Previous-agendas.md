@@ -1,4 +1,17 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
+# December 2024
+
+## Agenda, 09 December 2025
+
+**Regrets:** Eliot Kimber, Scott Hudson
+
+1. **Announcements**
+   * ?
+
+1. **Proposal for TC Discussion - DITA 2.0 User Guide**
+   * [Stan Doherty](https://groups.oasis-open.org/discussion/proposal-for-tc-discussion-dita-20-user-guide)
+
+
 # September 2025
 
 ## Agenda, 02 September 2025
