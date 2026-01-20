@@ -7,7 +7,7 @@ Did my best to organize these possible writing efforts into categories. It's a s
 ### Possible new committee notes ###
 1. H1. istory of DITA?
 1. Introduction to DITA.
-1. 1. Generic - How to use an element. (Maybe examples of how some elements can be/have been abused?)
+1. Generic - How to use an element. (Maybe examples of how some elements can be/have been abused?)
 1. How to use Metadata elements (including how to abuse).
 1. Othermeta was to mimic HTML Meta element
 1. Interaction between Metadata elements that have the same name as profiling attributes
