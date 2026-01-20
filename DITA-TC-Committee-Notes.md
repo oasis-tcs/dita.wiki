@@ -5,7 +5,7 @@ This page provides support for OASIS DITA TC members developing TC committee not
 Did my best to organize these possible writing efforts into categories. It's a start.
 
 ### Possible new committee notes ###
-1. H1. istory of DITA?
+1. History of DITA?
 1. Introduction to DITA.
 1. Generic - How to use an element. (Maybe examples of how some elements can be/have been abused?)
 1. How to use Metadata elements (including how to abuse).
