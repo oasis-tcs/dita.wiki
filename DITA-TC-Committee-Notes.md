@@ -16,10 +16,10 @@ Did my best to organize these possible writing efforts into categories. It's a s
 1. How to specialize.
 1. Nesting ditavals in maps.
 1. How to use @prop (Reworking element reference vs architecture content in an 'easy to use' way?
-1. Keys, conrefs, conkeyrefs - content, phrases, images (The whole reuse thing).
-1. Preparing for translation.
+1. Keys, conrefs, conkeyrefs - content, phrases, images (The whole reuse thing). _See Adoption TC articles D16, D17, D19, and D21 below._
+1. Preparing for translation. _See Adoption TC articles D9, D10, D11, D22, and D23 below._
 1. DITA and AI.
-1. Glossaries (might be challenging to find best practice)
+1. Glossaries (might be challenging to find best practice). _See Adoption TC articles D13, D18, D20 below._
 1. subjectScheme maps (make them easier to understand?) 
 1. Learning and training resources
 1. Machine industry resources
