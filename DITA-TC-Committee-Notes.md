@@ -55,3 +55,8 @@ See conversation from 5 August 2025 about DITAMAPs and DITAVALs: https://groups.
 1. [Best Practices for Using the DITA Conref Attribute in DITA for Translation](https://www.oasis-open.org/apps/org/workgroup/dita-translation/download.php/27580/ConrefBestPracticesWhitePaper%5b1%5d.pdf)
 1. [Best Practice for Indexing DITA Topics for Translation](https://www.oasis-open.org/apps/org/workgroup/dita-translation/download.php/27581/IndexingBestPracticesWhitePaper.pdf)
 1. [Best Practice for Leveraging Legacy Translation Memory when Migrating to DITA](https://www.oasis-open.org/apps/org/workgroup/dita-translation/download.php/27582/TranslationMemoryLeveragingBestPracticesWhitePaper.pdf)
+
+### E. DITA 2.0 spec review content ###
+The PDFs for all the 2.0 spec reviews are posted. Identifying the "user guide" content will require some digging. 
+1. [DITA 2.0, base spec](https://wiki.oasis-open.org/dita/DITA2.0Reviews#preview)
+1. [DITA 2.0, technical content spec](https://wiki.oasis-open.org/dita/DITA2.0TechnicalContentReviews)
