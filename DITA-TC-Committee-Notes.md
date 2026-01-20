@@ -19,6 +19,11 @@ Did my best to organize these possible writing efforts into categories. It's a s
 1. Keys, conrefs, conkeyrefs - content, phrases, images (The whole reuse thing).
 1. Preparing for translation.
 1. DITA and AI.
+1. Glossaries (might be challenging to find best practice)
+1. subjectScheme maps (make them easier to understand?) 
+1. Learning and training resources
+1. Machine industry resources
+1. Anything that can't be used out of the box (release mgmt domain, classification maps for example)
 1. How to use ditamaps (TOC, Submaps, Keys, relationship tables, etc., etc.)
 See conversation from 5 August 2025 about DITAMAPs and DITAVALs: https://groups.oasis-open.org/HigherLogic/Security/SAML/localSAMLLoginService.aspx?ReturnUrl=https%3a%2f%2fgroups.oasis-open.org%2fHigherLogic%2fSecurity%2fLoginBounce.aspx%3fReturnURL%3dhttps%253A%252F%252Fgroups.oasis-open.org%252Fhigherlogic%252Fws%252Fgroups%252Fc2c11e3a-c9cd-43d9-840b-018dc7cd5db9%252Fdocuments%252Fmeetings%252Fdocument%253Fdocument_id%253D72955
 
