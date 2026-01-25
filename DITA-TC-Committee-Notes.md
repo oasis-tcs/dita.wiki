@@ -11,8 +11,15 @@ We propose developing and publishing a library of OASIS DITA TC Committee Notes 
 * Intermediate DITA writers who know the basics, but want to learn best practices for using specific DITA features. 
 * Software engineers who need to understand how structured markup and DITA in particular benefit software development, e.g. LLM training, semantic markup, SEO, and content maintenance. 
 
+Along the way, we want to recruit new DITA TC members to support both these committee notes and the DITA 2.0 spec. Solicited technical review feedback from writing teams in the field will increase participation and adoption. 
+
 ### Working assumptions ###
-1. xx
+1. _Focus on DITA 2.0_: Whatever we document or exemplify will focus on DITA 2.0 functionality.
+1. _Authoring environment_: Content being developed will live in the [OASIS DITA TC GitHub wiki](https://github.com/oasis-tcs/dita-committee-notes).
+1. _TC approval_: The DITA TC must review and approve all documents prior to publication as a TC committee note. 
+1. _Style guide_: We depart from the [DITA Spec writing guidelines](https://github.com/oasis-tcs/dita/wiki/Style-guidelines-for-the-DITA-specification)  when necessary and document departures. 
+1. _DITA 2.0 templates_: The topic and map templates will be different from the spec. Probably best to start simply.
+1. _Phases (Agile)_: Initially, the writing and reviewing will be performed by this subset TC members. When we know more, we can recruit other writers to join the TC from member companies and other professional groups (ACM, W3C, IEEE).  
  
 ## Kick-off meeting notes/inventory (01-22-2026)
 Did my best to organize these possible writing efforts into categories. It's a start.
