@@ -2,6 +2,7 @@
 This page provides support for OASIS DITA TC members developing TC committee notes in 2026. 
 
 ## Notes from our kick-off meeting (01-22-2026) ##
+Attendees: Leroy, Zoe, Christina, Stan 
 
 ### Updated charter ###
 The November proposal to the DITA TC focused on developing a comprehensive user guide. Per TC discussion, we abandon that goal in favor of the following:
@@ -20,6 +21,22 @@ Along the way, we want to recruit new DITA TC members to support both these comm
 1. _Style guide_: We depart from the [DITA Spec writing guidelines](https://github.com/oasis-tcs/dita/wiki/Style-guidelines-for-the-DITA-specification)  when necessary and document departures. 
 1. _DITA 2.0 templates_: The topic and map templates will be different from the spec. Probably best to start simply.
 1. _Phases (Agile)_: Initially, the writing and reviewing will be performed by this subset TC members. When we know more, we can recruit other writers to join the TC from member companies and other professional groups (ACM, W3C, IEEE).  
+
+### Topics and interested writers ###
+We have many possible topics to develop. Wisely, folks on the call opted to look them all over for some time before making decisions about writing. Two exceptions:
+* Leroy signed up to work on the _DITA 2.0 Migration Guide_.
+* Stan signed up to work on the _Introduction to DITA for writers_.  
+
+### New topics ###
+We did some great brainstorming and identified some new topics to consider. 
+* Introduction to DITA taxonomies.
+* Getting Started with the DITA Open Toolkit.
+* Introduction to DITA metadata.
+* Organizing and managing DITA content in GitHub. 
+* Introduction to DITA for software developers. 
+* Integrating DITA with software development tools, e.g. Elastic Search, Swimming Pool, or Semaphore.
+* Prepping DITA content for AI training.
+* Best practices for using DITA keys on large teams.  
  
 ## Kick-off meeting notes/inventory (01-22-2026)
 Did my best to organize these possible writing efforts into categories. It's a start.
