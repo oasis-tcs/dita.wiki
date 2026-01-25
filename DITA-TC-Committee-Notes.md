@@ -1,6 +1,19 @@
 # 2026 Committee Notes
 This page provides support for OASIS DITA TC members developing TC committee notes in 2026. 
 
+## Notes from our kick-off meeting (01-22-2026) ##
+
+### Updated charter ###
+The November proposal to the DITA TC focused on developing a comprehensive user guide. Per TC discussion, we abandon that goal in favor of the following:
+
+We propose developing and publishing a library of OASIS DITA TC Committee Notes focused initially on three audiences:
+* Beginner writers who have had little or no exposure to DITA concepts, tools, or basic coding practices.
+* Intermediate DITA writers who know the basics, but want to learn best practices for using specific DITA features. 
+* Software engineers who need to understand how structured markup and DITA in particular benefit software development, e.g. LLM training, semantic markup, SEO, and content maintenance. 
+
+### Working assumptions ###
+1. xx
+ 
 ## Kick-off meeting notes/inventory (01-22-2026)
 Did my best to organize these possible writing efforts into categories. It's a start.
 
