@@ -24,8 +24,9 @@ Along the way, we want to recruit new DITA TC members to support both these comm
 
 ### Topics and interested writers ###
 We have many possible topics to develop. Wisely, folks on the call opted to look them all over for some time before making decisions about writing. Two exceptions:
-* Leroy signed up to work on the _DITA 2.0 Migration Guide_.
+* Leroy signed up to work on the [_DITA 2.0 Migration Guide_](https://github.com/oasis-tcs/dita-committee-notes/tree/migrating).
 * Stan signed up to work on the _Introduction to DITA for writers_.  
+* Open - [_Troubleshooting Guide_](https://github.com/oasis-tcs/dita-committee-notes/tree/troubleshooting) 
 
 ### New topics to consider ###
 We did some great brainstorming and identified some new topics to consider. 
