@@ -5,7 +5,7 @@
 * OASIS specification
 * Reference grammar files  
 * Sample topic types (document shells) 
-* DITA-compliant authoring, processing, and content managemnt tools
+* DITA-compliant authoring, processing, and content management tools
 * DITA supports - training, consulting, community 
 ### How does DITA affect content developers (writers)?
 * Information typing
