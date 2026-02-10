@@ -21,7 +21,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 1. **02-20-2026 TC Committee Notes Update**
    * Since our last TC meeting two weeks ago, the group has done the following:
      * Completed a survey of HPE tech writers re: prioritized topics of interest (Christina).
-     * Completed a rough outline for Brief Introduction to DITA for Writers.
+     * Completed a rough outline for Brief Introduction to DITA for Writers (Stan).
    * At the next TC meeting, we'd like to walk through our updated charter.
      * See [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
 
