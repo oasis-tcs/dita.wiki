@@ -4,7 +4,7 @@ This page provides support for OASIS DITA TC members developing TC committee not
 ## Notes from our kick-off meeting (01-22-2026) ##
 Attendees: Leroy, Zoe, Christina, Stan 
 
-### Updated charter ###
+### Updated mission ###
 The November proposal to the DITA TC focused on developing a comprehensive user guide. Per TC discussion, we abandon that goal in favor of the following:
 
 We propose developing and publishing a library of OASIS DITA TC Committee Notes focused initially on three audiences:
