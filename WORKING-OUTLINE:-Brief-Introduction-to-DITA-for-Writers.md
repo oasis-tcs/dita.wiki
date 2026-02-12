@@ -25,7 +25,6 @@
 * Typical team technical infrastructure
 * Scalability - content, staffing, and infrastructure
 * Agile development - pilots, testing, incremental development
-### This publication
 
 ## B. Background
 ### What contributed to the development of DITA?
