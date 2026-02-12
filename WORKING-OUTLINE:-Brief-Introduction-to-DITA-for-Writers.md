@@ -1,13 +1,14 @@
 # WORKING OUTLINE: Brief Introduction to DITA for Writers 
 
 ## A. Introduction 
-### DITA means many things
+### DITA means many things [Drafted]
 * OASIS specification
 * Reference grammar files  
 * Sample topic types (document shells) 
 * DITA-compliant authoring, processing, and content management tools
 * DITA supports - training, consulting, community 
-### How does DITA affect content developers (writers)?
+### Why read this publication? [Drafted]
+### How does DITA affect writers?
 * Information typing
 * Topic-based authoring
 * Map-based organization and processing
