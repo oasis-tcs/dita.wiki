@@ -30,7 +30,7 @@
 * DITA-aware editors
 * Content reuse
 
-## C. How does DITA affect organizations?
+## C. How does adopting DITA affect organizations?
 * Content metrics, planning, and change management
 * Managing complexity - curating standards
 * Typical team roles and responsibilities
