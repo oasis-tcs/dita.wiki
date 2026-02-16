@@ -1,7 +1,7 @@
 # WORKING OUTLINE: Brief Introduction to DITA for Writers 
 
 ## A. Introduction 
-### What does the acronym DITA imply? [Drafted]
+### What does the acronym DITA imply? [Drafted] 
 * Darwin
   * Common descent
   * Adaptation
