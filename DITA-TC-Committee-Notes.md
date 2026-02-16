@@ -5,14 +5,14 @@ This page provides support for OASIS DITA TC members developing TC committee not
 Attendees: Leroy, Zoe, Christina, Stan 
 
 ### Updated mission ###
-The November proposal to the DITA TC focused on developing a comprehensive user guide. Per TC discussion, we abandon that goal in favor of the following:
+The November proposal to the DITA TC focused on developing one, comprehensive user guide. Per TC discussion in December, we abandon that goal in favor of the following:
 
 We propose developing and publishing a library of OASIS DITA TC Committee Notes focused initially on three audiences:
 * Beginner writers who have had little or no exposure to DITA concepts, tools, or basic coding practices.
 * Intermediate DITA writers who know the basics, but want to learn best practices for using specific DITA features. 
 * Software engineers who need to understand how structured markup and DITA in particular benefit software development, e.g. LLM training, semantic markup, SEO, and content maintenance. 
 
-Along the way, we want to recruit new DITA TC members to support both these committee notes and the DITA 2.0 spec. Solicited technical review feedback from writing teams in the field will increase participation and adoption. 
+Along the way, we want to recruit new DITA TC members to support both these committee notes and the DITA 2.0 spec. We see many options for soliciting review feedback from writing teams in the field. We hope that this will encourage increased DITA TC participation. 
 
 ### Working assumptions ###
 1. _Focus on DITA 2.0_: Whatever we document or exemplify will focus on DITA 2.0 functionality.
