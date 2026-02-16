@@ -1,14 +1,27 @@
 # WORKING OUTLINE: Brief Introduction to DITA for Writers 
 
 ## A. Introduction 
-### DITA means many things [Drafted]
-* OASIS specification
+### What does the acronym DITA imply? [Drafted]
+* Darwin
+  * Common descent
+  * Adaptation
+  * Inheritance
+* Information Typing
+* Architecture
+### What are other common meanings for DITA? [Drafted]
+* The OASIS specification
 * Reference grammar files  
 * Sample topic types (document shells) 
 * DITA-compliant authoring, processing, and content management tools
 * DITA supports - training, consulting, community 
-### Why read this publication? [Drafted]
-### How does DITA affect writers?
+### Why should you consider reading this publication? [Drafted]
+* Scenarios
+### A tale of two DITAs [Drafted]
+* Simplicity - a common-sense place to start 
+* Complexity - as much as you need to solve complex issues
+### Abstract 
+
+## B. How do writers work in DITA day to day?
 * Information typing
 * Topic-based authoring
 * Map-based organization and processing
@@ -17,7 +30,8 @@
 * Organizing content for formal reuse
 * Single-sourcing for multiple deliverables (publications)
 * Single-sourcing for multiple output types (delivery channels)
-### How does DITA affect content strategy and team organization?
+
+## C. How does DITA affect organizations?
 * Content metrics, planning, and change management
 * Managing complexity - curating standards
 * Typical team roles and responsibilities
@@ -26,7 +40,7 @@
 * Scalability - content, staffing, and infrastructure
 * Agile development - pilots, testing, incremental development
 
-## B. Background
+## D. Background
 ### What contributed to the development of DITA?
 * Modular information organization (QRC, STOP)
 * Information typing (Info Mapping)
@@ -41,7 +55,7 @@
 * DITA requires significant, up-front customization
 * DITA is impossible to use right out of the box
 
-## C. DITA 2.0 elements, attributes and domains
+## E. DITA 2.0 elements, attributes and domains
 ### The XML heritage:
 * Elements
 * Attributes
@@ -50,7 +64,7 @@
 ### Semantic markup 
 ### Metadata
 
-## D. DITA 2.0 topics
+## F. DITA 2.0 topics
 ### Topic-based authoring
 ### Building publications from the bottom up
 ### DITA topic types
@@ -61,7 +75,7 @@
 * Troubleshooting topic type
 ### Transition/stem/glue topics
   
-## E. DITA 2.0 maps
+## G. DITA 2.0 maps
 ### Map-based organization
 ### Map-based processing
 ### Content map types
@@ -72,7 +86,7 @@
 
 
 
-## F. DITA 2.0 content reuse mechanisms
+## H. DITA 2.0 content reuse mechanisms
 ### Formal and informal content reuse?
 ### Direct content referencing (@conref)
 ### Indirect content referencing (@keyref)
@@ -81,7 +95,7 @@
 
 
 
-## G. Further reading (Brief descriptions + links)
+## I. Further reading (Brief descriptions + links)
 * DITA processors
 * Filtering (conditional processing)
 * Controlled vocabulary (subjectscheme attribute sets)
@@ -89,4 +103,4 @@
 * Component content management systems (CCMS)
 
 
-## H. Glossary
+## J. Glossary
