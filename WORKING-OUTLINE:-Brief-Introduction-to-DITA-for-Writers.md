@@ -19,7 +19,7 @@
 ### A tale of two DITAs [Drafted]
 * Simplicity - a common-sense place to start 
 * Complexity - as much as you need to solve complex issues
-### Abstract 
+### Abstract [Drafted]
 
 ## B. How do writers adjust to working in DITA day to day?
 * Information typing
