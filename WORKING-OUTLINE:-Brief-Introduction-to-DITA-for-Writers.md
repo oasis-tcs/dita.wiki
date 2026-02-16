@@ -21,15 +21,14 @@
 * Complexity - as much as you need to solve complex issues
 ### Abstract [Drafted]
 
-## B. How do writers adjust to working in DITA day to day?
+## B. How do writers adjust to working in DITA day to day? [Drafted]
+* DITA vocabulary
+* Organization by reference
+* Content and presentation
 * Information typing
-* Topic-based authoring
-* Map-based organization and processing
-* Validation and governance
-* Separation of content from presentation
-* Organizing content for formal reuse
-* Single-sourcing for multiple deliverables (publications)
-* Single-sourcing for multiple output types (delivery channels)
+* Validation
+* DITA-aware editors
+* Content reuse
 
 ## C. How does DITA affect organizations?
 * Content metrics, planning, and change management
