@@ -21,7 +21,7 @@
 * Complexity - as much as you need to solve complex issues
 ### Abstract 
 
-## B. How do writers work in DITA day to day?
+## B. How do writers adjust to working in DITA day to day?
 * Information typing
 * Topic-based authoring
 * Map-based organization and processing
