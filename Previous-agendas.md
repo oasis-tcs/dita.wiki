@@ -1,4 +1,25 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
+
+#February 2026
+## Agenda, 10 February 2026
+
+**Regrets:** Leroy Steinbacher
+
+1. **Minutes**
+   * [27 January 2026](https://groups.oasis-open.org/discussion/dita-tc-minutes-27-january-2026-uploaded) (Harrison, 09 February 2026)
+
+1. **Announcements** 
+
+1. **Report back from DITA Europe and DITA-OT Day**
+
+1. **02-10-2026 TC Committee Notes Update**
+   * Since our last TC meeting two weeks ago, the group has done the following:
+     * Completed a survey of HPE tech writers re: prioritized topics of interest (Christina).
+     * Completed a rough outline for Brief Introduction to DITA for Writers (Stan).
+   * At the next TC meeting, we'd like to walk through our updated charter.
+     * See [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
+
+
 # December 2024
 
 ## Agenda, 09 December 2025
