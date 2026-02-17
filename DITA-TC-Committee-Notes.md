@@ -27,6 +27,7 @@ We have many possible topics to develop. Wisely, folks on the call opted to look
 * Leroy signed up to work on the [_DITA 2.0 Migration Guide_](https://github.com/oasis-tcs/dita-committee-notes/tree/migrating).
   * Touch base with Robert about his spec migration to 2.0 and related presentations.
   * [Jarno's write-up](https://dita-lang.org/dita/non-normative/information-about-migrating-to-dita-2-0)
+  * Dawn's clients on 2.0
 * Stan signed up to work on the _Brief Introduction to DITA for Writers_.  
    * See [working outline](https://github.com/oasis-tcs/dita/wiki/WORKING-OUTLINE:-Brief-Introduction-to-DITA-for-Writers).
 * Open - [_Troubleshooting Guide_](https://github.com/oasis-tcs/dita-committee-notes/tree/troubleshooting) 
