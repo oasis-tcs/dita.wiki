@@ -7,16 +7,17 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 38, 26 August 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72167&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
   * DITA for Technical Content Version 2.0 specification: [Working draft 19, 14 May 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71911&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
 
-## Agenda, 17 February 2026
+## Agenda, 24 February 2026
 
-**Regrets:** Leroy Steinbacher
+**Regrets:** 
 
 1. **Minutes**
-   * [10 February 2026](https://groups.oasis-open.org/discussion/dita-tc-minutes-10-february-2026-uploaded) (Harrison, 16 February 2026)
+   * [17 February 2026](https://groups.oasis-open.org/discussion/dita-tc-minutes-17-february-2026-uploaded) (Harrison, 23 February 2026)
 
 1. **Announcements** 
 
-1. **Report from Boston DITA Users Group meeting about "Using AI"**
+1. Clarification of copy-to replacement
+  * [Eliot Kimber, 22 February](https://groups.oasis-open.org/discussion/agenda-item-clarification-of-copy-to-replacement)
 
 1. **Committee notes effort**
    * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
