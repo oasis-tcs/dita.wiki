@@ -16,7 +16,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Announcements** 
 
-1. Clarification of copy-to replacement
+1. **Clarification of copy-to replacement**
   * [Eliot Kimber, 22 February](https://groups.oasis-open.org/discussion/agenda-item-clarification-of-copy-to-replacement)
 
 1. **Committee notes effort**
