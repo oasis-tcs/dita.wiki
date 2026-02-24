@@ -1,60 +1,18 @@
 # WORKING OUTLINE: Brief Introduction to DITA for Writers 
 
-## A. Introduction 
-### What does the acronym DITA imply? [Drafted] 
-* Darwin
-  * Common descent
-  * Adaptation
-  * Inheritance
-* Information Typing
-* Architecture
-### What are other common meanings for DITA? [Drafted]
-* The OASIS specification
-* Reference grammar files  
-* Sample topic types (document shells) 
-* DITA-compliant authoring, processing, and content management tools
-* DITA supports - training, consulting, community 
-### Why should you consider reading this publication? [Drafted]
-* Scenarios
-### A tale of two DITAs [Drafted]
-* Simplicity - a common-sense place to start 
-* Complexity - as much as you need to solve complex issues
-### Abstract [Drafted]
+## A. Introduction (DRAFTED)
 
-## B. How do writers adjust to working in DITA day to day? [Drafted]
-* DITA vocabulary
-* Organization by reference
-* Content and presentation
-* Information typing
-* Validation
-* DITA-aware editors
-* Content reuse
+[[https://modularwriting.com/intro2dita/images/snap_introduction.png|Outline for introduction|Outline for introduction]]
 
-## C. How does adopting DITA affect organizations?
-* Content metrics, planning, and change management
-* Managing complexity - curating standards
-* Typical team roles and responsibilities
-* Technical infrastructure options
-* Typical team technical infrastructure
-* Scalability - content, staffing, and infrastructure
-* Agile development - pilots, testing, incremental development
+## B. Impact of DITA on writers and organizations (DRAFTED)
 
-## D. Background
-### What contributed to the development of DITA?
-* Modular information organization (QRC, STOP)
-* Information typing (Info Mapping)
-* Modular reuse (Horner, Info Mapping)
-* Minimalism (Carroll, Hackos)
-* SGML, XML, and DocBook best practices (IBM ISIL++)
-* Java class architecture
-### Guiding concepts in DITA
-### Common misconceptions
-* DITA imposes rigid requirements for everything
-* DITA is so restrictive, it is difficult to migrate existing content  
-* DITA requires significant, up-front customization
-* DITA is impossible to use right out of the box
+[[https://modularwriting.com/intro2dita/images/snap_impacts.png|Outline for Impact of DITA on writers and organizations|Outline Impact of DITA on writers and organizations]]
 
-## E. DITA 2.0 elements, attributes and domains
+## C. Contributions to the development of DITA (DRAFTED)
+
+[[https://modularwriting.com/intro2dita/images/snap_contributions.png|Outline for Contributions to the development of DITA|Outline for Contributions to the development of DITA]]
+
+## D. DITA 2.0 elements, attributes and domains
 ### The XML heritage:
 * Elements
 * Attributes
@@ -63,7 +21,7 @@
 ### Semantic markup 
 ### Metadata
 
-## F. DITA 2.0 topics
+## E. DITA 2.0 topics
 ### Topic-based authoring
 ### Building publications from the bottom up
 ### DITA topic types
@@ -74,7 +32,7 @@
 * Troubleshooting topic type
 ### Transition/stem/glue topics
   
-## G. DITA 2.0 maps
+## F. DITA 2.0 maps
 ### Map-based organization
 ### Map-based processing
 ### Content map types
@@ -83,9 +41,7 @@
 ### Subjectscheme metadata map
 ### Chunking and inheritance in maps
 
-
-
-## H. DITA 2.0 content reuse mechanisms
+## G. DITA 2.0 content reuse mechanisms
 ### Formal and informal content reuse?
 ### Direct content referencing (@conref)
 ### Indirect content referencing (@keyref)
@@ -94,7 +50,7 @@
 
 
 
-## I. Further reading (Brief descriptions + links)
+## H. Further reading (Brief descriptions + links)
 * DITA processors
 * Filtering (conditional processing)
 * Controlled vocabulary (subjectscheme attribute sets)
@@ -102,4 +58,4 @@
 * Component content management systems (CCMS)
 
 
-## J. Glossary
+## I. Glossary
