@@ -17,9 +17,9 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 1. **Announcements** 
 
 1. **Clarification of copy-to replacement**
-  * [Eliot Kimber, 22 February](https://groups.oasis-open.org/discussion/agenda-item-clarification-of-copy-to-replacement)
+   * [Eliot Kimber, 22 February](https://groups.oasis-open.org/discussion/agenda-item-clarification-of-copy-to-replacement)
 
-1. **Committee notes effort**
+1. **Committee notes effort** (No 02-24 updates)
    * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
    * [Updated description of mission](https://groups.oasis-open.org/discussion/updated-mission-description)
 
