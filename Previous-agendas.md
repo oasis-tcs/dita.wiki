@@ -1,6 +1,24 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
 
 # February 2026
+## Agenda, 24 February 2026
+
+**Regrets:** 
+
+1. **Minutes**
+   * [17 February 2026](https://groups.oasis-open.org/discussion/dita-tc-minutes-17-february-2026-uploaded) (Harrison, 23 February 2026)
+
+1. **Announcements** 
+
+1. **Clarification of copy-to replacement**
+   * [Eliot Kimber, 22 February](https://groups.oasis-open.org/discussion/agenda-item-clarification-of-copy-to-replacement)
+
+1. **Committee notes effort** (No 02-24 updates)
+   * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
+   * [Updated description of mission](https://groups.oasis-open.org/discussion/updated-mission-description)
+
+1. **Continued discussion of how DITA TC members are using AI**
+
 ## Agenda, 17 February 2026
 
 **Regrets:** Leroy Steinbacher
