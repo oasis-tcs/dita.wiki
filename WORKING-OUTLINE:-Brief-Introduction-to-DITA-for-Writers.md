@@ -19,7 +19,6 @@
 * Grammar files
 * Domains  
 ### Semantic markup 
-### Metadata
 
 ## E. DITA 2.0 topics
 ### Topic-based authoring
@@ -40,6 +39,9 @@
 * Bookmap map type
 ### Subjectscheme metadata map
 ### Chunking and inheritance in maps
+
+## G. DITA metadata (DRAFTED)
+[[https://modularwriting.com/intro2dita/images/snap_metadata.png|Outline for DITA metadata|Outline for DITA metadata]]
 
 ## G. DITA 2.0 content reuse mechanisms
 ### Formal and informal content reuse?
