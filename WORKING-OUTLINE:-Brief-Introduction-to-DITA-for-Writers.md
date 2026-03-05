@@ -12,13 +12,8 @@
 
 [[https://modularwriting.com/intro2dita/images/snap_contributions.png|Outline for Contributions to the development of DITA|Outline for Contributions to the development of DITA]]
 
-## D. DITA 2.0 elements, attributes and domains
-### The XML heritage:
-* Elements
-* Attributes
-* Grammar files
-* Domains  
-### Semantic markup 
+## D. XML and DITA conventions (DRAFTED)
+[[https://modularwriting.com/intro2dita/images/snap_conventions.png|XML and DITA conventions|XML and DITA conventions]]
 
 ## E. DITA 2.0 topics
 ### Topic-based authoring
