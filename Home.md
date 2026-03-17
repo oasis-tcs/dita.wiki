@@ -16,7 +16,9 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Announcements** 
 
-1. **Committee notes effort** (No 02-24 updates)
+1. **Committee notes effort** (03-17 updates)
+   * Leroy: DITA 2.0 Migration Guide - in progress
+   * Stan: Introduction to DITA for Writers - in progress
    * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
    * [Updated description of mission](https://groups.oasis-open.org/discussion/updated-mission-description)
 
