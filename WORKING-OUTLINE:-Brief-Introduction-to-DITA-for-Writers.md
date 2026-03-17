@@ -15,16 +15,8 @@
 ## D. XML and DITA conventions (DRAFTED)
 [[https://modularwriting.com/intro2dita/images/snap_conventions.png|XML and DITA conventions|XML and DITA conventions]]
 
-## E. DITA 2.0 topics
-### Topic-based authoring
-### Building publications from the bottom up
-### DITA topic types
-* General topic type
-* Concept topic type
-* Formal task topic type
-* Reference topic type
-* Troubleshooting topic type
-### Transition/stem/glue topics
+## E. DITA 2.0 topics (DRAFTED)
+[[https://modularwriting.com/intro2dita/images/snap_topics.png|DITA topics|DITA topics]]
   
 ## F. DITA 2.0 maps
 ### Map-based organization
