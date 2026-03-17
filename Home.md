@@ -22,6 +22,10 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
    * [Updated description of mission](https://groups.oasis-open.org/discussion/updated-mission-description)
 
+1. **TC members work with AI**
+
+1. ****Ideas for the Jeopardy event at ConVex****
+
 
 
  
