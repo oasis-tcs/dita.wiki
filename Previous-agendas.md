@@ -1,5 +1,23 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
 # March 2026
+## Agenda, 17 March 2026
+
+**Regrets:** 
+
+1. **Minutes**
+   * [03 March 2026](https://groups.oasis-open.org/discussion/dita-tc-minutes-3-march-2026-uploadedd) (Harrison, 04 March 2026)
+
+1. **Announcements** 
+
+1. **Committee notes effort** (03-17 updates)
+   * Leroy: DITA 2.0 Migration Guide - in progress
+   * Stan: Introduction to DITA for Writers - in progress
+   * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
+   * [Updated description of mission](https://groups.oasis-open.org/discussion/updated-mission-description)
+
+1. **TC members work with AI**
+
+1. **Ideas for the Jeopardy event at ConVex**
 ## Agenda, 03 March 2026
 
 **Regrets:** Eliot Kimber, Scott Hudson
