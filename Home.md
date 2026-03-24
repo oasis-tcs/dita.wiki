@@ -16,6 +16,8 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Announcements; new items for agenda** 
 
+1. **Report back from Nordic Techcomm**
+
 1. **Committee notes effort** 
    * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
    * [Updated description of mission](https://groups.oasis-open.org/discussion/updated-mission-description)
