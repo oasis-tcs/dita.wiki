@@ -1,5 +1,5 @@
 # WORKING OUTLINE: Introduction to DITA for Writers 
-This is 90+ pages and growing. It is probably well outside the scope of a TC committee note.  
+This is 100+ pages and growing. It is probably well outside the scope of a TC committee note.  
 
 ## Part A. Introduction
 
