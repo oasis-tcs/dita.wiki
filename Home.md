@@ -12,13 +12,12 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 **Regrets:** 
 
 1. **Minutes**
-   * [17 March 2026](https://groups.oasis-open.org/discussion/dita-tc-minutes-17-march-2026-uploaded) (Harrison, 24 March 2026)
+   * [24 March 2026](X) (Harrison, X March 2026)
 
 1. **Announcements; new items for agenda** 
 
-1. **Report back from Nordic Techcomm**
-
 1. **Committee notes effort** 
+   * NEW [Update from Stan](https://groups.oasis-open.org/discussion/regrets-03-31-and-updates)
    * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
    * [Updated description of mission](https://groups.oasis-open.org/discussion/updated-mission-description)
 
