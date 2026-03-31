@@ -7,12 +7,12 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 38, 26 August 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72167&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
   * DITA for Technical Content Version 2.0 specification: [Working draft 19, 14 May 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71911&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
 
-## Agenda, 24 March 2026
+## Agenda, 31 March 2026
 
-**Regrets:** 
+**Regrets:** Stan Doherty
 
 1. **Minutes**
-   * [24 March 2026](X) (Harrison, X March 2026)
+   * Not yet available for 24 March 2026
 
 1. **Announcements; new items for agenda** 
 
