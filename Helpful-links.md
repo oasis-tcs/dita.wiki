@@ -13,7 +13,7 @@
     - DITA for Technical Content 2.0: https://www.oasis-open.org/committees/document.php?document_id=70503&wg_abbrev=dita
     - Lightweight DITA: https://www.oasis-open.org/apps/org/workgroup/dita-lightweight-dita/document.php?document_id=70571
 - DITA releases:
-    - DITA 2.0 GitHub project: https://github.com/oasis-tcs/dita/projects/2
+    - DITA 2.0 GitHub project: https://github.com/oasis-tcs/dita
     - Wiki pages about DITA 2.0 and earlier: https://wiki.oasis-open.org/dita/DITAReleasesWikiPages
 - dita-comment:
     - [E-mail archive](https://lists.oasis-open.org/archives/dita/)
