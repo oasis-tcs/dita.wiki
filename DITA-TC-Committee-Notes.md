@@ -10,9 +10,9 @@ This page provides support for OASIS DITA TC members developing TC committee not
 * _[Referencing a Range of Elements](https://groups.oasis-open.org/higherlogic/ws/public/download/34833/DITA1.2ReferencingARangeofElementsFeatureDescription_Final.pdf) article update_: 
    * Authoring: Stan has contacted Joe Gelb to inquire whether he would be interested in updating his October 2009 Adoption article.
    * Source format: Stan will convert the Adoption TC PDF to DITA 2.0 maps and topics. 
-* [Keyref: Feature Description](http://www.oasis-open.org/committees/download.php/35292/DITA%201.2%20KeyRef%20Feature%20Description_Final.pdf):
+* _[Keyref: Feature Description](http://www.oasis-open.org/committees/download.php/35292/DITA%201.2%20KeyRef%20Feature%20Description_Final.pdf)_:
    * Authoring: Stan attempting to contact Sowmya Kannan (IBM AI Alliance) to inquire about her interest in updating her Adoption article of keyrefs. 
-   * Source format: Tracking down the final PDF to convert to DITA 2.0 maps and topics.  
+   * Source format: Stan will convert the Adoption PDF to DITA 2.0 maps and topics.  
 
 
 ## Notes - 03-31-2026
