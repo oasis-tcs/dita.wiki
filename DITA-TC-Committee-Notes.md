@@ -1,6 +1,14 @@
 # 2026 Committee Notes
 This page provides support for OASIS DITA TC members developing TC committee notes in 2026. 
 
+## Notes - 04-07-2026
+* _DITA 2.0 Migration Guide_: LeRoy in on the case and working with the existing sources.
+* [Introduction to DITA for Writers](https://github.com/oasis-tcs/dita/wiki/WORKING-OUTLINE:-Brief-Introduction-to-DITA-for-Writers): Stan is continuing work on it, but it is outside the scope of a committee note. This is the last report. 
+* _Glossary Adoption article updates_: 
+   * Authoring: Tony Self has agreed to work on this article after he finishes up a couple pf projects in the next month por two. Great news. 
+   * Source format: Stan converted the content in the Adoption TC PDF to DITA 2.0 maps and topics. 
+
+
 ## Notes - 03-31-2026
 * _DITA 2.0 Migration Guide_: LeRoy in on the case and working with the existing sources.
 * [Introduction to DITA for Writers](https://github.com/oasis-tcs/dita/wiki/WORKING-OUTLINE:-Brief-Introduction-to-DITA-for-Writers): My writing continues to go well, but the draft is now 100+ pages. It seems well outside the scope of a committee note and needs a different home.  
