@@ -12,6 +12,9 @@ This page provides support for OASIS DITA TC members developing TC committee not
 * _[Keyref: Feature Description](http://www.oasis-open.org/committees/download.php/35292/DITA%201.2%20KeyRef%20Feature%20Description_Final.pdf)_:
    * Authoring: Stan contacted Sowmya Kannan (IBM AI Alliance) about her interest in updating her Adoption article of keyrefs. No response yet. 
    * Source format: Stan converted the Adoption PDF to DITA 2.0 maps and topics.   
+* _[Tools and DITA awareness/conformance](https://groups.oasis-open.org/higherlogic/ws/public/download/39829/Tools_and_DITA-Awareness.pdf/latest)_:
+   * Authoring: Stan to contact Su-Laine Yeo (syeo@interelement.ca) about her interest in updating her October 2010 Adoption whitepaper. 
+   * Source format: Stan will convert the PDF content to DITA 2.0 maps and topics. 
 
 ## Notes - 04-07-2026
 * _DITA 2.0 Migration Guide_: LeRoy in on the case and working with the existing sources.
