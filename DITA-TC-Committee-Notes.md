@@ -4,7 +4,7 @@ This page provides support for OASIS DITA TC members developing TC committee not
 ## Notes - 04-21-2026
 * _DITA 2.0 Migration Guide_: LeRoy in on the case and working with the existing sources.
 * _Glossary Adoption article updates_: 
-   * Authoring: Tony Self has agreed to work on this article after he finishes up a couple pf projects in the next month or two. Great news. 
+   * Authoring: Tony Self has agreed to work on this article after he finishes up a couple of projects in the next month or two. Great news. 
    * Source format: Stan converted the content in the Adoption TC PDF to DITA 2.0 maps and topics. 
 * _[Referencing a Range of Elements](https://groups.oasis-open.org/higherlogic/ws/public/download/34833/DITA1.2ReferencingARangeofElementsFeatureDescription_Final.pdf) article update_: 
    * Authoring: Joe Gelb indicated that he has moved on to other things. He wishes us the best. 
