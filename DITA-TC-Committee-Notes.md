@@ -1,6 +1,18 @@
 # 2026 Committee Notes
 This page provides support for OASIS DITA TC members developing TC committee notes in 2026. 
 
+## Notes - 04-21-2026
+* _DITA 2.0 Migration Guide_: LeRoy in on the case and working with the existing sources.
+* _Glossary Adoption article updates_: 
+   * Authoring: Tony Self has agreed to work on this article after he finishes up a couple pf projects in the next month or two. Great news. 
+   * Source format: Stan converted the content in the Adoption TC PDF to DITA 2.0 maps and topics. 
+* _[Referencing a Range of Elements](https://groups.oasis-open.org/higherlogic/ws/public/download/34833/DITA1.2ReferencingARangeofElementsFeatureDescription_Final.pdf) article update_: 
+   * Authoring: Joe Gelb indicated that he has moved on to other things. He wishes us the best. 
+   * Source format: Stan will convert the Adoption TC PDF to DITA 2.0 maps and topics. 
+* _[Keyref: Feature Description](http://www.oasis-open.org/committees/download.php/35292/DITA%201.2%20KeyRef%20Feature%20Description_Final.pdf)_:
+   * Authoring: Stan contacted Sowmya Kannan (IBM AI Alliance) about her interest in updating her Adoption article of keyrefs. No response yet. 
+   * Source format: Stan converted the Adoption PDF to DITA 2.0 maps and topics.   
+
 ## Notes - 04-07-2026
 * _DITA 2.0 Migration Guide_: LeRoy in on the case and working with the existing sources.
 * [Introduction to DITA for Writers](https://github.com/oasis-tcs/dita/wiki/WORKING-OUTLINE:-Brief-Introduction-to-DITA-for-Writers): Stan is continuing work on it, but it is outside the scope of a committee note. This is the last report. 
