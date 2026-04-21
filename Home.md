@@ -19,7 +19,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 1. **Report back from ConVEx**
 
 1. **Committee notes effort** 
-   * NEW [Update from Stan](https://groups.oasis-open.org/discussion/regrets-03-31-and-updates)
+   * [Update from Stan](https://groups.oasis-open.org/discussion/regrets-03-31-and-updates)
    * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
    * [Updated description of mission](https://groups.oasis-open.org/discussion/updated-mission-description)
 
