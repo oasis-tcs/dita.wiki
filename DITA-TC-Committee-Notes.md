@@ -16,7 +16,7 @@ This page provides support for OASIS DITA TC members developing TC committee not
    * Authoring: Stan to contact Su-Laine Yeo (syeo@interelement.ca) about her interest in updating her October 2010 Adoption whitepaper. 
    * Source format: Stan will convert the PDF content to DITA 2.0 maps and topics. 
 * _[Understanding keys and keyspaces](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=40936)_: 
-   Authoring: Elliot Kimber (January 2011) - DRAFT
+   * Authoring: Elliot Kimber (January 2011) - DRAFT
 * _[Understanding Scoped Keys in DITA 1.3](https://groups.oasis-open.org/higherlogic/ws/public/download/56472/Understanding%20Scoped%20Keys%20In%20DITA%201.3.pdf/latest)_:
    * Authoring: Leigh White, September 2015
 
