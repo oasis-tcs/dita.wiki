@@ -15,6 +15,9 @@ This page provides support for OASIS DITA TC members developing TC committee not
 * _[Tools and DITA awareness/conformance](https://groups.oasis-open.org/higherlogic/ws/public/download/39829/Tools_and_DITA-Awareness.pdf/latest)_:
    * Authoring: Stan to contact Su-Laine Yeo (syeo@interelement.ca) about her interest in updating her October 2010 Adoption whitepaper. 
    * Source format: Stan will convert the PDF content to DITA 2.0 maps and topics. 
+* _[Understanding keys and keyspaces])https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=40936)_: 
+   Authoring: Elliot Kimber (January 2011) - DRAFT
+
 
 ## Notes - 04-07-2026
 * _DITA 2.0 Migration Guide_: LeRoy in on the case and working with the existing sources.
