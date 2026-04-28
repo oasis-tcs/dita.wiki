@@ -18,6 +18,8 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Update on spec and stylesheet plug-ins**
 
+1. **Public announcement about what the DITA TC is up to?**
+
 1. **Committee notes effort** 
    * [Update from Stan](https://groups.oasis-open.org/discussion/regrets-03-31-and-updates)
    * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
