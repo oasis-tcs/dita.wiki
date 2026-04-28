@@ -2,7 +2,7 @@
 This page provides support for OASIS DITA TC members developing TC committee notes in 2026. 
 
 ## Notes - 04-28-2026
-* _DITA 2.0 Migration Guide_: LeRoy in on the case and working with the existing sources.
+* _[DITA 2.0 Migration Guide](https://github.com/oasis-tcs/dita-committee-notes/tree/migrating)_: LeRoy in on the case and working with the existing sources.
 * _[Troubleshooting Guide](https://github.com/oasis-tcs/dita-committee-notes/tree/troubleshooting)_: Needs an author. 
 * _Glossary Adoption article updates_: 
    * Authoring: Tony Self has agreed to work on this article after he finishes up a couple of projects in the next month or two. Great news. 
