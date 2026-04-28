@@ -18,7 +18,7 @@ This page provides support for OASIS DITA TC members developing TC committee not
 * _[Understanding Scoped Keys in DITA 1.3](https://groups.oasis-open.org/higherlogic/ws/public/download/56472/Understanding%20Scoped%20Keys%20In%20DITA%201.3.pdf/latest)_:
    * Authoring: Leigh White has agreed to update this feature article. 
    * Source format: Will check in with her. 
-* _[DITA 1.2 Conref Push](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=35297):
+* _[DITA 1.2 Conref Push](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=35297)_:
    * Authoring: Kris Eberlein
    * Source format: In DITA
 * _[Understanding keys and keyspaces](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=40936)_: 
