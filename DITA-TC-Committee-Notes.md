@@ -1,6 +1,27 @@
 # 2026 Committee Notes
 This page provides support for OASIS DITA TC members developing TC committee notes in 2026. 
 
+## Notes - 04-28-2026
+* _DITA 2.0 Migration Guide_: LeRoy in on the case and working with the existing sources.
+* _Glossary Adoption article updates_: 
+   * Authoring: Tony Self has agreed to work on this article after he finishes up a couple of projects in the next month or two. Great news. 
+   * Source format: Stan converted the content in the Adoption TC PDF to DITA 2.0 maps and topics. 
+* _[Referencing a Range of Elements](https://groups.oasis-open.org/higherlogic/ws/public/download/34833/DITA1.2ReferencingARangeofElementsFeatureDescription_Final.pdf) article update_: 
+   * Authoring: Joe Gelb indicated that he has moved on to other things. He wishes us the best. 
+   * Source format: Stan will convert the Adoption TC PDF to DITA 2.0 maps and topics. 
+* _[Keyref: Feature Description](http://www.oasis-open.org/committees/download.php/35292/DITA%201.2%20KeyRef%20Feature%20Description_Final.pdf)_:
+   * Authoring: Stan contacted Sowmya Kannan (IBM AI Alliance) about her interest in updating her Adoption article of keyrefs. No response yet. Moving on to find someone to do the update. 
+   * Source format: Stan converted the Adoption PDF to DITA 2.0 maps and topics.   
+* _[Tools and DITA awareness/conformance](https://groups.oasis-open.org/higherlogic/ws/public/download/39829/Tools_and_DITA-Awareness.pdf/latest)_:
+   * Authoring: Stan to contact Su-Laine Yeo (syeo@interelement.ca) about her interest in updating her October 2010 Adoption whitepaper. No response yet. Will look to recruit a new writer next week.
+   * Source format: Stan will convert the PDF content to DITA 2.0 maps and topics. 
+* _[Understanding Scoped Keys in DITA 1.3](https://groups.oasis-open.org/higherlogic/ws/public/download/56472/Understanding%20Scoped%20Keys%20In%20DITA%201.3.pdf/latest)_:
+   * Authoring: Leigh White has agreed to update this feature article. 
+   * Source format: Will check in with her. 
+* _[Understanding keys and keyspaces](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=40936)_: 
+   * Authoring: Elliot Kimber (January 2011) - DRAFT
+
+
 ## Notes - 04-21-2026
 * _DITA 2.0 Migration Guide_: LeRoy in on the case and working with the existing sources.
 * _Glossary Adoption article updates_: 
