@@ -1,5 +1,20 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
 # April 2026
+## Agenda, 21 April 2026
+
+**Regrets:** 
+
+1. **Minutes**
+   * [24 March 2026](https://groups.oasis-open.org/discussion/dita-tc-minutes-24-march-2026-uploaded) (Harrison, posted 07 April 2026)
+
+1. **Announcements; new items for agenda** 
+
+1. **Report back from ConVEx**
+
+1. **Committee notes effort** 
+   * [Update from Stan](https://groups.oasis-open.org/discussion/regrets-03-31-and-updates)
+   * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
+   * [Updated description of mission](https://groups.oasis-open.org/discussion/updated-mission-description)
 
 # March 2026
 
