@@ -1,6 +1,24 @@
 # 2026 Committee Notes
 This page provides support for OASIS DITA TC members developing TC committee notes in 2026. 
 
+## Notes - 05-05-2026
+
+| Note title | 2.0 author | Source format | GitHub link | Status |
+| ---------- | ---------- | ------------- | ----------- | ------ |
+| DITA 2.0 Migration Guide | Leroy   | DITA 1.3? | [DITA 2.0 Migration Guide](https://github.com/oasis-tcs/dita-committee-notes/tree/migrating) | In progress    |
+| Troubleshooting Guide | TBD | DITA 1.3? | [Troubleshooting Guide](https://github.com/oasis-tcs/dita-committee-notes/tree/troubleshooting) | Not started |
+| Glossary Adoption article updates | Tony Self | DITA 2.0 | link | Not started |
+| Referencing a Range of Elements | Christina | PDF | link | Not started |
+| Keyref: Feature Description | TBD | DITA 2.0 | link | Not started |
+| Understanding Scoped Keys in DITA 1.3 | Leigh White | DITA 1.3? | link | Not started |
+| Tools and DITA awareness/conformance | Su-Laine Yeo -> Stan | PDF -> DITA2.0 | link | In progress |
+| DITA 1.2 Conref Push | Kris | DITA 1.3? | link | Not started |
+| Understanding keys and keyspaces | Eliot | DITA 1.3? | link | Not started |
+
+
+
+
+
 ## Notes - 04-28-2026
 * _[DITA 2.0 Migration Guide](https://github.com/oasis-tcs/dita-committee-notes/tree/migrating)_: LeRoy in on the case and working with the existing sources in TC GitHub.
 * _[Troubleshooting Guide](https://github.com/oasis-tcs/dita-committee-notes/tree/troubleshooting)_: Needs an author. Sources in TC GitHub.
