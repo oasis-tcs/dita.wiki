@@ -20,7 +20,6 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * [Additional updates to DITA 2.0 builds and source](https://groups.oasis-open.org/discussion/additional-updates-to-dita-20-builds-and-source) (Anderson, posted 01 May 2026)
 
 1. **Committee notes effort** 
-   * [Update from Stan](https://groups.oasis-open.org/discussion/regrets-03-31-and-updates)
    * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
    * [Updated description of mission](https://groups.oasis-open.org/discussion/updated-mission-description)
 
