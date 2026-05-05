@@ -9,6 +9,8 @@ This page provides support for OASIS DITA TC members developing TC committee not
    * Links from Committee Notes to spec sections
    * Sources are in DITA 2.0.
    * Sources maintained in OASIS GitHub repo. Authoring and review guidelines needed. 
+1. DITA 2.0 support
+   * If DITA 2.0 has not changed the functionality of a feature addressed in a DITA 1.2 or 1.3 article, we should still update the article with a note to that effect. This lets people know that we have reviewed the feature for DITA 2.0 and encourage people to use it. 
 
 ### Status
 | Note title | 2.0 author | Source format | GitHub link | Status |
