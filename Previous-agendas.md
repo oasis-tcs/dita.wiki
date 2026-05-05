@@ -1,5 +1,23 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
 # April 2026
+
+## Agenda, 28 April 2026
+
+**Regrets:** Zoe Lawson, Leroy Steinbacher
+
+1. **Minutes**
+   * [21 April 2026](https://groups.oasis-open.org/discussion/dita-tc-minutes-21-april-2026-uploaded) (Rothwell, posted 22 April 2026)
+
+1. **Announcements; new items for agenda** 
+
+1. **Update on spec and stylesheet plug-ins**
+
+1. **Public announcement about what the DITA TC is up to?**
+
+1. **Committee notes effort** 
+   * [Update from Stan](https://groups.oasis-open.org/discussion/regrets-03-31-and-updates)
+   * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
+   * [Updated description of mission](https://groups.oasis-open.org/discussion/updated-mission-description)
 ## Agenda, 21 April 2026
 
 **Regrets:** 
