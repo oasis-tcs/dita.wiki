@@ -7,6 +7,8 @@ This page provides support for OASIS DITA TC members developing TC committee not
 1. TC Committee Notes are companion publications to the DITA 2.0 spec.
    * Same terminology
    * Links from Committee Notes to spec sections
+   * Sources are in DITA 2.0.
+   * Sources maintained in OASIS GitHub repo.
 
 ### Status
 | Note title | 2.0 author | Source format | GitHub link | Status |
