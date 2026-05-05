@@ -8,7 +8,7 @@ This page provides support for OASIS DITA TC members developing TC committee not
    * Same terminology
    * Links from Committee Notes to spec sections
    * Sources are in DITA 2.0.
-   * Sources maintained in OASIS GitHub repo.
+   * Sources maintained in OASIS GitHub repo. Authoring and review guidelines needed. 
 
 ### Status
 | Note title | 2.0 author | Source format | GitHub link | Status |
