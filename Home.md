@@ -7,17 +7,22 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 38, 26 August 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72167&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
   * DITA for Technical Content Version 2.0 specification: [Working draft 19, 14 May 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71911&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
 
-## Agenda, 05 May 2026
+## Agenda, 12 May 2026
 
 **Regrets:** 
 
 1. **Minutes**
-   * [28 April 2026](https://groups.oasis-open.org/discussion/dita-tc-minutes-28-april-2026-uploaded) (Harrison, posted 05 May 2026)
+   * [5 May 2026](https://groups.oasis-open.org/discussion/dita-tc-minutes-5-may-2026-uploaded) (Harrison, posted 12 May 2026)
 
 1. **Announcements; new items for agenda** 
 
-1. **Update on spec and stylesheet plug-ins**
-   * [Additional updates to DITA 2.0 builds and source](https://groups.oasis-open.org/discussion/additional-updates-to-dita-20-builds-and-source) (Anderson, posted 01 May 2026)
+1. **What characters are allowed in a key name?**
+   * [Anderson, 11 May 2026](https://groups.oasis-open.org/discussion/what-characters-are-allowed-in-a-key-name)
+     * Responses by Kimber and Stevens
+
+1. Clarifying wording around links to non-topic elements
+   * [Anderson](https://groups.oasis-open.org/discussion/clarifying-wording-around-links-to-non-topic-elements)
+     * Response by Kimber    
 
 1. **Committee notes effort** 
    * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
