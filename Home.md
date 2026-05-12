@@ -20,13 +20,15 @@ Lots of people have asked where they can download the most recent PDFs of the dr
    * [Anderson, 11 May 2026](https://groups.oasis-open.org/discussion/what-characters-are-allowed-in-a-key-name)
      * Responses by Kimber and Stevens
 
-1. Clarifying wording around links to non-topic elements
+1. **Clarifying wording around links to non-topic elements**
    * [Anderson](https://groups.oasis-open.org/discussion/clarifying-wording-around-links-to-non-topic-elements)
      * Response by Kimber    
 
 1. **Committee notes effort** 
    * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
    * [Updated description of mission](https://groups.oasis-open.org/discussion/updated-mission-description)
+
+1. **Update on spec progress** (Anderson)
 
 
 
