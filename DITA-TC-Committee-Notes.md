@@ -30,7 +30,7 @@ This page provides support for OASIS DITA TC members developing TC committee not
 * copy-to updates
 * keytext usage
 * chunking updates
-* <include> usage
+* include usage
 
 ## Notes - 04-28-2026
 * _[DITA 2.0 Migration Guide](https://github.com/oasis-tcs/dita-committee-notes/tree/migrating)_: LeRoy in on the case and working with the existing sources in TC GitHub.
