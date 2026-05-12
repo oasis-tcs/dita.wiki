@@ -1,7 +1,7 @@
 # 2026 Committee Notes
 This page provides support for OASIS DITA TC members developing TC committee notes in 2026. 
 
-## Notes - 05-05-2026
+## Notes - 05-12-2026
 
 ### Issues
 1. TC Committee Notes are companion publications to the DITA 2.0 spec.
@@ -21,9 +21,10 @@ This page provides support for OASIS DITA TC members developing TC committee not
 | Referencing a Range of Elements | Christina | PDF | link | Not started |
 | Keyref: Feature Description | TBD | DITA 2.0 | link | Not started |
 | Understanding Scoped Keys in DITA 1.3 | Leigh White | DITA 1.3? | link | Not started |
-| Tools and DITA awareness/conformance | Su-Laine Yeo -> Stan | PDF -> DITA2.0 | link | In progress |
+| ~~Tools and DITA awareness/conformance~~ | ~~Su-Laine Yeo -> Stan~~ | ~~DITA2.0~~ | link | Deprioritized |
 | DITA 1.2 Conref Push | Kris | DITA 1.3? | link | Not started |
 | Understanding keys and keyspaces | Eliot | DITA 1.3? | link | Not started |
+| DITA 2.0 and accessibility | Bob Johnson | New writing | link | In progress |
 
 ## Notes - 04-28-2026
 * _[DITA 2.0 Migration Guide](https://github.com/oasis-tcs/dita-committee-notes/tree/migrating)_: LeRoy in on the case and working with the existing sources in TC GitHub.
