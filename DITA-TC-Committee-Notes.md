@@ -26,6 +26,12 @@ This page provides support for OASIS DITA TC members developing TC committee not
 | Understanding keys and keyspaces | Eliot | DITA 1.3? | link | Not started |
 | DITA 2.0 and accessibility | Bob Johnson | New writing | link | In progress |
 
+### DITA 2.0 features - committee note candidates?
+* copy-to updates
+* keytext usage
+* chunking updates
+* <include> usage
+
 ## Notes - 04-28-2026
 * _[DITA 2.0 Migration Guide](https://github.com/oasis-tcs/dita-committee-notes/tree/migrating)_: LeRoy in on the case and working with the existing sources in TC GitHub.
 * _[Troubleshooting Guide](https://github.com/oasis-tcs/dita-committee-notes/tree/troubleshooting)_: Needs an author. Sources in TC GitHub.
