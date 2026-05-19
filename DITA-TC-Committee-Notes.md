@@ -30,7 +30,7 @@ This page provides support for OASIS DITA TC members developing TC committee not
 
 ### DITA 2.0 features - committee note candidates?
 NEW 2.0 FEATURES
-* keytext usage 
+* keytext usage (see #10 above)
 * include usage
 
 UPDATED FEATURES IN 2.0
