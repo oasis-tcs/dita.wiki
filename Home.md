@@ -16,6 +16,9 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Announcements; new items for agenda** 
 
+1. Membership status and regrets
+   * [Scott Hudson, 15 May 2026](https://groups.oasis-open.org/discussion/membership-status-and-regrets)
+
 1. **What characters are allowed in a key name?**
    * [Anderson, 11 May 2026](https://groups.oasis-open.org/discussion/what-characters-are-allowed-in-a-key-name)
      * Responses by Kimber and Stevens
