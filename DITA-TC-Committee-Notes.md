@@ -1,7 +1,7 @@
 # 2026 Committee Notes
 This page provides support for OASIS DITA TC members developing TC committee notes in 2026. 
 
-## Notes - 05-19-2026
+## Notes - 05-02-2026
 
 ### Issues
 1. TC Committee Notes are companion publications to the DITA 2.0 spec.
@@ -11,6 +11,8 @@ This page provides support for OASIS DITA TC members developing TC committee not
    * Sources maintained in OASIS GitHub repo. Authoring and review guidelines needed. 
 1. DITA 2.0 support
    * If DITA 2.0 has not changed the functionality of a feature addressed in a DITA 1.2 or 1.3 article, we should still update the article with a note to that effect. This lets people know that we have reviewed the feature for DITA 2.0 and encourage people to use it. 
+1. GitHub staging
+   * Need to collect the outstanding source collections and meet with Kris to get GitHub staging guidelines.  
 
 ### Status
 | # | Note title | 2.0 author | Source format | GitHub link | Status |
