@@ -2,6 +2,34 @@ For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-
 
 # May 2026
 
+## Agenda, 19 May 2026
+
+**Regrets:** Leroy Steinbacher
+
+1. **Minutes**
+   * 12 May 2026: Not yet available
+
+1. **Announcements; new items for agenda** 
+
+1. Membership status and regrets
+   * [Scott Hudson, 15 May 2026](https://groups.oasis-open.org/discussion/membership-status-and-regrets)
+
+1. **What characters are allowed in a key name?**
+   * [Anderson, 11 May 2026](https://groups.oasis-open.org/discussion/what-characters-are-allowed-in-a-key-name)
+     * Responses by Kimber and Stevens
+     * Any updates?
+
+1. **Clarifying wording around links to non-topic elements**
+   * [Anderson](https://groups.oasis-open.org/discussion/clarifying-wording-around-links-to-non-topic-elements)
+     * Response by Kimber  
+     * Hold for at least one meeting; want to hear from Dawn Stevens  
+
+1. **Committee notes effort** 
+   * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
+   * [Updated description of mission](https://groups.oasis-open.org/discussion/updated-mission-description)
+
+1. **Update on spec progress** (Anderson)
+
 ## Agenda, 12 May 2026
 
 **Regrets:** 
