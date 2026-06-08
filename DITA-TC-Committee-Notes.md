@@ -11,8 +11,20 @@ This page provides support for OASIS DITA TC members developing TC committee not
    * Sources maintained in OASIS GitHub repo. Authoring and review guidelines needed. 
 1. DITA 2.0 support
    * If DITA 2.0 has not changed the functionality of a feature addressed in a DITA 1.2 or 1.3 article, we should still update the article with a note to that effect. This lets people know that we have reviewed the feature for DITA 2.0 and encourage people to use it. 
-1. GitHub staging
-   * Need to collect the outstanding source collections and meet with Kris to get GitHub staging guidelines.  
+1. GitHub staging: The following Committee Note sources need to be reviewed and integrated with GitHub:
+   * Current OASIS GitHub sources:
+      * DITA 2.0 Migration Guide (Leroy)
+      * DITA 2.0 Troubleshooting Guide (TBD)
+   * Sources ready to review and upload:
+      * DITA 2.0 Accessibility Guide (Bob)
+      * DITA 2.0 Glossary Guide (Tony Self)
+      * DITA 2.0 Feature - keytext (Stan)
+   * Sources to verify as ready for upload:
+      * Referencing a Range of Elements (Christina)
+      * DITA 2.0 Scoped Keys (Leigh)
+      * DITA 2.0 - Keys and Key Spaces (Eliot)
+      * DITA 2.0 conref push (Kris)
+   * Need to meet with Kris to get GitHub staging guidelines.  
 
 ### Status
 | # | Note title | 2.0 author | Source format | GitHub link | Status |
