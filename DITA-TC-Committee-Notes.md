@@ -21,7 +21,7 @@ This page provides support for OASIS DITA TC members developing TC committee not
       * DITA 2.0 Feature - keytext (Stan)
       * Referencing a Range of Elements (Christina)
    * Sources to verify as ready for upload:
-      * DITA 2.0 Scoped Keys (Leigh)
+      * DITA 2.0 Scoped Keys (Leigh) mid-July
       * DITA 2.0 - Keys and Key Spaces (Eliot)
       * DITA 2.0 conref push (Kris)
    * Need to meet with Kris to get GitHub staging guidelines.  
