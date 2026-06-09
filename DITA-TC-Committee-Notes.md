@@ -15,13 +15,13 @@ This page provides support for OASIS DITA TC members developing TC committee not
    * Current OASIS GitHub sources:
       * DITA 2.0 Migration Guide (Leroy)
       * DITA 2.0 Troubleshooting Guide (TBD)
-   * Sources ready to review and upload:
+   * Sources to review and upload:
       * DITA 2.0 Accessibility Guide (Bob)
       * DITA 2.0 Glossary Guide (Tony Self)
-      * DITA 2.0 Feature - keytext (Stan)
-      * Referencing a Range of Elements (Christina)
-   * Sources to verify as ready for upload:
+      * DITA 2.0 Feature - keytext (Stan) early July
+      * Referencing a Range of Elements (Christina) early July
       * DITA 2.0 Scoped Keys (Leigh) mid-July
+   * Sources to verify as ready for upload:
       * DITA 2.0 - Keys and Key Spaces (Eliot)
       * DITA 2.0 conref push (Kris)
    * Need to meet with Kris to get GitHub staging guidelines.  
