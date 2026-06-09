@@ -22,7 +22,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 1. Table accessibility issues
    * [Johnson, 08 June 2026](https://groups.oasis-open.org/discussion/table-accessibility-issues)
 
-1. **Committee notes effort** 
+1. **Committee notes effort** (Doherty)
    * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
    * [Updated description of mission](https://groups.oasis-open.org/discussion/updated-mission-description)
 
