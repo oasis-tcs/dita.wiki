@@ -7,22 +7,27 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 38, 26 August 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72167&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
   * DITA for Technical Content Version 2.0 specification: [Working draft 19, 14 May 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71911&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
 
-## Agenda, 02 June 2026
+## Agenda, 09 June 2026
 
-**Regrets:** Christina Rothwell
+**Regrets:** Eliot Kimber
 
 1. **Minutes**
-   * 12 May 2026: [Harrison, 25 May 2026](https://groups.oasis-open.org/discussion/dita-tc-minutes-12-may-2026-uploaded)
-   * 19 May 2026: Not yet available
+   * [02 June 2026](https://groups.oasis-open.org/discussion/dita-tc-minutes-2-june-2026-uploaded) (Harrison, 09 June 2026
 
 1. **Announcements; new items for agenda** 
+
+1. Update on Content Fusion
+   * [Anderson, 02 June 2026](https://groups.oasis-open.org/discussion/update-on-content-fusion)
+
+1. Table accessibility issues
+   * [Johnson, 08 June 2026](https://groups.oasis-open.org/discussion/table-accessibility-issues)
 
 1. **Committee notes effort** 
    * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
    * [Updated description of mission](https://groups.oasis-open.org/discussion/updated-mission-description)
 
 1. **Update on spec progress** (Anderson)
-   * [Anderson, 26 May 2026](https://groups.oasis-open.org/discussion/regrets-for-may-26-and-update-on-spec-work)
+
 
 
 
