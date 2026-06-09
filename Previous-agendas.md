@@ -1,5 +1,23 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
 
+# June 2026
+## Agenda, 02 June 2026
+
+**Regrets:** Christina Rothwell, Eliot Kimber
+
+1. **Minutes**
+   * 12 May 2026: [Harrison, 25 May 2026](https://groups.oasis-open.org/discussion/dita-tc-minutes-12-may-2026-uploaded)
+   * 19 May 2026: Not yet available
+
+1. **Announcements; new items for agenda** 
+
+1. **Committee notes effort** 
+   * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
+   * [Updated description of mission](https://groups.oasis-open.org/discussion/updated-mission-description)
+
+1. **Update on spec progress** (Anderson)
+   * [Anderson, 26 May 2026](https://groups.oasis-open.org/discussion/regrets-for-may-26-and-update-on-spec-work)
+
 # May 2026
 
 ## Agenda, 19 May 2026
