@@ -19,8 +19,8 @@ This page provides support for OASIS DITA TC members developing TC committee not
       * DITA 2.0 Accessibility Guide (Bob)
       * DITA 2.0 Glossary Guide (Tony Self)
       * DITA 2.0 Feature - keytext (Stan)
-   * Sources to verify as ready for upload:
       * Referencing a Range of Elements (Christina)
+   * Sources to verify as ready for upload:
       * DITA 2.0 Scoped Keys (Leigh)
       * DITA 2.0 - Keys and Key Spaces (Eliot)
       * DITA 2.0 conref push (Kris)
