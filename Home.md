@@ -7,17 +7,14 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 38, 26 August 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72167&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
   * DITA for Technical Content Version 2.0 specification: [Working draft 19, 14 May 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71911&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
 
-## Agenda, 16 June 2026
+## Agenda, 23 June 2026
 
-**Regrets:** Eliot Kimber
+**Regrets:** Eliot Kimber, Stan Doherty, Nancy Harrison
 
 1. **Minutes**
-   * [09 June 2026](https://groups.oasis-open.org/discussion/dita-tc-minutes-9-june-2026-uploaded) (Harrison, 15 June 2026
+   * [16 June 2026](https://groups.oasis-open.org/discussion/dita-tc-mi16utes-16-june-2026-uploaded) (Harrison, 17 June 2026
 
 1. **Announcements; new items for agenda** 
-
-1. **Key names and key scopes as NMTOKENS**
-   * [Anderson, 15 June 2026](https://groups.oasis-open.org/discussion/key-names-and-key-scopes-as-nmtokens)
 
 1. **Committee notes effort** (Doherty)
    * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
