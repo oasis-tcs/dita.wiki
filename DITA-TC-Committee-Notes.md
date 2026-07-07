@@ -35,6 +35,7 @@ This page provides support for OASIS DITA TC members developing TC committee not
       * org.oasis.committeeNote.xhtml
       * org.oasis.spec.xhtml
    * Writers to test/implement stylesheet integration with DITA-OT 4.4.0. 
+   * Stan's [cheat sheet for plugin configuration - Win11](https://github.com/oasis-tcs/dita/wiki/plugins-win11-cheat-sheet) and Git Bash.  
 
 ### Status
 | # | Note title | 2.0 author | Source format | GitHub link | Status |
