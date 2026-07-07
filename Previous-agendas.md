@@ -2,6 +2,22 @@ For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-
 
 # June 2026
 
+## Agenda, 30 June 2026
+
+**Regrets:** Eliot Kimber, Stan Doherty
+
+1. **Minutes**
+   * [23 June 2026]X) (Not yet available)
+
+1. **Announcements; new items for agenda** 
+
+1. **Committee notes effort** (Doherty)
+   * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
+   * [Updated description of mission](https://groups.oasis-open.org/discussion/updated-mission-description)
+
+1. **Update on spec progress** (Anderson)
+
+
 ## Agenda, 23 June 2026
 
 **Regrets:** Eliot Kimber, Stan Doherty, Nancy Harrison
