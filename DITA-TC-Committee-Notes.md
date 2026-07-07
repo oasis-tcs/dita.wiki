@@ -1,7 +1,7 @@
 # 2026 Committee Notes
 This page provides support for OASIS DITA TC members developing TC committee notes in 2026. 
 
-## Notes - 06-16-2026
+## Notes - 07-07-2026
 
 ### Issues
 1. TC Committee Notes are companion publications to the DITA 2.0 spec.
@@ -24,8 +24,16 @@ This page provides support for OASIS DITA TC members developing TC committee not
    * Sources to verify as ready for upload:
       * DITA 2.0 - Keys and Key Spaces (Eliot)
       * DITA 2.0 conref push (Kris)
-   * Need to meet with Kris to get GitHub staging guidelines:
-      * Kris, Leroy, Christina, Oliver, Stan
+1. [**UPDATE**] GitHub staging:
+   * Stan, Oliver, Bob, Christina, and Leroy met with Kris to review the structure of the [Committee Notes repo](https://github.com/oasis-tcs/dita-committee-notes/tree/master).
+   * Oliver to implement structural changes.
+   * Writers to test/implement staging procedures.
+1. [**UPDATE**] OASIS stylesheets:
+   * Writers met with Kris to review the available [OASIS DITA stylesheets](https://github.com/oasis-open/dita-stylesheets).
+      * org.oasis-open.dita.publishing
+      * org.oasis.committeeNote.xhtml
+      * org.oasis.spec.xhtml
+   * Writers to test/implement stylesheet integration with DITA-OT 4.4.0. 
 
 ### Status
 | # | Note title | 2.0 author | Source format | GitHub link | Status |
