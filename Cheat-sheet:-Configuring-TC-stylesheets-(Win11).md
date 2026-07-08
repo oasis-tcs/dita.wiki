@@ -3,20 +3,23 @@
 ### Change log
 
 * 07-07-2026: Initial upload
+* 07-08-2026: Corrections - for successful installation
 
 ### Remote and local config
 
 * **OASIS stylesheet repo**: [https://github.com/oasis-open/dita-stylesheets](https://github.com/oasis-open/dita-stylesheets)
 
-* **Local folder for downloaded stylesheet plugins**: `D:\dita-ot_plugins\dita-stylesheets-master`
+* **Local, cloned repo**: `D:\dita-stylesheets`
 
-  * org.oasis-open.dita.publishing
+* **Local folder for DITA-OT**: `D:\dita-ot-4.4`
 
-  * org.oasis.committeeNote.xhtml
+### Windows 11 File Manager command
 
-  * org.oasis.spec.xhtml
+* Copy the following folders to D:\dita-ot-4.4\plugins
 
-* **Local folder for DITA-OT**: `d:\dita-ot-4.4`
+    D:\dita-stylesheets\org.oasis-open.dita.publishing
+    D:\dita-stylesheets\org.oasis.committeeNote.xhtml
+    D:\dita-stylesheets\org.oasis.spec.xhtml
 
 ### Windows 11 CMD Windows commands
 - - - - - - -
@@ -30,81 +33,51 @@ Change directory into `D:\dita-ot-4.4`
 $ `cd dita-ot-4.4`
 
 - - - - - - 
-Copy plugins from the locally cloned repo to the DITA-OT `plugins` folder.
+Verify that the stylesheet plugins are copied to D:\dita-ot-4.4\plugins.
 
-$ `dir /B ..\dita-ot_plugins\dita-stylesheets-master`
+$ dir .\plugins
 
-org.oasis-open.dita.publishing
+    . . . 
+    org.oasis-open.dita.publishing
+    org.oasis.committeeNote.xhtml
+    org.oasis.spec.xhtml 
+    . . .
 
-org.oasis.committeeNote.xhtml
+- - - - -
+Install the plugins.
 
-org.oasis.spec.xhtml 
+$ .\bin\dita install
 
-$ `xcopy ..\dita-ot_plugins\dita-stylesheets-master\org.oasis-open.dita.publishing .\plugins\org.oasis-open.dita.publishing /E /I`
-
-. . .
-
-$ `xcopy ..\dita-ot_plugins\dita-stylesheets-master\org.oasis.committeeNote.xhtml .\plugins\org.oasis.committeeNote.xhtml /E /I`
-
-. . .
-
-$ `xcopy ..\dita-ot_plugins\dita-stylesheets-master\org.oasis.spec.xhtml .\plugins\org.oasis.spec.xhtml /E /I` 
-
-. . .
-
-$ `dir /O-D .\plugins`
-
-. . . 
-
-org.oasis-open.dita.publishing
-
-org.oasis.committeeNote.xhtml
-
-org.oasis.spec.xhtml 
-
-. . .
+    Added org.oasis-open.dita.publishing
+    Added org.oasis.committeeNote.xhtml
+    Added org.oasis.spec.xhtml
 
 - - - - - 
-Run the DITA-OT integrator manually (should not be necessary, but hey . . . )
+Verify successful installation
 
-$ `.\bin\dita install`
+$ .\bin\dita plugins
 
-- - - - - 
-Attempt to install the TC plugins (unsuccessful)
-
-$ `.\bin\dita install org.oasis.spec.xhtml`
-
-_Unable to find plugin null in any configured registry_
-
-$ `.\bin\dita install plugins\org.oasis.spec.xhtml`
-
-_Failed to expand D:\dita-ot-4.4\plugins\org.oasis.spec.xhtml to C:\Users\STANDO~1\AppData\Local\Temp\10678306296869501352\plugin_
-
-$ `.\bin\dita install org.oasis.committeeNote.xhtml`
-
-_Unable to find plugin null in any configured registry_
-
-$ `.\bin\dita .\plugins\install org.oasis.committeeNote.xhtml`
-
-_Failed to expand C:\dita-ot-4.4\plugins\org.oasis.committeeNote.xhtml to C:\Users\STANDO~1\AppData\Local\Temp\1429027658777012234\plugin_
-
-$ `.\bin\dita install org.oasis-open.dita.publishing`
-
-_Unable to find plugin null in any configured registry_
-
-$ `.\bin\dita install plugins\org.oasis-open.dita.publishing`
-
-_Failed to expand D:\dita-ot-4.4\plugins\org.oasis-open.dita.publishing to C:\Users\STANDO~1\AppData\Local\Temp\4546963323926781156\plugin_
-
-### Troubleshooting notes
-
-* I successfully installed into the DITA-OT a different plugin from the web.
-
-  * `.\bin\dita install https://github.com/jason-fox/fox.jason.pretty-dita/archive/master.zip`
-
-* I successfully installed into the DITA-OT a different plugin copied into the \plugins folder.
-
-  * `.\bin\dita --install com.elovirta.ooxml`
-
-Not sure what I am doing incorrectly.
-
+    com.elovirta.pdf@0.8.0
+    org.dita.base@4.4.0
+    org.dita.eclipsehelp@3.4.0
+    org.dita.html5@4.4.0
+    org.dita.htmlhelp@4.4.0
+    org.dita.index@2.0.0
+    org.dita.init@1.0.0
+    org.dita.normalize@2.0.0
+    org.dita.pdf2@4.4.0
+    org.dita.pdf2.axf@3.6.1
+    org.dita.pdf2.fop@4.4.0
+    org.dita.pdf2.xep@3.6.3
+    org.dita.specialization.dita11@1.1
+    org.dita.validate@4.4.0
+    org.dita.xhtml@4.4.0
+    org.lwdita@5.9.1
+    org.oasis-open.dita.publishing@1.0
+    org.oasis-open.dita.techcomm.v2_0@0.0.0
+    org.oasis-open.dita.v1_2@1.2
+    org.oasis-open.dita.v1_3@1.3
+    org.oasis-open.dita.v2_0@0.0.0
+    org.oasis-open.xdita.v0_3_0@0.3.2
+    org.oasis.committeeNote.xhtml@0.0.0
+    org.oasis.spec.xhtml@0.0.0
