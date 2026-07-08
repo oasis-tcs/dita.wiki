@@ -17,9 +17,11 @@
 
 * Copy the following folders to D:\dita-ot-4.4\plugins
 
-    D:\dita-stylesheets\org.oasis-open.dita.publishing
-    D:\dita-stylesheets\org.oasis.committeeNote.xhtml
-    D:\dita-stylesheets\org.oasis.spec.xhtml
+  * `D:\dita-stylesheets\org.oasis-open.dita.publishing`
+
+  * `D:\dita-stylesheets\org.oasis.committeeNote.xhtml`
+
+  * `D:\dita-stylesheets\org.oasis.spec.xhtml`
 
 ### Windows 11 CMD Windows commands
 - - - - - - -
@@ -35,7 +37,7 @@ $ `cd dita-ot-4.4`
 - - - - - - 
 Verify that the stylesheet plugins are copied to D:\dita-ot-4.4\plugins.
 
-$ dir .\plugins
+$ `dir .\plugins`
 
     . . . 
     org.oasis-open.dita.publishing
@@ -46,7 +48,7 @@ $ dir .\plugins
 - - - - -
 Install the plugins.
 
-$ .\bin\dita install
+$ `.\bin\dita install`
 
     Added org.oasis-open.dita.publishing
     Added org.oasis.committeeNote.xhtml
@@ -55,7 +57,7 @@ $ .\bin\dita install
 - - - - - 
 Verify successful installation
 
-$ .\bin\dita plugins
+$ `.\bin\dita plugins`
 
     com.elovirta.pdf@0.8.0
     org.dita.base@4.4.0
