@@ -28,7 +28,7 @@ This page provides support for OASIS DITA TC members developing TC committee not
    * Stan, Oliver, Bob, Christina, and Leroy met with Kris to review the structure of the [Committee Notes repo](https://github.com/oasis-tcs/dita-committee-notes/tree/master).
    * Oliver to implement structural changes.
    * Writers to test/implement staging procedures.
-   * Stan's [cheat sheet for Windows 11](https://github.com/oasis-tcs/dita/wiki/github-win11-cheat-sheet) and Git Bash.  
+   * Stan's [cheat sheet for Windows 11](https://github.com/oasis-tcs/dita/wiki/Cheat-sheet:-Win11-GitHub-Bash-Commands) and Git Bash.  
 1. [**UPDATE**] OASIS stylesheets:
    * Writers met with Kris to review the available [OASIS DITA stylesheets](https://github.com/oasis-open/dita-stylesheets).
       * org.oasis-open.dita.publishing
