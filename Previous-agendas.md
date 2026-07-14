@@ -1,5 +1,23 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
 
+#July 2026
+
+## Agenda, 07 July 2026
+
+**Regrets:** Robert Anderson, Leroy Steinbacher
+
+1. **Minutes**
+   * [30 June 2026](https://groups.oasis-open.org/discussion/dita-tc-minutes-30-june-2026-uploaded) (Harrison, 01 July 2026)
+
+1. **Announcements; new items for agenda** 
+
+1. **Committee notes effort** (Doherty)
+   * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
+   * [Updated description of mission](https://groups.oasis-open.org/discussion/updated-mission-description)
+
+1. **Update on spec progress** (Anderson)
+
+
 # June 2026
 
 ## Agenda, 30 June 2026
