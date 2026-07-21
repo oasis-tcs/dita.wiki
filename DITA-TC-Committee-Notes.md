@@ -1,7 +1,7 @@
 # 2026 Committee Notes
 This page provides support for OASIS DITA TC members developing TC committee notes in 2026. 
 
-## Notes - 07-14-2026
+## Notes - 07-21-2026
 
 ### Issues
 1. TC Committee Notes are companion publications to the DITA 2.0 spec.
