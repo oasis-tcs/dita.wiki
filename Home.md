@@ -19,8 +19,14 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 1. **New versions of spec [source] created**
    * [Anderson, 10 July 2026](https://groups.oasis-open.org/discussion/new-versions-of-spec-created-regrets-for-july-14)
 
-1. Three New DITA Books
-   * [Doherty, 14 July 2026](https://groups.oasis-open.org/discussion/three-new-dita-books)
+1. **Seven New DITA Books**
+   * 2025: _Modern DITA Mastery_ (ETHAN G. MCCARTHY)
+   * 2025: _DITA for Beginners_ (MOUSSA AAMALICH) 
+   * 2025: _Mastering DITA: Advanced Techniques and Real-World Applications_ (MOUSSA AAMALICH) 
+   * 2026: _Mastering DITA Handbook: Designing, Writing, and Managing Scalable Topic-Based Documentation in Real-World Environments_ (TYSON C. GRANT)
+   * 2026: _The DITA Implementation Handbook: A Hands-On Approach to Metadata, Maps, and Conditional Content Processing_ (William Z. McCarthy)
+   * 2026: _The DITA Publishing Handbook: Master XML-Based Documentation, Topic Architecture, Publishing Customization, Workflow Automation, and Content Governance_ (Wesley J. Bradford) 
+   * 2026: _DITA Decoded: Building Expertise in Structured Content Development_ (Snehasish Konger)
 
 1. **Committee notes effort** (Doherty)
    * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
