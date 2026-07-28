@@ -9,7 +9,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 ## Agenda, 28 July 2026
 
-**Regrets:** Eric Sirois, Stan Doherty
+**Regrets:** Eric Sirois, Stan Doherty, Zoe Lawson
 
 1. **Minutes**
    * [21 July 2026](https://groups.oasis-open.org/discussion/dita-tc-minutes-21-july-2026-uploaded) (Harrison, 26 July 2026)
