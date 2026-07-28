@@ -1,6 +1,33 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
 
-#July 2026
+# July 2026
+
+## Agenda, 21 July 2026
+
+**Regrets:** Robert Anderson, Eric Sirois, Nancy Harrison
+
+1. **Minutes**
+   * [07 July 2026](https://groups.oasis-open.org/discussion/dita-tc-minutes-7-july-2026-uploaded) (Harrison, 21 July 2026)
+
+1. **Announcements; new items for agenda** 
+
+1. **New versions of spec [source] created**
+   * [Anderson, 10 July 2026](https://groups.oasis-open.org/discussion/new-versions-of-spec-created-regrets-for-july-14)
+
+1. **Seven New DITA Books**
+   * 2025: _Modern DITA Mastery_ (ETHAN G. MCCARTHY)
+   * 2025: _DITA for Beginners_ (MOUSSA AAMALICH) 
+   * 2025: _Mastering DITA: Advanced Techniques and Real-World Applications_ (MOUSSA AAMALICH) 
+   * 2026: _Mastering DITA Handbook: Designing, Writing, and Managing Scalable Topic-Based Documentation in Real-World Environments_ (TYSON C. GRANT)
+   * 2026: _The DITA Implementation Handbook: A Hands-On Approach to Metadata, Maps, and Conditional Content Processing_ (William Z. McCarthy)
+   * 2026: _The DITA Publishing Handbook: Master XML-Based Documentation, Topic Architecture, Publishing Customization, Workflow Automation, and Content Governance_ (Wesley J. Bradford) 
+   * 2026: _DITA Decoded: Building Expertise in Structured Content Development_ (Snehasish Konger)
+
+1. **Committee notes effort** (Doherty)
+   * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
+   * [Updated description of mission](https://groups.oasis-open.org/discussion/updated-mission-description)
+
+1. **Update on spec progress** (Anderson)
 
 ## Agenda, 07 July 2026
 
