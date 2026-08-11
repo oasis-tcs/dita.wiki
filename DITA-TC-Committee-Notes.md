@@ -39,6 +39,7 @@ This page provides support for OASIS DITA TC members developing TC committee not
 1. TC content template: 
    * Stan's [Cheat sheet](https://github.com/oasis-tcs/dita/wiki/Cheat-sheet:-Using-the-TC-Committee-Note-template-(Win-11))  
 1. [**Update**] Oliver needs write access to the Committee Notes repo (https://github.com/oafischer). Who can he contact to get permissions?
+1. [**Update**] Stan - need to refresh the inventory and report back to TC.
 
 ### Status
 | # | Note title | 2.0 author | Source format | GitHub link | Status |
