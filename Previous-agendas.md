@@ -2,6 +2,21 @@ For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-
 
 # July 2026
 
+## Agenda, 28 July 2026
+
+**Regrets:** Eric Sirois, Stan Doherty, Zoe Lawson
+
+1. **Minutes**
+   * [21 July 2026](https://groups.oasis-open.org/discussion/dita-tc-minutes-21-july-2026-uploaded) (Harrison, 26 July 2026)
+
+1. **Announcements; new items for agenda** 
+
+1. **Committee notes effort** (Doherty)
+   * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
+   * [Updated description of mission](https://groups.oasis-open.org/discussion/updated-mission-description)
+
+1. **Update on spec progress** (Anderson)
+
 ## Agenda, 21 July 2026
 
 **Regrets:** Robert Anderson, Eric Sirois, Nancy Harrison
