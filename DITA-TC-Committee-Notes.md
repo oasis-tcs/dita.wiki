@@ -1,7 +1,7 @@
 # 2026 Committee Notes
 This page provides support for OASIS DITA TC members developing TC committee notes in 2026. 
 
-## Notes - 07-28-2026
+## Notes - 08-11-2026
 
 ### Issues
 1. TC Committee Notes are companion publications to the DITA 2.0 spec.
@@ -38,7 +38,7 @@ This page provides support for OASIS DITA TC members developing TC committee not
    * Stan's [cheat sheet for plugin configuration - Win11](https://github.com/oasis-tcs/dita/wiki/Cheat-sheet:-Configuring-TC-stylesheets-(Win11)) and Git Bash.
 1. TC content template: 
    * Stan's [Cheat sheet](https://github.com/oasis-tcs/dita/wiki/Cheat-sheet:-Using-the-TC-Committee-Note-template-(Win-11))  
-1. [**Update**] Oliver needs write access to the Committee Notes repo (https://github.com/oafischer).
+1. [**Update**] Oliver needs write access to the Committee Notes repo (https://github.com/oafischer). Who can he contact to get permissions?
 
 ### Status
 | # | Note title | 2.0 author | Source format | GitHub link | Status |
