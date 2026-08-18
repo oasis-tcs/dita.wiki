@@ -1,5 +1,28 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
 
+# August 2026
+
+## Agenda, 11 August 2026
+
+**Regrets:** 
+
+1. **Minutes**
+   * [28 July 2026](https://groups.oasis-open.org/discussion/dita-tc-minutes-28-july-2026-uploaded) (Harrison, 04 August 2026)
+
+1. **Announcements; new items for agenda** 
+
+1. **Call with consultant hired by OASIS** (Eberlein and Anderson)
+
+1. **Update from Balisage** (Wegmann)
+
+1. **New XML organization** (Wegmann)
+
+1. **Committee notes effort** (Doherty)
+   * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
+   * [Updated description of mission](https://groups.oasis-open.org/discussion/updated-mission-description)
+
+1. **Update on spec progress** (Anderson)
+
 # July 2026
 
 ## Agenda, 28 July 2026
