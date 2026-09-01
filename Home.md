@@ -24,6 +24,8 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Update on spec progress** (Anderson)
 
+1. **Content Fusion set up** (Anderson and Eberlein)
+
 
 
 
