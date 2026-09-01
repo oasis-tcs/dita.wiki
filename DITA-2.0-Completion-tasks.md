@@ -75,6 +75,11 @@ These may not all be required, but some are. All are things we would should or w
 * All `<draft-comment>` elements resolved and removed from source
 * Remove empty markup leftover from reviews, such as `<ph>` containers with no purpose
 * Remove / replace "Revision history" topic, I don't think we need a revision history in the first 2.0 spec
+* Go through issues tracker and make sure that there are no (required) outstanding tasks
+
+### Nice to have but not required to finish
+
+* Wrap all examples in `<example>` markup
 
 ## Final tasks
 
