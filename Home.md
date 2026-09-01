@@ -16,7 +16,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Announcements; new items for agenda** 
 
-1. **Roadmap DITA TC priorities for 2026 - 2027**
+1. **Roadmap and DITA TC priorities for 2026 - 2027**
 
 1. **Committee notes effort** (Doherty)
    * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
