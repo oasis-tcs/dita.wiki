@@ -26,6 +26,8 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Content Fusion set up** (Anderson and Eberlein)
 
+1. **Future of tech comm and DITA professions** (Stevens)
+
 
 
 
