@@ -7,18 +7,16 @@ Lots of people have asked where they can download the most recent PDFs of the dr
   * DITA Version 2.0 specification: [Working draft 38, 26 August 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72167&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
   * DITA for Technical Content Version 2.0 specification: [Working draft 19, 14 May 2024](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71911&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9)
 
-## Agenda, 25 August 2026
+## Agenda, 01 September 2026
 
-**Regrets:** Christina Rothwell, Zoe Lawson
+**Regrets:** Stan Doherty
 
 1. **Minutes**
-   * [18 August 2026](https://groups.oasis-open.org/discussion/dita-tc-minutes-18-august-2026-uploaded) (Harrison, 19 August 2026)
+   * [25 August 2026](https://groups.oasis-open.org/discussion/dita-tc-minutes-25-august-2026-uploaded) (Harrison, 28 August 2026)
 
 1. **Announcements; new items for agenda** 
 
-1. **Review: 2025-2026 DITA Books uploaded**
-   * [Stan Doherty, 21 August 2026](https://groups.oasis-open.org/discussion/review-2025-2026-dita-books-uploaded)
-   * [HTML5 version](https://modularwriting.com/dita-books/)
+1. **Priorities for 2026 - 2027**
 
 1. **Committee notes effort** (Doherty)
    * [Committee Notes](https://github.com/oasis-tcs/dita/wiki/DITA-TC-Committee-Notes).
@@ -26,7 +24,6 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Update on spec progress** (Anderson)
 
-1. **General discussion**
 
 
 
