@@ -22,3 +22,63 @@ The following is a rough outline of the specification, showing which sections ha
   * Navigation: needs review?
   * Indexes: completed review
   * Content reference (conref): completed review
+  * Conditional processing: **needs TC review and additional work**
+  * Metadata cascading: completed review, might want another look after rework
+  * Chunking: completed review, but Robert is concerned that a major 1.x use case is now missing
+  * Branch filtering: **needs TC review**
+  * Sorting: single topic, **needs TC review**
+  * Determining effective attribute values: single topic, **needs TC review**
+* Configuration and specialization: partially reviewed
+  * Overview of DITA extension facilities: reviewed
+  * Doctype configuration: reviewed
+  * Specialization: **need to verify, looks reviewed??**
+  * Generalization: **needs TC review**
+  * Constraints: reviewed
+  * Expansion modules: reviewed
+* Element reference
+  * A-Z elements: not reviewed but not sure needed
+  * A-Z attributes: needs review for style / whether this is useful as a new topic
+  * Topic elements: reviewed
+  * Map elements: reviewed
+  * Metadata elements: reviewed
+  * Specialization elements: reviewed
+  * Domain elements: 
+    * Alternative titles: reviewed
+    * DITAVAL reference domain: **needs TC review**
+    * Emphasis domain: reviewed
+    * Hazard statement: reviewed
+    * Highlighting domain: reviewed
+    * Mapgroup domain: reviewed
+    * Utilities domain: reviewed
+  * Other elements:
+    * Legacy conversion elements: **need to confirm**
+    * DITAVAL elements: reviewed
+  * Attributes: **likely needs a look.** Many individual attributes have been part of reviews, not sure if this final organization has been reviewed.
+* Conformance: **needs TC review**
+* Acknowledgements: **needs update and TC review**
+* Aggregated RFC: this is generated, but need to ensure final version is working and formatting is acceptable
+* Coding practices for DITA grammar files: reviewed
+* Constraint modules: reviewed
+* Expansion modules: reviewed
+* Element-by-element translation recommendations: reviewed
+* Formatting expectations: **needs TC review** and an editing pass
+* Migrating to DITA 2.0: **needs TC review**
+* OASIS grammar files: reviewed
+* Processing interoperability: **needs TC review**
+
+
+
+## Cleanup items and nice-to-have tasks
+
+These may not all be required, but some are. All are things we would should or would like to complete before this is done.
+
+* All `<draft-comment>` elements resolved and removed from source
+* Remove empty markup leftover from reviews, such as `<ph>` containers with no purpose
+* Remove / replace "Revision history" topic, I don't think we need a revision history in the first 2.0 spec
+
+## Final tasks
+
+These need to be completed, but have to wait until we are ready for reviews.
+
+* Adding the expected copyright statements to spec files and grammar files
+* Clean up most revision marking and related extra phrase containers
