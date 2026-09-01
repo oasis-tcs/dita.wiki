@@ -31,7 +31,7 @@ The following is a rough outline of the specification, showing which sections ha
 * Configuration and specialization: partially reviewed
   * Overview of DITA extension facilities: reviewed
   * Doctype configuration: reviewed
-  * Specialization: **need to verify, looks reviewed??**
+  * Specialization: reviewed
   * Generalization: **needs TC review**
   * Constraints: reviewed
   * Expansion modules: reviewed
