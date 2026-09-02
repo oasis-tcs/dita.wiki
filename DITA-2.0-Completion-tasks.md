@@ -1,4 +1,4 @@
-# DITA 2.0 -- remaining work to finish the specification
+# DITA 2.0 -- remaining work to finish the base specification
 
 ## Internal TC reviews: base spec
 
