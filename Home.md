@@ -18,13 +18,14 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Keys review** (Anderson and Eberlein)
 
-1. **Spec work remaining **(Anderson and Eberlein)
+1. **Spec work remaining** (Anderson and Eberlein)
 
 1. **Future of tech comm and DITA professions** (Stevens)
 
 1. **Progress on committee notes** (Doherty)
 
-1. **Reprise of Content Fusion instructions** (Anderson and Eberlein)
+1. **Issues with glossentry attribute consistency**
+   * [Eric Sirois, 08 September 2026](https://groups.oasis-open.org/discussion/issues-with-glossentry-attribute-consistency)
 
 
 
