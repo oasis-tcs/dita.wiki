@@ -66,7 +66,12 @@ The following is a rough outline of the specification, showing which sections ha
 * OASIS grammar files: reviewed
 * Processing interoperability: **needs TC review**
 
+## Open questions
 
+These are questions still open that need to be closed before we can finalize the spec. Some are based on draft comments, others are from active discussions elsewhere.
+
+* Does the chunking design accidentally forbid the DITA 1.x behavior, where a branch can be chunked inside another branch that is already chunked?
+* For copy-to behavior, it says to account for `dvrKeyscopePrefix` and `dvrResourceSuffix`, I think these should both use `ResourcePrefix` and `ResourceSuffix` but need to confirm
 
 ## Cleanup items and nice-to-have tasks
 
