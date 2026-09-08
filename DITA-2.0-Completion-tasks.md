@@ -88,3 +88,4 @@ These need to be completed, but have to wait until we are ready for reviews.
 
 * Adding the expected copyright statements to spec files and grammar files
 * Clean up most revision marking and related extra phrase containers
+* Finalize acknowledgements topic
