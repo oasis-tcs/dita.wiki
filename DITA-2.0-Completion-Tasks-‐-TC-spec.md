@@ -6,6 +6,7 @@ The base specification needs to be completed first or at the same time. See: htt
 
 Nearly all sections have been reviewed. Remaining sections are:
 * Introduction (about the spec, terminology, references); may not need a dedicated TC review
+
 * glossref domain (container topic and single element ref topic for `glossref`)
 * syntax diagram domain
 * conformance topic, acknowledgements
