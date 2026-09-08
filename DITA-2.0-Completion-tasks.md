@@ -10,7 +10,7 @@ The following is a rough outline of the specification, showing which sections ha
 * DITA Terminology, notation, and conventions: **needs TC review**
 * Overview of DITA: **Partially reviewed**
   * "DITA metadata" section is reviewed
-  * Before opening review, need to ensure "DTIA maps" section is organized, may need to merge content with the top level "DITA maps" content
+  * Before opening review, need to ensure "DITA maps" section is organized, may need to merge content with the top level "DITA maps" content
 * Accessibility and translation: Reviewed
 * DITA Maps: **needs TC review**
   * Largely new content
@@ -19,7 +19,7 @@ The following is a rough outline of the specification, showing which sections ha
   * "DITA Linking" section has completed review
   * Remainder of content opening for review Sept 2026
 * DITA Processing: see individual sections
-  * Navigation: needs review?
+  * Navigation: **needs review**
   * Indexes: completed review
   * Content reference (conref): completed review
   * Conditional processing: **needs TC review and additional work**
