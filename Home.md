@@ -22,6 +22,8 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Progress on committee notes** (Doherty)
 
+1. **Reprise of Content Fusion instructions** (Anderson and Eberlein)
+
 
 
 
