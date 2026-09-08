@@ -38,7 +38,6 @@ This page provides support for OASIS DITA TC members developing TC committee not
    * Stan's [cheat sheet for plugin configuration - Win11](https://github.com/oasis-tcs/dita/wiki/Cheat-sheet:-Configuring-TC-stylesheets-(Win11)) and Git Bash.
 1. TC content template: 
    * Stan's [Cheat sheet](https://github.com/oasis-tcs/dita/wiki/Cheat-sheet:-Using-the-TC-Committee-Note-template-(Win-11))  
-1. [**Update**] Oliver needs write access to the Committee Notes repo (https://github.com/oafischer). Who can he contact to get permissions?
 1. [**Update**] Stan - need to refresh the inventory and report back to TC.
 
 ### Status
@@ -55,6 +54,7 @@ This page provides support for OASIS DITA TC members developing TC committee not
 | 8 | Understanding keys and keyspaces | Eliot | DITA 1.3? | link | Not started |
 | 9 | DITA 2.0 and accessibility | Bob Johnson | New writing | link | In progress |
 | 10 | DITA 2.0 feature review: keytext | Stan Doherty | New writing | link | In progress |
+| 11 | DITA 2.0 spec examples gallery | TBD | Mostly metadata work | link | Not started |
 
 
 ### DITA 2.0 features - committee note candidates?
