@@ -20,6 +20,8 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Future of tech comm and DITA professions** (Stevens)
 
+1. **Progress on committee notes** (Doherty)
+
 
 
 
