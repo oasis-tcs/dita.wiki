@@ -71,7 +71,8 @@ The following is a rough outline of the specification, showing which sections ha
 1. Keys (already active, finishing Sept 15)
 1. Conditional processing
 1. Branch filtering + DITAVAL domain element reference
-1. Miscellaneous individual topics -- re-review of "cascading attribute values" with the effective attribute value topic, plus generalization and sorting
+1. Miscellaneous individual topics -- re-review of "cascading attribute values" with the effective attribute value topic, plus generalization and sorting, Navigation, "Legacy conversion elements" (`required-cleanup` topic)
+1. Overview of DITA (maps section), DITA Maps top level section
 1. Conformance, interoperability, and migrating to DITA 2.0
 
 ## Open questions
@@ -85,6 +86,10 @@ These are questions still open that need to be closed before we can finalize the
 
 These may not all be required, but some are. All are things we would should or would like to complete before this is done.
 
+* In-meeting discussion of
+  * the A-Z attribute topic
+  * The formatting expectations appendix
+  * The attribute groups
 * All `<draft-comment>` elements resolved and removed from source
 * Remove empty markup leftover from reviews, such as `<ph>` containers with no purpose
 * Remove "Revision history" topic, the initial 2.0 spec should start as a clean new version
