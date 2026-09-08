@@ -66,6 +66,14 @@ The following is a rough outline of the specification, showing which sections ha
 * OASIS grammar files: reviewed
 * Processing interoperability: **needs TC review**
 
+## Suggested review groupings
+
+1. Keys (already active, finishing Sept 15)
+1. Conditional processing
+1. Branch filtering + DITAVAL domain element reference
+1. Miscellaneous individual topics -- re-review of "cascading attribute values" with the effective attribute value topic, plus generalization and sorting
+1. Conformance, interoperability, and migrating to DITA 2.0
+
 ## Open questions
 
 These are questions still open that need to be closed before we can finalize the spec. Some are based on draft comments, others are from active discussions elsewhere.
