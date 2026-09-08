@@ -51,11 +51,11 @@ The following is a rough outline of the specification, showing which sections ha
     * Mapgroup domain: reviewed
     * Utilities domain: reviewed
   * Other elements:
-    * Legacy conversion elements: **need to confirm**
+    * Legacy conversion elements: **needs TC review**
     * DITAVAL elements: reviewed
   * Attributes: **likely needs a look.** Many individual attributes have been part of reviews, not sure if this final organization has been reviewed.
 * Conformance: **needs TC review**
-* Acknowledgements: **needs update and TC review**
+* Acknowledgements: **needs update**
 * Aggregated RFC: this is generated, but need to ensure final version is working and formatting is acceptable
 * Coding practices for DITA grammar files: reviewed
 * Constraint modules: reviewed
