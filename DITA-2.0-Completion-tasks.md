@@ -68,12 +68,15 @@ The following is a rough outline of the specification, showing which sections ha
 
 ## Suggested review groupings
 
-1. Keys (already active, finishing Sept 15)
 1. Conditional processing
 1. Branch filtering + DITAVAL domain element reference
 1. Miscellaneous individual topics -- re-review of "cascading attribute values" with the effective attribute value topic, plus generalization and sorting, Navigation, "Legacy conversion elements" (`required-cleanup` topic)
 1. Overview of DITA (maps section), DITA Maps top level section
 1. Conformance, interoperability, and migrating to DITA 2.0
+
+## Open comments to resolve from keys review
+
+1. Short description in "Core concepts for working with keys"
 
 ## Open questions
 
