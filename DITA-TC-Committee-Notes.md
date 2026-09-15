@@ -1,7 +1,7 @@
 # 2026 Committee Notes
 This page provides support for OASIS DITA TC members developing TC committee notes in 2026. 
 
-## Notes - 08-11-2026
+## Notes - 09-15-2026
 
 ### Issues
 1. TC Committee Notes are companion publications to the DITA 2.0 spec.
@@ -40,22 +40,24 @@ This page provides support for OASIS DITA TC members developing TC committee not
    * Stan's [Cheat sheet](https://github.com/oasis-tcs/dita/wiki/Cheat-sheet:-Using-the-TC-Committee-Note-template-(Win-11))  
 1. [**Update**] Stan - need to refresh the inventory and report back to TC.
 
-### Status
+### Committee Notes with authors
 | # | Note title | 2.0 author | Source format | GitHub link | Status |
 | --- | ---------- | ---------- | ------------- | ----------- | ------ |
 | 1 | DITA 2.0 Migration Guide | Leroy   | DITA 1.3? | [DITA 2.0 Migration Guide](https://github.com/oasis-tcs/dita-committee-notes/tree/migrating) | In progress    |
-| 2 | Troubleshooting Guide | TBD | DITA 1.3? | [Troubleshooting Guide](https://github.com/oasis-tcs/dita-committee-notes/tree/troubleshooting) | Not started |
-| 3 | Glossary Adoption article updates | Tony Self | DITA 2.0 | link | Not started |
-| 4 | Referencing a Range of Elements | Christina | PDF | link | Not started |
-| 5 | Keyref: Feature Description | TBD | DITA 2.0 | link | Not started |
-| 6 | Understanding Scoped Keys in DITA 1.3 | Leigh White | DITA 1.3? | link | Not started |
-| # | ~~Tools and DITA awareness/conformance~~ | ~~Su-Laine Yeo -> Stan~~ | ~~DITA2.0~~ | link | Deprioritized |
-| 7 | DITA 1.2 Conref Push | Kris | DITA 1.3? | link | Not started |
-| 8 | Understanding keys and keyspaces | Eliot | DITA 1.3? | link | Not started |
-| 9 | DITA 2.0 and accessibility | Bob Johnson | New writing | link | In progress |
-| 10 | DITA 2.0 feature review: keytext | Stan Doherty | New writing | link | In progress |
-| 11 | DITA 2.0 spec examples gallery | TBD | Mostly metadata work | link | Not started |
+| 2 | Glossary Adoption article updates | Tony Self | DITA 2.0 | link | Not started |
+| 3 | Referencing a Range of Elements | Christina | PDF | link | Not started |
+| 4 | DITA 1.2 Conref Push | Kris | DITA 1.3? | link | Not started |
+| 5 | Understanding keys and keyspaces | Eliot | DITA 1.3? | link | Not started |
+| 6 | DITA 2.0 and accessibility | Bob Johnson | New writing | link | In progress |
+| 7 | DITA 2.0 feature review: keytext | Stan Doherty | New writing | link | In progress |
 
+### Committee Notes topics without authors
+| # | Note title | 2.0 author | Source format | GitHub link | Status |
+| --- | ---------- | ---------- | ------------- | ----------- | ------ |
+| 1 | Troubleshooting Guide | TBD | DITA 1.3? | [Troubleshooting Guide](https://github.com/oasis-tcs/dita-committee-notes/tree/troubleshooting) | Not started |
+| 2 | Keyref: Feature Description | TBD | DITA 2.0 | link | Not started |
+| 3 | Understanding Scoped Keys in DITA 1.3 | TBD | DITA 1.3? | link | Not started |
+| 4 | DITA 2.0 spec examples gallery | TBD | Mostly metadata work | link | Not started |
 
 ### DITA 2.0 features - committee note candidates?
 NEW 2.0 FEATURES
