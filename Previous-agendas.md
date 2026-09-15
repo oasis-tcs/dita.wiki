@@ -1,6 +1,36 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
 
 # September 2026
+## Agenda, 08 September 2026
+
+**Regrets:** Nancy Harrison
+
+1. **Minutes**
+   * [01 September 2026](X) (Harrison, X September 2026)
+
+1. **Announcements; new items for agenda**
+
+1. **Keys review** (Anderson and Eberlein)
+
+1. **Spec work remaining** (Anderson and Eberlein)
+
+1. **Future of tech comm and DITA professions** (Stevens)
+
+1. **Progress on committee notes** (Doherty)
+
+1. **Issues with glossentry attribute consistency**
+   * [Eric Sirois, 08 September 2026](https://groups.oasis-open.org/discussion/issues-with-glossentry-attribute-consistency)
+
+
+
+
+
+
+
+ 
+
+
+
 ## Agenda, 01 September 2026
 
 **Regrets:** Stan Doherty
