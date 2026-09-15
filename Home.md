@@ -18,8 +18,6 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Keys review** (Anderson and Eberlein)
 
-1. **Spec work remaining** (Anderson and Eberlein)
-
 1. **Future of tech comm and DITA professions** (Stevens)
 
 1. **Progress on committee notes** (Doherty)
