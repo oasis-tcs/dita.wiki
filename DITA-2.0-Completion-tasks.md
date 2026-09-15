@@ -80,6 +80,7 @@ The following is a rough outline of the specification, showing which sections ha
 1. Request for an example section in "Setting key names with the keys attribute"
 1. Request to cover conkeyref in "Referencing a key with the keyref attribute"
 1. Using keys for addressing - should that be combined with previous topic?
+1. A couple of open questions in "Scoping keys with the keyscope attribute"
 
 
 ## Open questions
