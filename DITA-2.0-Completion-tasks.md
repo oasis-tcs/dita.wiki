@@ -77,6 +77,9 @@ The following is a rough outline of the specification, showing which sections ha
 ## Open comments to resolve from keys review
 
 1. Short description in "Core concepts for working with keys"
+1. Request for an example section in "Setting key names with the keys attribute"
+1. Request to cover conkeyref in "Referencing a key with the keyref attribute"
+
 
 ## Open questions
 
