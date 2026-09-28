@@ -19,7 +19,7 @@ The following is a rough outline of the specification, showing which sections ha
   * "DITA Linking" section has completed review
   * Remainder of content opening for review Sept 2026
 * DITA Processing: see individual sections
-  * Navigation: **needs review**
+  * Navigation: **needs review, and the alt-titles topic needs to be edited, it still has a lot of prep notes**
   * Indexes: completed review
   * Content reference (conref): completed review
   * Conditional processing: **needs TC review and additional work**
