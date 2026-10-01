@@ -89,6 +89,7 @@ These are questions still open that need to be closed before we can finalize the
 
 * Does the chunking design accidentally forbid the DITA 1.x behavior, where a branch can be chunked inside another branch that is already chunked?
 * For copy-to behavior, it says to account for `dvrKeyscopePrefix` and `dvrResourceSuffix`, I think these should both use `ResourcePrefix` and `ResourceSuffix` but need to confirm
+* For copy-to, can it allow query or fragment parts? Spec implies yes by not being clear
 
 ## Cleanup items and nice-to-have tasks
 
