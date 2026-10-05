@@ -6,7 +6,7 @@ This page provides support for OASIS DITA TC members developing TC committee not
 ### Issues
 1. **Need TC input**: Do we intend to make Committee Note source files available for download?
 1. **Need TC input**: If there are test files for a Committee Note, do we intend to make those available? 
-1. **Need TC input**: If a DITA 2.0 feature does not validate or process (DITA-OT) as expected, do we add <draft-comment>s in the Committee Note drafts?   
+1. **Need TC input**: If a DITA 2.0 feature does not validate or process (DITA-OT) as expected, do we add draft-comments in the Committee Note drafts?   
 1. TC Committee Notes are companion publications to the DITA 2.0 spec.
    * Same terminology
    * Links from Committee Notes to spec sections
