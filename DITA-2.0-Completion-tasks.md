@@ -82,6 +82,9 @@ The following is a rough outline of the specification, showing which sections ha
 1. Using keys for addressing - should that be combined with previous topic?
 1. A couple of open questions in "Scoping keys with the keyscope attribute"
 
+## Open comments to resolve from conditional processing review
+
+1. **Nice to have:** Overall, there is too little coverage of flagging. Would be good to add examples specifically about stylistic flagging, and about revision based flagging with styles and change bars.
 
 ## Open questions
 
