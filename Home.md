@@ -9,7 +9,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 ## Agenda, 13 October 2026
 
-**Regrets:** Stan Doherty
+**Regrets:** 
 1. **Minutes**
    * [22 September 2026](X) (Not yet available)
 
