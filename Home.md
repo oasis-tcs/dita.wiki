@@ -25,6 +25,10 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 1. **Conditional processing review** (Eberlein)
 
 1. **Progress on committee notes** (Doherty)
+   * Need TC input: Do we intend to make Committee Note source files available for download?
+   * Need TC input: If there are test files for a Committee Note, do we intend to make those available?
+   * Need TC input: If a DITA 2.0 feature does not validate or process (DITA-OT) as expected, do we add draft-comments in the Committee Note drafts?
+   * Need TC input: When a Committee Note links to a section of the DITA 2.0 spec, we link to the latest HTML5 build - yes?
 
 
 
