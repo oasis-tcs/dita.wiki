@@ -22,7 +22,7 @@ Lots of people have asked where they can download the most recent PDFs of the dr
 
 1. **Keys review** (Anderson)
 
-1. **Conditional processing review** (Eberlein)
+1. **Conditional processing review** (Anderson)
 
 1. **Progress on committee notes** (Doherty)
    * Need TC input: Do we intend to make Committee Note source files available for download?
