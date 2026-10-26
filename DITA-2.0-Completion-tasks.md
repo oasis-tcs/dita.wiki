@@ -85,8 +85,6 @@ The following is a rough outline of the specification, showing which sections ha
 ## Open comments to resolve from conditional processing review
 
 1. **Nice to have:** Overall, there is too little coverage of flagging. Would be good to add examples specifically about stylistic flagging, and about revision based flagging with styles and change bars. Note, our example for "Simple ditaval document" does include style-based flagging, with background color for props and revprops.
-1. Question: should we note that processors INCLUDE conditionally-tagged content by default? This is not actually a requirement, is it? Declined the review but can raise with a wider audience.
-1. For "About the DITAVAL document", we have a list of things you can do with the ditaval. Each is a complete sentence. Would it be better if we removed the repetitive "A DITAVAL rule can..." and turned these into phrases?
 1. "Flagging based on metadata attributes". Need to clarify style-conflict. We give an example where an inner flag style on a paragraph overrides a style on the outer section. Is this not what style-conflict is used for? Is style-conflict only for a direct conflict on the same element?
 1. Examples, nice to have: would be nice if the examples used the same conditions / ditaval, so that you could see how changing values modifies the result.
 
