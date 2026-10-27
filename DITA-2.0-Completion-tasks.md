@@ -90,7 +90,7 @@ The following is a rough outline of the specification, showing which sections ha
 ## Nice-to-have comments left over from conditional processing review
 
 1. **Nice to have:** Overall, there is too little coverage of flagging. Would be good to add examples specifically about stylistic flagging, and about revision based flagging with styles and change bars. Note, our example for "Simple ditaval document" does include style-based flagging, with background color for props and revprops.
-1. Examples, nice to have: would be nice if the examples used the same conditions / ditaval, so that you could see how changing values modifies the result.
+1. **Nice to have:** Would be nice if the examples in example topics used the same conditions / ditaval, so that you could see how changing values modifies the result.
 
 ## Open questions
 
