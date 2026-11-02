@@ -76,7 +76,11 @@ The following is a rough outline of the specification, showing which sections ha
 
 ## Open comments to resolve from keys review
 
-1. Every topic from "Processing key references on topicref elements" to the end still needs to be completed
+1. Still need to finish addressing comments across the "Examples" topics, all others are handled
+
+## Nice-to-have comments left over from keys review
+
+1. **Nice to have:** Would be good to have an example topic about how keyref on `<lq>` is used as the title of the source for the quotation https://dita-lang.org/2.0/dita/archspec/base/processing-keyref-for-text
 
 
 ## Nice-to-have comments left over from conditional processing review
