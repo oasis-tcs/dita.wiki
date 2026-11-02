@@ -76,7 +76,7 @@ The following is a rough outline of the specification, showing which sections ha
 
 ## Open comments to resolve from keys review
 
-1. Every topic following "Processing key references" still needs to be completed
+1. Every topic from "Processing key references on topicref elements" to the end still needs to be completed
 
 
 ## Nice-to-have comments left over from conditional processing review
