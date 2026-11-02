@@ -68,7 +68,7 @@ The following is a rough outline of the specification, showing which sections ha
 
 ## Suggested review groupings
 
-1. Conditional processing -- **In progress Oct 2026**
+1. Conditional processing -- **Done**
 1. Branch filtering + DITAVAL domain element reference
 1. Miscellaneous individual topics -- re-review of "cascading attribute values" with the effective attribute value topic, plus generalization and sorting, Navigation, "Legacy conversion elements" (`required-cleanup` topic)
 1. Overview of DITA (maps section), DITA Maps top level section
@@ -76,14 +76,6 @@ The following is a rough outline of the specification, showing which sections ha
 
 ## Open comments to resolve from keys review
 
-1. Short description in "Core concepts for working with keys"
-1. Request for an example section in "Setting key names with the keys attribute"
-1. Request to cover conkeyref in "Referencing a key with the keyref attribute"
-1. Using keys for addressing - should that be combined with previous topic?
-1. A couple of open questions in "Scoping keys with the keyscope attribute"
-1. In "Addressing keys across scopes", request to define qualified / unqualified key name, and 2 clarifications requested about keys defined in sibling key scopes
-1. In "Cross-deliverable addressing and linking", need to add a non-normative note that this is largely theoretical, and is subject to the needs of implementations
-1. In "Processing key references", several requested updates
 1. Every topic following "Processing key references" still needs to be completed
 
 
