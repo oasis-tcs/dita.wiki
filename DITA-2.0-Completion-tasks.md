@@ -15,17 +15,16 @@ The following is a rough outline of the specification, showing which sections ha
 * DITA Maps: **needs TC review**
   * Largely new content
   * Kris may want to reorganize this content in the TOC
-* DITA Addressing: **Partially reviewed, the rest in progress**
-  * "DITA Linking" section has completed review
-  * Remainder of content opening for review Sept 2026
+* DITA Addressing: **Reviewed, final edits in progress for key based examples**
+  * "DITA Linking" sub-section has completed review and edits
 * DITA Processing: see individual sections
   * Navigation: **needs review, and the alt-titles topic needs to be edited, it still has a lot of prep notes**
   * Indexes: completed review
   * Content reference (conref): completed review
-  * Conditional processing: **Review in progress**
+  * Conditional processing: completed review
   * Metadata cascading: completed review, might want another look after rework
   * Chunking: completed review, but Robert is concerned that a major 1.x use case is now missing
-  * Branch filtering: **needs TC review**
+  * Branch filtering: **Review in progress November**
   * Sorting: single topic, **needs TC review**
   * Determining effective attribute values: single topic, **needs TC review**
 * Configuration and specialization: partially reviewed
@@ -44,7 +43,7 @@ The following is a rough outline of the specification, showing which sections ha
   * Specialization elements: reviewed
   * Domain elements: 
     * Alternative titles: reviewed
-    * DITAVAL reference domain: **needs TC review**
+    * DITAVAL reference domain: **Review in progress November**
     * Emphasis domain: reviewed
     * Hazard statement: reviewed
     * Highlighting domain: reviewed
