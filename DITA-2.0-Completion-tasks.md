@@ -12,7 +12,7 @@ The following is a rough outline of the specification, showing which sections ha
   * "DITA metadata" section is reviewed
   * Before opening review, need to ensure "DITA maps" section is organized, may need to merge content with the top level "DITA maps" content
 * Accessibility and translation: Reviewed
-* DITA Maps: **needs TC review**
+* DITA Maps: **needs TC review** -- suggestion at TC call, potentially rename to "Organizing DITA Content"
   * Largely new content
   * Kris may want to reorganize this content in the TOC
 * DITA Addressing: **Reviewed, final edits in progress for key based examples**
