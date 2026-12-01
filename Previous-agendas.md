@@ -1,5 +1,29 @@
 For meetings before 31 October 2023, see the [previous wiki](https://wiki.oasis-open.org/dita/PreviousAgendas)
 
+# October 2026
+## Agenda, 13 October 2026
+
+**Regrets:** 
+1. **Minutes**
+   * [22 September 2026](X) (Not yet available)
+
+1. **Announcements; new items for agenda**
+
+1. **Report back from 25 Sept 2026 meeting** (Wegmann)
+
+1. **Minor question about branch filtering** (Anderson)
+   * [Anderson, 23 September 2026](https://groups.oasis-open.org/discussion/minor-question-about-branch-filtering)
+
+1. **Keys review** (Anderson)
+
+1. **Conditional processing review** (Anderson)
+
+1. **Progress on committee notes** (Doherty)
+   * Need TC input: Do we intend to make Committee Note source files available for download?
+   * Need TC input: If there are test files for a Committee Note, do we intend to make those available?
+   * Need TC input: If a DITA 2.0 feature does not validate or process (DITA-OT) as expected, do we add draft-comments in the Committee Note drafts?
+   * Need TC input: When a Committee Note links to a section of the DITA 2.0 spec, we link to the latest HTML5 build - yes?
+
 # September 2026
 
 ## Agenda, 22 September 2026
