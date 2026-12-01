@@ -59,13 +59,13 @@ This page provides support for OASIS DITA TC members developing TC committee not
 ### Committee Notes with authors
 | # | Note title | 2.0 author | Source format | GitHub link | Status |
 | --- | ---------- | ---------- | ------------- | ----------- | ------ |
-| 1 | DITA 2.0 Migration Guide | Leroy   | DITA 1.3? | [DITA 2.0 Migration Guide](https://github.com/oasis-tcs/dita-committee-notes/tree/migrating) | In progress    |
+| 1 | DITA 2.0 Migration Guide | Leroy   | DITA 1.3? | [DITA 2.0 Migration Guide](https://github.com/oasis-tcs/dita-committee-notes/tree/migrating) | Updated work in January    |
 | 2 | Glossary Adoption article updates | Tony Self | DITA 2.0 | link | Not started |
-| 3 | Referencing a Range of Elements | Christina | PDF | link | Not started |
-| 4 | DITA 1.2 Conref Push | Kris | DITA 1.3? | link | Not started |
-| 5 | Understanding keys and keyspaces | Eliot | DITA 1.3? | link | Not started |
+| 3 | Referencing a Range of Elements | Christina | PDF | link | Updated work in January |
+| 4 | DITA 1.2 Conref Push | Kris | DITA 1.3? | link | Updated |
+| 5 | Understanding keys and keyspaces | TBD | DITA 1.3? | link | Not started |
 | 6 | DITA 2.0 and accessibility | Bob Johnson | New writing | link | In progress |
-| 7 | DITA 2.0 feature review: keytext | Stan Doherty | New writing | link | In progress |
+| 7 | DITA 2.0 feature review: keytext | Stan Doherty | New writing | link | Drafted |
 
 ### Committee Notes topics without authors
 | # | Note title | 2.0 author | Source format | GitHub link | Status |
