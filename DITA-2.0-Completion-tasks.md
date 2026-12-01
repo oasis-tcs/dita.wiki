@@ -111,6 +111,7 @@ These may not all be required, but some are. All are things we would should or w
 
 ### Nice to have but not required to finish
 
+* Scan the spec to find all variations of "processor-specific" or "implementation-dependent" type language, and make them consistent
 * Wrap all examples in `<example>` markup
 
 ## Final tasks
