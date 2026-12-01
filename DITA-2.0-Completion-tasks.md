@@ -102,6 +102,7 @@ These may not all be required, but some are. All are things we would should or w
   * the A-Z attribute topic
   * The formatting expectations appendix
   * The attribute groups
+* Ensure we consistently refer to the companion spec, "Technical Communication" vs "Technical Communications" vs "Technical Content"
 * All `<draft-comment>` elements resolved and removed from source
 * Remove empty markup leftover from reviews, such as `<ph>` containers with no purpose
 * Remove "Revision history" topic, the initial 2.0 spec should start as a clean new version
