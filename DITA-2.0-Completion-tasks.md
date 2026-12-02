@@ -109,6 +109,8 @@ These may not all be required, but some are. All are things we would should or w
 * Either remove the "formatting conventions in errata" topic, or update it to refer to 2.0
 * Go through issues tracker and make sure that there are no (required) outstanding tasks
 * Remove some unreferenced topics that should no longer be in the repo with other spec content, and has not been reviewed
+* The spec-html5 output from our plugin seems to be ignoring reltable links - need these included
+* The spec-html5 output from our plugins is generating a TOC with links that have ID anchors that don't match ones in the topic
 
 ### Nice to have but not required to finish
 
