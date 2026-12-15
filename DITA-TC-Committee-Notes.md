@@ -1,7 +1,23 @@
-# 2026 Committee Notes
+# 2026/2027 Committee Notes
 This page provides support for OASIS DITA TC members developing TC committee notes in 2026. 
 
-## Notes - 10-20-2026
+## Notes - 12-15-2026
+
+### DITA 2.0 features suitable for committee note development
+**New features in DITA 2.0:**
+ * &lt;include>
+ * &lt;keytext>
+ * Title management: &lt;titlealt>, &lt;titlehint>, &lt;linktitle>
+ * Multimedia: &lt;video>, &lt;audio>
+
+**Enhanced or refactored features in DITA 2.0:**
+ * Glossary elements and logic
+ * &lt;div>
+ * Chunking attributes: combine, split
+ * &lt;resourceid>: substitute for deprecated @copy-to, new @appid-role.
+ * DITAVAL: supports @add-outputclass
+ * Procedures: &lt;steps>, nested &lt;step>, deprecated &lt;substeps>, deprecated &lt;substep>
+ * Index sorting: &lt;sort-as> replaces &lt;index-sort-as>
 
 ### Issues
 1. Do we intend to make Committee Note source files available for download?
